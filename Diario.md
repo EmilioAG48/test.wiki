@@ -18,5 +18,5 @@ Página del Profesor: Borja Lanza.
 
 https://github.com/bjlanza/IFCD0210/wiki/Enlaces  
 
-curso html   
+Página del curso html   
 https://www.freecodecamp.org/learn/responsive-web-design/#basic-html-and-html5
