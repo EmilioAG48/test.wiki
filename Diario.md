@@ -1,8 +1,13 @@
 # 04/09
 
 ### Ejercicios en freecodecamp.   
+avanzar en los ejercicios de html.  
+
 darnos de alta en github.  
-comenzar HTML, en w3shools.com  
+tuve problemas para darme de alta pues mi movil no me dejaba copiar el codigo de verificación.
+gracias a la ayuda de compañeros abrimos el correo en modo navegador y pude copiar los codigos para darme de alta.  
+
+comenzar con etiquetas HTML, en w3shools.com  
 
 https://github.com/bjlanza/IFCD0210/wiki/Enlaces  
 
