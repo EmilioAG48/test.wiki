@@ -14,6 +14,8 @@ gracias a la ayuda de compañeros abrimos el correo en modo navegador y pude cop
 Comenzamos con etiquetas HTML, en w3shools.com  
 Hemos avanzado mucho y ahora toca "drilling".  
 
+Página del Profesor: Borja Lanza.  
+
 https://github.com/bjlanza/IFCD0210/wiki/Enlaces  
 
 curso html   
