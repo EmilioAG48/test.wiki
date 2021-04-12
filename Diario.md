@@ -1,4 +1,15 @@
-# 9/4/2021 Viernes.
+### Página del Profesor: Borja Lanza.  
+https://github.com/bjlanza/IFCD0210/wiki/Enlaces  
+### Curso HTML en proceso..  
+https://www.freecodecamp.org/learn/responsive-web-design/#basic-html-and-html5  
+MIRIADAX  
+Coursera  
+chollometro...: índice con cursos gratis, hay que estar al tanto, tienen tiempo limitado, algunos son buenos, .  
+
+# ------------------------------ Diario del curso. ----------------  
+
+## 9/4/2021 Viernes.
+
 
 ### Tercer día de clase      
 
@@ -13,23 +24,15 @@ con ayuda de compañeros abrimos el correo en modo navegador y pude copiar los c
 ### Comenzamos con etiquetas HTML, en w3shools.com  
 Hemos avanzado mucho y ahora toca "drilling".  
 
-### Página del Profesor: Borja Lanza.  
-https://github.com/bjlanza/IFCD0210/wiki/Enlaces  
+# 12/4/2021 Lunes  
+Páginas para cursos. 
+
 Hemos dado un monton de etiquetas nuevas, se entienden bastante bien.  
 hemo intentado hacer una página web, y ahí es donde me he quedado bloqueado, no sabía por dónde empezar, me he puesto   
 nervioso.....  
 La parte buena es que son muchas las cosas nuevas para aprender y eso me motiva.  
 
-### Curso HTML en proceso..  
-https://www.freecodecamp.org/learn/responsive-web-design/#basic-html-and-html5  
-
-# 12/4/2021 Lunes  
-Páginas para cursos.  
-
-MIRIADAX  
-Coursera  
-chollometro...: índice con cursos gratis, hay que estar al tanto, tienen tiempo limitado, algunos son buenos, .  
-### Usar el Mozilla para aprender más  
+ 
 
 
 
