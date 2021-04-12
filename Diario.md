@@ -24,7 +24,7 @@ Páginas para cursos.
 
 MIRIADAX  
 Coursera  
-chollometro...: índice con cursos gratis, algunos son buenos, tienen tiempo limitado.  
+chollometro...: índice con cursos gratis, hay que estar al tanto, tienen tiempo limitado, algunos son buenos, .  
 
 
 
