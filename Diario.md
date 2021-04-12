@@ -16,7 +16,7 @@ Hemos avanzado mucho y ahora toca "drilling".
 ### Página del Profesor: Borja Lanza.  
 https://github.com/bjlanza/IFCD0210/wiki/Enlaces  
 
-### Página del curso HTML   
+### Curso HTML en proceso..  
 https://www.freecodecamp.org/learn/responsive-web-design/#basic-html-and-html5  
 
 # 12/4/2021 Lunes  
