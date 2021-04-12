@@ -27,10 +27,10 @@ Hemos avanzado mucho y ahora toca "drilling".
 # 12/4/2021 Lunes  
 Páginas para cursos. 
 
-Hemos dado un monton de etiquetas nuevas, se entienden bastante bien.  
-hemo intentado hacer una página web, y ahí es donde me he quedado bloqueado, no sabía por dónde empezar, me he puesto   
+Hemos dado un montón de etiquetas nuevas, se entienden bastante bien.  
+hemo intentado hacer una página web, y ahí es donde me he quedado bloqueado, no sabía por dónde empezar, me he puesto 
 nervioso.....  
-La parte buena es que son muchas las cosas nuevas para aprender y eso me motiva.  
+La parte buena es que hay mucho para aprender y eso me motiva.  
 
  
 
