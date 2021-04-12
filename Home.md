@@ -1,4 +1,3 @@
-Home page  
 
 <!DOCTYPE html>
 <html>
