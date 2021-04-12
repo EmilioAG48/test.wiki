@@ -19,7 +19,7 @@ https://github.com/bjlanza/IFCD0210/wiki/Enlaces
 ### Página del curso HTML   
 https://www.freecodecamp.org/learn/responsive-web-design/#basic-html-and-html5  
 
-# 12/4/2021  
+# 12/4/2021 Lunes  
 Páginas para cursos.  
 
 MIRIADAX  
