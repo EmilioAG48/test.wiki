@@ -5,7 +5,7 @@ https://www.freecodecamp.org/learn/responsive-web-design/#basic-html-and-html5
 ### Buscar REFERENCIAS de html
 https://developer.mozilla.org/es/docs/Web/HTML  
 https://www.w3schools.com/tags/default.asp  
-
+https://htmlreference.io/  
 # ------------------------------ Diario del curso. ----------------  
 
 ## 9/4/2021 Viernes.
