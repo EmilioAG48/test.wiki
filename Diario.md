@@ -6,6 +6,8 @@ https://www.freecodecamp.org/learn/responsive-web-design/#basic-html-and-html5
 https://developer.mozilla.org/es/docs/Web/HTML  
 https://www.w3schools.com/tags/default.asp  
 https://htmlreference.io/  
+### Editor html  
+http://htmlivecode.com/
 # ------------------------------ Diario del curso. ----------------  
 
 ## 9/4/2021 Viernes.
