@@ -6,6 +6,7 @@ https://www.freecodecamp.org/learn/responsive-web-design/#basic-html-and-html5
 https://developer.mozilla.org/es/docs/Web/HTML  
 https://htmlreference.io/  
 
+Accesos directos a etiquetas y atributos.  
 https://www.w3schools.com/tags/default.asp  
 https://www.w3schools.com/tags/ref_attributes.asp  
 ### Editor html  
