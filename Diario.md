@@ -13,8 +13,9 @@ Hemos dado un montón de etiquetas nuevas.
 hemos intentado hacer una página web, 
 
  ## 13/4/2021 Martes  
-Tablas  
-Formularios  
+Estamos con Tablas y seguimos con Formularios  
+Ya empieza a haber mucho con lo que trabajar.  
+
 
 
 
