@@ -1,7 +1,9 @@
+
+
 <!DOCTYPE html>
 <html>
 <body style="background-color:orange;">
-##Estilos y formatos   
+  
 <h1 style="color:blue; background-color:white;"> This is a heading</h1>
 
 <p style="background-color:green; color:white;">This <mark> is a </mark> paragraph.</p>
