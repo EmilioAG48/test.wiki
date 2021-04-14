@@ -11,7 +11,8 @@ https://htmlreference.io/
 Acceso directo a etiquetas: https://www.w3schools.com/tags/default.asp  
 --------------------------- https://developer.mozilla.org/es/docs/Web/HTML/Element  
 Acceso directo a: atributos. https://www.w3schools.com/tags/ref_attributes.asp  
------------------------------https://developer.mozilla.org/es/docs/Web/HTML/Attributes
+-----------------------------https://developer.mozilla.org/es/docs/Web/HTML/Attributes  
+Referencias Generales Mozzilla: https://developer.mozilla.org/es/docs/Web/HTML/Reference  
 
 ### Editor HTML  
 http://htmlivecode.com/  
