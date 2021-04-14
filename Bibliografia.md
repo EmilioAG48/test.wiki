@@ -18,6 +18,9 @@ Referencias Generales Mozzilla: https://developer.mozilla.org/es/docs/Web/HTML/R
 http://htmlivecode.com/  
 ### Generador de tablas  
 https://www.tablesgenerator.com/html_tables  
+### Traductor....  
+https://www.deepl.com/translator  
+
 
 
 
