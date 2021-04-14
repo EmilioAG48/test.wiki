@@ -12,4 +12,10 @@ Acceso directo a etiquetas: https://www.w3schools.com/tags/default.asp
 Acceso directo a: atributos. https://www.w3schools.com/tags/ref_attributes.asp  
 
 ### Editor HTML  
-http://htmlivecode.com/
+http://htmlivecode.com/  
+### Generador de tablas  
+https://www.tablesgenerator.com/html_tables  
+
+
+
+
