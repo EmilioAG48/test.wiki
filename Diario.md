@@ -19,6 +19,7 @@ Ya empieza a haber mucho con lo que trabajar.
 ## 14/4/2021 Miércoles  
 hacer ejercicios con todo lo que vamos dando.  
 ## 14/4/2021  Jueves  
+HTML Clases,  
 
 
 
