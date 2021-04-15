@@ -20,9 +20,5 @@ http://htmlivecode.com/
 https://www.tablesgenerator.com/html_tables  
 ### Traductor....  
 https://www.deepl.com/translator  
-Validador W3.org  
-
-
-
-
+https://validator.w3.org/#validate_by_input  
 
