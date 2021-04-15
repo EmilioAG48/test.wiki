@@ -22,6 +22,7 @@ hacer ejercicios con todo lo que vamos dando.
 HTML Head    
 HTML Classes  
 HTML id  
+CSS  
 
 
 
