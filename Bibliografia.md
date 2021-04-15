@@ -14,11 +14,10 @@ Acceso directo a: atributos. https://www.w3schools.com/tags/ref_attributes.asp
 -----------------------------https://developer.mozilla.org/es/docs/Web/HTML/Attributes  
 Referencias Generales Mozzilla: https://developer.mozilla.org/es/docs/Web/HTML/Reference  
 
-### Editor HTML  
-http://htmlivecode.com/  
-### Generador de tablas  
-https://www.tablesgenerator.com/html_tables  
-### Traductor....  
-https://www.deepl.com/translator  
-https://validator.w3.org/#validate_by_input  
+### Herramientas    
+Editor de código..: http://htmlivecode.com/  
+Generador de tablas..: https://www.tablesgenerator.com/html_tables  
+Traductor....:https://www.deepl.com/translator  
+comprobar si el código esta bien..:https://validator.w3.org/#validate_by_input  
+
 
