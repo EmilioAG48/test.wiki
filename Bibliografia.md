@@ -17,7 +17,7 @@ Referencias Generales Mozzilla: https://developer.mozilla.org/es/docs/Web/HTML/R
 ### Herramientas    
 Editor de código..: http://htmlivecode.com/  
 Generador de tablas..: https://www.tablesgenerator.com/html_tables  
-Traductor....:https: //www.deepl.com/translator  
+Traductor....: https://www.deepl.com/translator  
 Comprobar si el código esta bien..: https://validator.w3.org/#validate_by_input  
 
 
