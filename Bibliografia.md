@@ -3,7 +3,7 @@ https://github.com/bjlanza/IFCD0210/wiki/Enlaces
 ### Curso HTML en freecodecamp en proceso..  
 https://www.freecodecamp.org/learn/responsive-web-design/#basic-html-and-html5  
 
- ### Documentación HTML 
+ ## Documentación HTML 
 https://www.w3schools.com/html/html_basic.asp  
 https://developer.mozilla.org/es/docs/Web/HTML  
 https://htmlreference.io/  
@@ -12,7 +12,7 @@ https://htmlreference.io/
 Acceso directo a: atributos. https://www.w3schools.com/tags/ref_attributes.asp  
 -----------------------------https://developer.mozilla.org/es/docs/Web/HTML/Attributes  
 Referencias Generales Mozzilla: https://developer.mozilla.org/es/docs/Web/HTML/Reference  
-### Documentación CSS  
+## Documentación CSS  
 https://www.w3schools.com/css/default.asp  
 
 ### Herramientas    
