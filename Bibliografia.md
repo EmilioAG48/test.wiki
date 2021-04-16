@@ -12,8 +12,10 @@ https://htmlreference.io/
 Acceso directo a: atributos. https://www.w3schools.com/tags/ref_attributes.asp  
 -----------------------------https://developer.mozilla.org/es/docs/Web/HTML/Attributes  
 Referencias Generales Mozzilla: https://developer.mozilla.org/es/docs/Web/HTML/Reference  
+
 ## Documentación CSS  
 https://www.w3schools.com/css/default.asp  
+css generator: se busca en internet programas que generan código, luego: copiar pegar código.  
 
 ### Herramientas   
 Traductor...: https://www.deepl.com/translator  
