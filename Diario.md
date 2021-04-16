@@ -25,7 +25,7 @@ HTML id
 CSS  
 ### 16/4/2021 Viernes  
 trabajar con visual studio code. creando: página WEB.  
-
+CSS Selectors
 
 
 
