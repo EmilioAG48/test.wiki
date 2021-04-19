@@ -2,6 +2,7 @@
 https://github.com/bjlanza/IFCD0210/wiki/Enlaces  
 ### Curso HTML en freecodecamp en proceso..  
 https://www.freecodecamp.org/learn/responsive-web-design/#basic-html-and-html5  
+https://issuu.com/unioneditorialformacion.es/docs/uf1481-issuu  
 
  ## Documentación HTML 
 https://www.w3schools.com/html/html_basic.asp  
