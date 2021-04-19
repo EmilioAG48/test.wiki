@@ -32,6 +32,7 @@ formularios
 CSS  
 consultar web: uniwebsidad para aprender CSS.  
 flukeout.. programa para practicar selectores. buscar en google.  
+seguir con ejercicios de freecodecamp...  
 
 
 
