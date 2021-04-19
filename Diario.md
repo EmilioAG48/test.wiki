@@ -31,7 +31,7 @@ asterisco que  afecta a todo el documento
 formularios  
 CSS  
 consultar web: uniwebsidad para aprender CSS.  
-flukeout.. programa para practicar selectores.  
+flukeout.. programa para practicar selectores. buscar en google.  
 
 
 
