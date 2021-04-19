@@ -1,6 +1,6 @@
 # ------------------------------ Diario del curso. ----------------  
 
-## 9/4/2021 Viernes.
+###  9/4/2021 Viernes.
 
 Llevamos tres días de clase  
 estamos con introducciones generales sobre todo lo que va ha ser el curso.  
@@ -8,15 +8,15 @@ estamos con introducciones generales sobre todo lo que va ha ser el curso.
 Nos hemos dado de alta en GitHub.  
 Comenzamos con etiquetas HTML, en w3shools.com  
 
-## 12/4/2021 Lunes  
+###  12/4/2021 Lunes  
 Hemos dado un montón de etiquetas nuevas.  
 hemos intentado hacer una página web, 
 
- ## 13/4/2021 Martes  
+ ### 13/4/2021 Martes  
 Estamos con Tablas y seguimos con Formularios  
 Ya empieza a haber mucho con lo que trabajar.  
 
-## 14/4/2021 Miércoles  
+###  14/4/2021 Miércoles  
 hacer ejercicios con todo lo que vamos dando.  
 ## 14/4/2021  Jueves  
 HTML Head    
