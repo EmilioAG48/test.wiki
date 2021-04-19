@@ -22,5 +22,6 @@ Traductor...: https://www.deepl.com/translator
 Comprobar si el código esta bien..: https://validator.w3.org/#validate_by_input  
 Editor de código..: http://htmlivecode.com/  
 Generador de tablas..: https://www.tablesgenerator.com/html_tables  
+http://desarrolloweb.dlsi.ua.es/  
 
 
