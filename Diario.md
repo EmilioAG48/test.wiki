@@ -12,13 +12,13 @@ Comenzamos con etiquetas HTML, en w3shools.com
 Hemos dado un montón de etiquetas nuevas.  
 hemos intentado hacer una página web, 
 
- ### 13/4/2021 Martes  
+### 13/4/2021 Martes  
 Estamos con Tablas y seguimos con Formularios  
 Ya empieza a haber mucho con lo que trabajar.  
 
 ###  14/4/2021 Miércoles  
 hacer ejercicios con todo lo que vamos dando.  
-## 14/4/2021  Jueves  
+### 14/4/2021  Jueves  
 HTML Head    
 HTML Classes  
 HTML id  
