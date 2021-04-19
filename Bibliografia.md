@@ -16,6 +16,8 @@ Referencias Generales Mozzilla: https://developer.mozilla.org/es/docs/Web/HTML/R
 ## Documentación CSS  
 https://www.w3schools.com/css/default.asp  
 css generator: se busca en internet programas que generan código, luego: copiar pegar código.  
+https://uniwebsidad.com/libros/css/capitulo-1  
+
 
 ### Herramientas   
 Traductor...: https://www.deepl.com/translator  
