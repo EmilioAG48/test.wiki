@@ -15,6 +15,7 @@ Acceso directo a: atributos. https://www.w3schools.com/tags/ref_attributes.asp
 -----------------------------https://developer.mozilla.org/es/docs/Web/HTML/Attributes  
 Referencias Generales Mozzilla: https://developer.mozilla.org/es/docs/Web/HTML/Reference  
 https://htmlcheatsheet.com/css/  
+atajos visual studio code..: https://docs.emmet.io/cheat-sheet/  
 
 ## Documentación CSS  
 https://www.w3schools.com/css/default.asp  
@@ -30,7 +31,7 @@ Comprobar si el código esta bien..: https://validator.w3.org/#validate_by_input
 Editor de código..: http://htmlivecode.com/  
 Generador de tablas..: https://www.tablesgenerator.com/html_tables  
 http://desarrolloweb.dlsi.ua.es/  
-atajos visual studio code..: https://docs.emmet.io/cheat-sheet/  
+
 
 ## Trabajo  
 https://talento.ildefe.es/ofertas-de-trabajo/  
