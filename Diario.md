@@ -42,7 +42,7 @@ seguir con ejercicios de freecodecamp...
 selectores css  
 3 Unidades de medida y colores...  
 HTML Media/video/audio..javascript dentro  en w3schools  
-seguir freecodecamp, html, css.  
+seguir haciendo... freecodecamp, html, css.  
 
 
 
