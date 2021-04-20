@@ -1,10 +1,8 @@
 ### Página del Profesor: Borja Lanza López.    
 https://github.com/bjlanza/IFCD0210/wiki/Enlaces  
-### Curso HTML en freecodecamp en proceso..  
-https://www.freecodecamp.org/learn/responsive-web-design/#basic-html-and-html5  
-  
   
  ## Documentación HTML 
+curso en proceso..: https://www.freecodecamp.org/learn/responsive-web-design/#basic-html-and-html5  
 https://www.w3schools.com/html/html_basic.asp  
 https://developer.mozilla.org/es/docs/Web/HTML  
 https://htmlreference.io/  
