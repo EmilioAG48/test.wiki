@@ -33,6 +33,7 @@ http://desarrolloweb.dlsi.ua.es/
 
 ## Trabajo  
 https://talento.ildefe.es/ofertas-de-trabajo/  
+linkedin  
 
 
 
