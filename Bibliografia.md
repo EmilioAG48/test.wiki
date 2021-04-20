@@ -21,6 +21,8 @@ https://www.w3schools.com/css/default.asp
 css generator: se busca en internet programas que generan código, luego: copiar pegar código.  
 Libro de CSS..: https://uniwebsidad.com/libros/css/capitulo-1  
 
+practicar CSS: https://flukeout.github.io/#  
+
 
 ### Herramientas   
 Traductor...: https://www.deepl.com/translator  
