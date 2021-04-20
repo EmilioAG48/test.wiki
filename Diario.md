@@ -39,6 +39,7 @@ seguir con ejercicios de freecodecamp...
 
 ### 20/4/2021 Martes  
 
+selectores css  
 
 
 
