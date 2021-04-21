@@ -31,6 +31,7 @@ practicar CSS: https://flukeout.github.io/#
 
 ## Documentación JavaScript  
 https://materials.campus.uoc.edu/daisy/Materials/PID_00220468/html5/PID_00220468.html  
+https://www.w3schools.com/js/default.asp  
 
 
 ### Herramientas   
