@@ -43,8 +43,8 @@ selectores css
 HTML Media/video/audio..javascript dentro  en w3schools  
 seguir haciendo... freecodecamp, html, css.  
 
-### 21/4/2021  
-javascript  
+### 21/4/2021 Miércoles  
+JavaScript  
 
 
 
