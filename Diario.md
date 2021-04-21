@@ -45,6 +45,8 @@ seguir haciendo... freecodecamp, html, css.
 
 ### 21/4/2021 Miércoles  
 JavaScript  
+practicar javascript en freecodecamp.  
+
 
 
 
