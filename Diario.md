@@ -38,12 +38,13 @@ flukeout.. programa para practicar selectores. buscar en google.
 seguir con ejercicios de freecodecamp...  
 
 ### 20/4/2021 Martes  
-
 selectores css  
 3 Unidades de medida y colores...  
 HTML Media/video/audio..javascript dentro  en w3schools  
 seguir haciendo... freecodecamp, html, css.  
 
+### 21/4/2021  
+javascript  
 
 
 
