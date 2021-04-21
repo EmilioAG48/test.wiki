@@ -2,17 +2,17 @@
 
 
 
-
-### 20/4/2021 Martes  
-selectores css  
-3 Unidades de medida y colores...  
-HTML Media/video/audio..javascript dentro  en w3schools  
-seguir haciendo... freecodecamp, html, css.  
+  
 
 ### 21/4/2021 Miércoles  
 JavaScript  
 practicar javascript en freecodecamp.  
 
+### 20/4/2021 Martes  
+selectores css  
+3 Unidades de medida y colores...  
+HTML Media/video/audio..javascript dentro  en w3schools  
+seguir haciendo... freecodecamp, html, css.
 ### 19/4/2021 Lunes  
 formularios  
 CSS  
@@ -47,9 +47,5 @@ estamos con introducciones generales sobre todo lo que va ha ser el curso.
 
 Nos hemos dado de alta en GitHub.  
 Comenzamos con etiquetas HTML, en w3shools.com  
-
-
-
-
 
 
