@@ -2,6 +2,7 @@
 ### 22/4/2021 Jueves  
 javascript  
 tabla, arrays... [0]  
+.length - 1  
 
 
 ### 21/4/2021 Miércoles  
