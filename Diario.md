@@ -5,6 +5,7 @@ tablas, arrays... [0]
 .length - 1  
  multi-dimensional array.  
 Manipulate Arrays With push()  
+JavaScript Variables  
 
 
 ### 21/4/2021 Miércoles  
