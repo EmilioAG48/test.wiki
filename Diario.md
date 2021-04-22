@@ -1,7 +1,7 @@
 
 ### 22/4/2021 Jueves  
 javascript  
-tabla, arrays... [0]  
+tablas, arrays... [0]  
 .length - 1  
 
 
