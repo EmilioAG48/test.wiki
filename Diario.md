@@ -1,6 +1,7 @@
 
 ### 26/4/2021 Lunes  
 JavaScript Data Types  
+JavaScript Data Types  
 
 
 ### 22/4/2021 Jueves  
