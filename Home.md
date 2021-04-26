@@ -1,1 +1,2 @@
-dd
+### Página del Profesor: Borja Lanza López.    
+https://github.com/bjlanza/IFCD0210/wiki/Enlaces  
