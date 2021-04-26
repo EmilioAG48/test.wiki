@@ -2,6 +2,7 @@
 ### 26/4/2021 Lunes  
 JavaScript Data Types  
 JavaScript Operators  
+push en freecodecamp.  
 
 
 ### 22/4/2021 Jueves  
