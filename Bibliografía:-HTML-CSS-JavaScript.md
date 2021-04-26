@@ -4,7 +4,8 @@ https://github.com/bjlanza/IFCD0210/wiki/Enlaces
 ## Cursos gratuitos  
 https://learndigital.withgoogle.com/activate/courses  
 https://capacitateparaelempleo.org/  
-  
+ https://www.coursera.org/promo/coursera-birthday-2021  
+
  ## Documentación HTML 
 curso en proceso..: https://www.freecodecamp.org/learn/responsive-web-design/#basic-html-and-html5  
 
