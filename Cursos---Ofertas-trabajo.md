@@ -10,8 +10,8 @@ https://www.udemy.com/course/aprende-a-crear-tu-web-desde-cero-con-html-y-css/?r
 
 https://www.udemy.com/course/iniciacion-a-la-programacion-con-javascript/?ranMID=39197&ranEAID=hL3Qp0zRBOc&ranSiteID=hL3Qp0zRBOc-jCozj5z4uLXLRkDe0lhxVQ&utm_source=aff-campaign&LSNPUBID=hL3Qp0zRBOc&utm_medium=udemyads&couponCode=JOSECODETECHABR  
 
-registrarse por si salen cursos gratuitos.  
-https://www.w3schools.com/css/default.asp  
+registrarse por si salen cursos gratuitos. https://www.w3schools.com/css/default.asp  
+
 
 
 
