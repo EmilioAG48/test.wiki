@@ -3,7 +3,7 @@
 JavaScript Data Types  
 JavaScript Operators  
 push en freecodecamp.  
-pop..  
+pop..  shift  
 
 
 ### 22/4/2021 Jueves  
