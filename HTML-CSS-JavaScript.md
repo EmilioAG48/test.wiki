@@ -11,12 +11,7 @@ https://issuu.com/unioneditorialformacion.es/docs/uf1481-issuu
 programas editar tablas..:  
 https://divtable.com/table-styler/  
 https://www.tablesgenerator.com/html_tables  
-
- Acceso directo a etiquetas: https://www.w3schools.com/tags/default.asp  
---------------------------- https://developer.mozilla.org/es/docs/Web/HTML/Element  
-Acceso directo a: atributos. https://www.w3schools.com/tags/ref_attributes.asp  
------------------------------https://developer.mozilla.org/es/docs/Web/HTML/Attributes  
-Referencias Generales Mozzilla: https://developer.mozilla.org/es/docs/Web/HTML/Reference  
+ 
 https://htmlcheatsheet.com/css/  
 atajos visual studio code..: https://docs.emmet.io/cheat-sheet/  
 Generador de tablas..: https://www.tablesgenerator.com/html_tables  
