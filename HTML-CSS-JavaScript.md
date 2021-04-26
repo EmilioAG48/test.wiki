@@ -1,12 +1,7 @@
 ### Página del Profesor: Borja Lanza López.    
 https://github.com/bjlanza/IFCD0210/wiki/Enlaces  
 
-## Cursos gratuitos  
-https://learndigital.withgoogle.com/activate/courses  
-https://capacitateparaelempleo.org/  
- https://www.coursera.org/promo/coursera-birthday-2021  
-
- ## Documentación HTML 
+## Documentación HTML 
 curso en proceso..: https://www.freecodecamp.org/learn/responsive-web-design/#basic-html-and-html5  
 
 https://www.w3schools.com/html/html_basic.asp  
@@ -49,9 +44,6 @@ Editor de código..: http://htmlivecode.com/
 http://desarrolloweb.dlsi.ua.es/  
 
 
-## Trabajo  
-https://talento.ildefe.es/ofertas-de-trabajo/  
-linkedin  
 
 
 
