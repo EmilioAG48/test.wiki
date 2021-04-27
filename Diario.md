@@ -2,6 +2,7 @@
 return  
 let, const,  
 hoisting videos youtube.  
+JavaScript Functions  
 
 
 ### 26/4/2021 Lunes  
