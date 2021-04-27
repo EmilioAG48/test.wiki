@@ -7,9 +7,7 @@ https://htmlreference.io/
 ## Documentación HTML 
 programas editar tablas..:  https://divtable.com/table-styler/  
 ------------------------- https://www.tablesgenerator.com/html_tables  
-Selectores CSS....:  https://htmlcheatsheet.com/css/  
- 
-atajos visual studio code..: 
+Selectores CSS....:  https://htmlcheatsheet.com/css/   
 
 ## Documentación CSS  
 https://www.w3schools.com/css/default.asp  
