@@ -4,8 +4,7 @@
 https://capacitateparaelempleo.org/  
 https://www.coursera.org/promo/coursera-birthday-2021  
 
- ### udemy  
-Hay ofertas de cursos gratis durante tiempo limitado..: https://www.udemy.com/  
+udemy..: Hay ofertas de cursos gratis durante tiempo limitado..: https://www.udemy.com/  
 
 ## Trabajo  
 https://talento.ildefe.es/ofertas-de-trabajo/  
