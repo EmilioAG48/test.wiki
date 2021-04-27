@@ -24,7 +24,7 @@ https://css4-selectors.com/selectors/
 practicar CSS: https://flukeout.github.io/#  
 
 ## Documentación JavaScript  
-https://materials.campus.uoc.edu/daisy/Materials/PID_00220468/html5/PID_00220468.html  
+uoc..: https://materials.campus.uoc.edu/daisy/Materials/PID_00220468/html5/PID_00220468.html  
 https://www.w3schools.com/js/default.asp  
 https://developer.mozilla.org/es/docs/Web/JavaScript  
 https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/  
