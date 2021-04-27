@@ -7,14 +7,14 @@ https://htmlreference.io/
 ## Documentación HTML 
 programas editar tablas..:  https://divtable.com/table-styler/  
 ------------------------- https://www.tablesgenerator.com/html_tables  
-Selectores CSS....:  https://htmlcheatsheet.com/css/   
+  
 
 ## Documentación CSS  
 https://www.w3schools.com/css/default.asp  
 css generator: se busca en internet programas que generan código, luego: copiar pegar código.  
 Libro de CSS..: https://uniwebsidad.com/libros/css/capitulo-1  
-https://css4-selectors.com/selectors/  
-practicar CSS: https://flukeout.github.io/#  
+Selectores CSS....:  https://htmlcheatsheet.com/css/  
+------------------:https://css4-selectors.com/selectors/  
 
 ## Documentación JavaScript  
 uoc..: https://materials.campus.uoc.edu/daisy/Materials/PID_00220468/html5/PID_00220468.html  
