@@ -16,8 +16,7 @@ Selectores CSS....:  https://htmlcheatsheet.com/css/
 
 ## Documentación JavaScript  
 https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/  
-https://cybmeta.com/var-let-y-const-en-javascript  
-https://developer.mozilla.org/es/docs/Web/JavaScript/Reference/Statements/let  
+Standard Style JavaScript...: https://standardjs.com/rules.html  
 youtube ..: https://www.youtube.com/watch?v=bvkY9ey83yY  
 
 
