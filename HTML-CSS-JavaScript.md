@@ -20,16 +20,3 @@ https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/
 Standard Style JavaScript...: https://standardjs.com/rules.html  
 youtube ..: https://www.youtube.com/watch?v=bvkY9ey83yY  
 
-
-### Herramientas   
-Traductor...: https://www.deepl.com/translator  
-Comprobar si el código esta bien..: https://validator.w3.org/#validate_by_input  
-Editor de código..: http://htmlivecode.com/  
-
-http://desarrolloweb.dlsi.ua.es/  
-
-
-
-
-
-
