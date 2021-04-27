@@ -5,11 +5,8 @@ https://developer.mozilla.org/es/docs/Web/HTML
 https://htmlreference.io/  
 
 ## Documentación HTML 
-https://issuu.com/unioneditorialformacion.es/docs/uf1481-issuu  
-
-programas editar tablas..:  
-https://divtable.com/table-styler/  
-https://www.tablesgenerator.com/html_tables  
+programas editar tablas..:  https://divtable.com/table-styler/  
+------------------------- https://www.tablesgenerator.com/html_tables  
  
 https://htmlcheatsheet.com/css/  
 atajos visual studio code..: https://docs.emmet.io/cheat-sheet/  
