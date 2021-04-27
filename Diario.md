@@ -1,5 +1,6 @@
 ### 27/4/2021 Martes  
 return  
+let, const,  
 
 
 ### 26/4/2021 Lunes  
