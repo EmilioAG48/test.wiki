@@ -2,9 +2,10 @@
 
 https://www.w3schools.com/html/html_basic.asp  
 https://developer.mozilla.org/es/docs/Web/HTML  
-https://htmlreference.io/  
+
 
 ## Documentación HTML 
+https://htmlreference.io/  
 programas editar tablas..:  https://divtable.com/table-styler/  
 ------------------------- https://www.tablesgenerator.com/html_tables  
   
