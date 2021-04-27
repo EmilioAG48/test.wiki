@@ -29,6 +29,7 @@ https://www.w3schools.com/js/default.asp
 https://developer.mozilla.org/es/docs/Web/JavaScript  
 https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/  
 https://cybmeta.com/var-let-y-const-en-javascript  
+https://developer.mozilla.org/es/docs/Web/JavaScript/Reference/Statements/let  
 
 ### Herramientas   
 Traductor...: https://www.deepl.com/translator  
