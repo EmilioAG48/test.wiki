@@ -1,12 +1,10 @@
-### Páginas WEB.  
-
-
-## Documentación HTML 
-curso en proceso..: https://www.freecodecamp.org/learn/responsive-web-design/#basic-html-and-html5  
+## Páginas WEB.  
 
 https://www.w3schools.com/html/html_basic.asp  
 https://developer.mozilla.org/es/docs/Web/HTML  
 https://htmlreference.io/  
+
+## Documentación HTML 
 https://issuu.com/unioneditorialformacion.es/docs/uf1481-issuu  
 
 programas editar tablas..:  
