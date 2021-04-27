@@ -30,6 +30,7 @@ https://developer.mozilla.org/es/docs/Web/JavaScript
 https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/  
 https://cybmeta.com/var-let-y-const-en-javascript  
 https://developer.mozilla.org/es/docs/Web/JavaScript/Reference/Statements/let  
+https://developer.mozilla.org/es/docs/Glossary/Hoisting  
 
 ### Herramientas   
 Traductor...: https://www.deepl.com/translator  
