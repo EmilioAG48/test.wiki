@@ -8,7 +8,7 @@ udemy (suelen ser cursos cortos).
  Hay ofertas de cursos gratis durante tiempo limitado..: https://www.udemy.com/  
 
 ## Trabajo  
-https://talento.ildefe.es/ofertas-de-trabajo/  
+Trabajo y Cursos: https://talento.ildefe.es/ofertas-de-trabajo/  
 boletin de empleo de castilla y leon.  
 linkedin  
 facebook  
