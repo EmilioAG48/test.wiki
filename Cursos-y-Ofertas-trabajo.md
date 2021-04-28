@@ -14,6 +14,10 @@ linkedin
 facebook  
 infojobs  
 Jairo Alonso: cyberseguridad industrial (s21Sec.)  
+Beatriz Marquez: recursos humanos de..: SIA, (INDRA).  
+Abel Gonzalez seguridad SIA.  
+
+
 
 
 
