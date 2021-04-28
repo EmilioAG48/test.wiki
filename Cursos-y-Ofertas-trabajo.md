@@ -13,6 +13,8 @@ boletin de empleo de castilla y leon.
 linkedin  
 facebook  
 infojobs  
+Jairo Alonso: cyberseguridad industrial (s21Sec.)  
+
 
 
 
