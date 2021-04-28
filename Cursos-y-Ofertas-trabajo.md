@@ -9,16 +9,16 @@ udemy (suelen ser cursos cortos).
 
 ## Trabajo  
 Trabajo y Cursos: https://talento.ildefe.es/ofertas-de-trabajo/  
-boletin de empleo de castilla y leon.  
-linkedin  
-facebook  
-infojobs  
+boletín de empleo de castilla y león.  
+LinkedIn  
+Facebook  
+InfoJobs  
 
 Mesa redonda ciberseguridad:  28/4/2021  
-Jairo Alonso: cyberseguridad industrial (s21Sec.)  
-Beatriz Marquez: recursos humanos de..: SIA, (INDRA).  
-Abel Gonzalez seguridad SIA.  
-Jose Antonio Cascallana.: telefónica. centro de innovacion de telefonica TECH C4IN en leon.  
+Jairo Alonso: ciberseguridad industrial (s21Sec.)  
+Beatriz Márquez: recursos humanos de..: SIA, (INDRA).  
+Abel González seguridad SIA.  
+José Antonio Cascallana.: telefónica. centro de innovación de telefónica TECH C4IN en león.  
   
 
 
