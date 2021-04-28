@@ -16,9 +16,9 @@ InfoJobs
 
 Mesa redonda ciberseguridad:  28/4/2021  
 Jairo Alonso: ciberseguridad industrial (s21Sec.)  
-Beatriz Márquez: recursos humanos de..: SIA, (INDRA).  
+Beatriz Márquez: RRHH de..: SIA, (INDRA).   (buscar en LinkedIn)   
 Abel González seguridad SIA.  
-José Antonio Cascallana.: telefónica. centro de innovación de telefónica TECH C4IN en león.  
+José Antonio Cascallana.: telefónica. centro de innovación de telefónica TECH C4IN en león.  (buscar en LinkedIn)  
   
 
 
