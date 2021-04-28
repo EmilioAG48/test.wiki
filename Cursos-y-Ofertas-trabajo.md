@@ -13,6 +13,7 @@ boletin de empleo de castilla y leon.
 linkedin  
 facebook  
 infojobs  
+Mesa redonda ciberseguridad:  28/4/2021  
 Jairo Alonso: cyberseguridad industrial (s21Sec.)  
 Beatriz Marquez: recursos humanos de..: SIA, (INDRA).  
 Abel Gonzalez seguridad SIA.  
