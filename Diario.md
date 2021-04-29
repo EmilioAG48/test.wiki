@@ -4,6 +4,7 @@ mi tienda de arte.... vende mucho por internet.  Victor Juarez.. seguir en linke
 hector rubio fernandez.  
 hp scds.  Miguel Angel Fernandez Gomez.  
 
+UOC... 3.6 operadores...  
 
 
 
