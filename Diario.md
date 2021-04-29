@@ -5,6 +5,7 @@ hector rubio fernandez.
 hp scds.  Miguel Angel Fernandez Gomez.  
 
 UOC... 3.6 operadores... Estudiar.  
+3.6.5.Operadores de bits (no hace falta estudiar)  
 
 
 
