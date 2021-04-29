@@ -1,5 +1,5 @@
 
-### 30/4/2021  
+### 30/4/2021 Viernes  
 
 ### 29/4/2021 Jueves  
 mi tienda de arte.... vende mucho por internet.  Victor Juarez.. seguir en linkedin??  
