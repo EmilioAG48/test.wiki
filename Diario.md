@@ -7,7 +7,7 @@ hp scds.  Miguel Angel Fernandez Gomez.
 UOC... 3.6 operadores... Estudiar.  
 3.6.5.Operadores de bits (no hace falta estudiar)  
 3.7.Estructuras de control condicionales  
-
+prestashop  
 
 
 ### 28/4/2021 Miercoles  
