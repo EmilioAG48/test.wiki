@@ -2,7 +2,8 @@
 ### 29/4/2021 Jueves  
 mi tienda de arte.... vende mucho por internet.  Victor Juarez.. seguir en linkedin??  
 hector rubio fernandez.  
-hp scds.  
+hp scds.  Miguel Angel Fernandez Gomez.  
+
 
 
 
