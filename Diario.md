@@ -2,9 +2,9 @@
 ### 30/4/2021 Viernes  
 
 ### 29/4/2021 Jueves  
-mi tienda de arte.... vende mucho por internet.  Victor Juarez.. seguir en linkedin??  
-hector rubio fernandez.  
-hp scds.  Miguel Angel Fernandez Gomez.  
+mi tienda de arte.... vende mucho por internet.  Víctor Juárez.. seguir en LinkedIn??  
+Héctor rubio Fernández.  
+hp scds.  Miguel Ángel Fernández Gómez.  
 
 UOC... 3.6 operadores... Estudiar.  
 3.6.5.Operadores de bits (no hace falta estudiar)  
@@ -12,7 +12,7 @@ UOC... 3.6 operadores... Estudiar.
 prestashop  
 
 
-### 28/4/2021 Miercoles  
+### 28/4/2021 Miércoles  
 ciberseguridad.  
 
 
