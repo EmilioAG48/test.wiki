@@ -4,10 +4,8 @@
 https://capacitateparaelempleo.org/  
 https://www.coursera.org/promo/coursera-birthday-2021  
 
-udemy (suelen ser cursos cortos).  
- Hay ofertas de cursos gratis durante tiempo limitado..: https://www.udemy.com/  
-chollometro.  
-https://www.chollometro.com/search?q=cursos  
+udemy..: https://www.udemy.com/  
+chollometro..: https://www.chollometro.com/search?q=cursos  
 
 ## Trabajo  
 (ildefe) Trabajo y Cursos: https://talento.ildefe.es/ofertas-de-trabajo/  
