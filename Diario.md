@@ -1,6 +1,6 @@
 
 ### 30/4/2021 Viernes  
-read, angular, vue.js, 
+read, angular, vue.js,  
 UOC... : 4.2.Funciones predefinidas  
 
 
