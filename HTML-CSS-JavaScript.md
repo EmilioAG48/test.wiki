@@ -3,7 +3,7 @@
 https://www.w3schools.com/html/html_basic.asp  
 https://developer.mozilla.org/es/docs/Web/HTML  
 https://uniwebsidad.com/  
-https://materials.campus.uoc.edu/daisy/Materials/PID_00220495/html5/PID_00220495.html#w31aab5b5  
+UOC..: https://materials.campus.uoc.edu/daisy/Materials/PID_00220495/html5/PID_00220495.html#w31aab5b5  
 https://www.freecodecamp.org/  
 Según versiones..: https://caniuse.com/  
 
