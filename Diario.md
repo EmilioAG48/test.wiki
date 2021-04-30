@@ -1,5 +1,10 @@
 
 ### 30/4/2021 Viernes  
+read, angular, vue.js, 
+
+
+
+
 
 ### 29/4/2021 Jueves  
 mi tienda de arte.... vende mucho por internet.  Víctor Juárez.. seguir en LinkedIn??  
