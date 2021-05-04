@@ -5,6 +5,7 @@ Prettier Formatter for Visual Studio Code , muy bueno, formatea el código le po
 Material Icon Theme  
 navegar en view, open settinsui, format y activar prettier  salvar.  
 navegador tor.  
+Testing Objects for Properties. repasar en freecodecamp est .  
 
 
 ### 3/5/2021 Lunes.  
