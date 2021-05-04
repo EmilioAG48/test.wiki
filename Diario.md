@@ -8,6 +8,7 @@ navegador tor.
 Testing Objects for Properties. repasar en freecodecamp est .  
 https://blog.enriqueoriol.com/wp-content/uploads/2016/05/Aprende-ES6-Javascript-moderno-Gu%C3%ADa-pr%C3%A1ctica.pdf  
 https://www.youtube.com/watch?v=AvkyOrWkuQc  
+https://medium.com/@manjuladube/understanding-deep-and-shallow-copy-in-javascript-13438bad941c  
 
 
 ### 3/5/2021 Lunes.  
