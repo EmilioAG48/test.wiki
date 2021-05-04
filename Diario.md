@@ -6,6 +6,7 @@ Material Icon Theme
 navegar en view, open settinsui, format y activar prettier  salvar.  
 navegador tor.  
 Testing Objects for Properties. repasar en freecodecamp est .  
+https://blog.enriqueoriol.com/wp-content/uploads/2016/05/Aprende-ES6-Javascript-moderno-Gu%C3%ADa-pr%C3%A1ctica.pdf  
 
 
 ### 3/5/2021 Lunes.  
