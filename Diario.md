@@ -2,7 +2,7 @@
 ### 4/5/2021 Martes.  
 instalar  
 Prettier Formatter for Visual Studio Code  
-Material Icon Theme
+Material Icon Theme  
 navegar en view, open settinsui, format y activar prettier  salvar.  
 
 
