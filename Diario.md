@@ -1,7 +1,7 @@
 
 ### 4/5/2021 Martes.  
 instalar  
-Prettier Formatter for Visual Studio Code  
+Prettier Formatter for Visual Studio Code , muy bueno, formatea el código le pone (;) que falten;lo sangra....  
 Material Icon Theme  
 navegar en view, open settinsui, format y activar prettier  salvar.  
 
