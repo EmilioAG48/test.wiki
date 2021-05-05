@@ -1,4 +1,6 @@
 
+### 6/5/2021 Jueves.  
+
 ### 5/5/2021 Miércoles.  
 https://developer.mozilla.org/es/docs/Web/JavaScript/Guide  
 math.. estudiar.  
