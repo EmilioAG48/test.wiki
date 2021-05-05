@@ -2,6 +2,7 @@
 ### 5/5/2021 Miércoles.  
 https://developer.mozilla.org/es/docs/Web/JavaScript/Guide  
 math.. estudiar.  
+https://materials.campus.uoc.edu/daisy/Materials/PID_00220496/html5/PID_00220496.html#w31aab9b5b3  
 
 
 ### 4/5/2021 Martes.  
