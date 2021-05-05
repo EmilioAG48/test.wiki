@@ -9,7 +9,7 @@ dom https://www.youtube.com/watch?v=OqfhPpJeJ-c
 https://github.com/DorianDesings/js2018  
 https://www.youtube.com/watch?v=_aMg42Zqxa8  
 speed operator.  
-
+https://www.w3schools.com/js/js_functions.asp  
 
 ### 4/5/2021 Martes.  
 https://blog.enriqueoriol.com/wp-content/uploads/2016/05/Aprende-ES6-Javascript-moderno-Gu%C3%ADa-pr%C3%A1ctica.pdf  
