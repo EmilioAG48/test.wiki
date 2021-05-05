@@ -5,6 +5,7 @@ math.. estudiar.
 https://materials.campus.uoc.edu/daisy/Materials/PID_00220496/html5/PID_00220496.html#w31aab9b5b3  
 dom https://www.youtube.com/watch?v=OqfhPpJeJ-c    
 https://github.com/DorianDesings/js2018  
+https://www.youtube.com/watch?v=_aMg42Zqxa8  
 
 
 ### 4/5/2021 Martes.  
