@@ -25,6 +25,8 @@ https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/
 
 **Guia javascript** ..: https://developer.mozilla.org/es/docs/Web/JavaScript/Guide  
 
+https://blog.enriqueoriol.com/wp-content/uploads/2016/05/Aprende-ES6-Javascript-moderno-Gu%C3%ADa-pr%C3%A1ctica.pdf  
+
 Standard Style JavaScript...: https://standardjs.com/rules.html  
 youtube ..: https://www.youtube.com/watch?v=bvkY9ey83yY  
 
