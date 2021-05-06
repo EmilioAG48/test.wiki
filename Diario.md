@@ -4,8 +4,7 @@
 scds de hp.  seguir en linkedin a trabajadores.  
 angular, vue,react...  
 scrum.. https://certiprof.com/  
-fullstack.
-
+fullstack.  
 
 
 ### 5/5/2021 Miércoles.  
