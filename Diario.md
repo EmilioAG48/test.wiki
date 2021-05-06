@@ -9,6 +9,8 @@ laravel: framework
 portfolio. en github, tener cosas hechas para que las vean  
 material icon theme. añadir extensión a visual studio code.  
 
+https://developer.mozilla.org/es/docs/Web/JavaScript/Reference/Operators/Spread_syntax  
+
 
 ### 5/5/2021 Miércoles.  
 https://developer.mozilla.org/es/docs/Web/JavaScript/Guide  
