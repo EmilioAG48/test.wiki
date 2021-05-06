@@ -1,6 +1,10 @@
 
 ### 6/5/2021 Jueves.  
-"conexion tierrina". en linkedin, trabajo como amigos.  
+"conexion tierrina". en linkedin, trabajo como amigos. parecido boca a boca.  
+scds de hp.  seguir en linkedin a trabajadores.  
+angular, view,react...  
+scrum.. https://certiprof.com/  
+
 
 
 
