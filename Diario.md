@@ -2,12 +2,6 @@
 ### 6/5/2021 Jueves.  
 "conexion tierrina". en linkedin, trabajo como amigos. parecido boca a boca.  
 scds de hp.  seguir en linkedin a trabajadores.  
-angular, vue,react...  
-scrum.. https://certiprof.com/  
-fullstack.  
-laravel: framework  
-portfolio. en github, tener cosas hechas para que las vean  
-**material icon theme**. añadir extensión a visual studio code.  
 
 https://developer.mozilla.org/es/docs/Web/JavaScript/Reference/Global_Objects/Map  
 https://developer.mozilla.org/es/docs/Web/JavaScript/Reference/Operators/Spread_syntax  
