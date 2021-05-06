@@ -23,7 +23,6 @@ https://www.youtube.com/watch?v=AvkyOrWkuQc
 https://medium.com/@manjuladube/understanding-deep-and-shallow-copy-in-javascript-13438bad941c  
 https://www.w3schools.com/JS/js_object_constructors.asp  
 
-
 ### 3/5/2021 Lunes.  
 https://materials.campus.uoc.edu/daisy/Materials/PID_00220498/html5/PID_00220498.html#w31aab7b5  
 2.1.El modelo orientado a objetos  
@@ -31,13 +30,9 @@ https://materials.campus.uoc.edu/daisy/Materials/PID_00220498/html5/PID_00220498
 https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Arrow_functions  
 https://www.youtube.com/watch?v=TAFKy1DWVuk  
 
-
 ### 30/4/2021 Viernes  
 read, angular, vue.js,  
 UOC... : 4.2.Funciones predefinidas  
-
-
-
 
 ### 29/4/2021 Jueves  
 mi tienda de arte.... vende mucho por internet.  Víctor Juárez.. seguir en LinkedIn??  
@@ -49,17 +44,14 @@ UOC... 3.6 operadores... Estudiar.
 3.7.Estructuras de control condicionales  
 prestashop  
 
-
 ### 28/4/2021 Miércoles  
 ciberseguridad.  
-
 
 ### 27/4/2021 Martes  
 return  
 let, const,  
 hoisting videos youtube.  
 JavaScript Functions  
-
 
 ### 26/4/2021 Lunes  
 JavaScript Data Types  
@@ -74,7 +66,6 @@ tablas, arrays... [0]
  multi-dimensional array.  
 Manipulate Arrays With push()  
 JavaScript Variables  let constantnn
-
 
 ### 21/4/2021 Miércoles  
 JavaScript  
