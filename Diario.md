@@ -5,6 +5,8 @@ scds de hp.  seguir en linkedin a trabajadores.
 angular, vue,react...  
 scrum.. https://certiprof.com/  
 fullstack.  
+laravel: framework  
+portfolio. en github, tener cosas hechas para que las vean  
 
 
 ### 5/5/2021 Miércoles.  
