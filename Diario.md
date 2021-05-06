@@ -11,6 +11,8 @@ material icon theme. añadir extensión a visual studio code.
 
 https://developer.mozilla.org/es/docs/Web/JavaScript/Reference/Global_Objects/Map  
 https://developer.mozilla.org/es/docs/Web/JavaScript/Reference/Operators/Spread_syntax  
+https://developer.mozilla.org/es/docs/Web/API/Document/querySelector  
+https://developer.mozilla.org/es/docs/Web/API/Document/querySelectorAll  
 
 
 ### 5/5/2021 Miércoles.  
