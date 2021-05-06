@@ -13,6 +13,8 @@ https://developer.mozilla.org/es/docs/Web/JavaScript/Reference/Global_Objects/Ma
 https://developer.mozilla.org/es/docs/Web/JavaScript/Reference/Operators/Spread_syntax  
 https://developer.mozilla.org/es/docs/Web/API/Document/querySelector  
 https://developer.mozilla.org/es/docs/Web/API/Document/querySelectorAll  
+video 27..  
+
 
 
 ### 5/5/2021 Miércoles.  
