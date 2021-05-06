@@ -21,7 +21,7 @@ https://www.youtube.com/watch?v=_aMg42Zqxa8
 clase 26 eventos.  
 https://www.youtube.com/watch?v=Up67WpXIy70&list=PLROIqh_5RZeBAnmi0rqLkyZIAVmT5lZxG&index=27  
 https://developer.mozilla.org/es/docs/Web/Events  
-
+clase 27 eventos.
 
 
 
