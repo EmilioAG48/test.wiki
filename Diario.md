@@ -14,6 +14,7 @@ https://developer.mozilla.org/es/docs/Web/JavaScript/Reference/Operators/Spread_
 https://developer.mozilla.org/es/docs/Web/API/Document/querySelector  
 https://developer.mozilla.org/es/docs/Web/API/Document/querySelectorAll  
 video 25..  
+setAttribute.  
 dom https://www.youtube.com/watch?v=OqfhPpJeJ-c    
 https://github.com/DorianDesings/js2018  
 https://www.youtube.com/watch?v=_aMg42Zqxa8  
