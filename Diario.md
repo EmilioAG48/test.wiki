@@ -13,7 +13,7 @@ https://developer.mozilla.org/es/docs/Web/JavaScript/Reference/Global_Objects/Ma
 https://developer.mozilla.org/es/docs/Web/JavaScript/Reference/Operators/Spread_syntax  
 https://developer.mozilla.org/es/docs/Web/API/Document/querySelector  
 https://developer.mozilla.org/es/docs/Web/API/Document/querySelectorAll  
-clase 25..  
+clase 25..  atributos y clases.  
 setAttribute.  
 dom https://www.youtube.com/watch?v=OqfhPpJeJ-c    
 https://github.com/DorianDesings/js2018  
