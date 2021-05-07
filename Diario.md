@@ -9,6 +9,7 @@ Clase 28:
 https://www.youtube.com/watch?v=XydYN4ZQL9s&list=PLROIqh_5RZeBAnmi0rqLkyZIAVmT5lZxG&index=29  
 clase 29:  
 https://www.youtube.com/watch?v=ZgomZF_Eaao&list=PLROIqh_5RZeBAnmi0rqLkyZIAVmT5lZxG&index=30  
+clase 30:  
 
 
 
