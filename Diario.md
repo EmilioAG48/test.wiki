@@ -11,6 +11,8 @@ clase 29:
 https://www.youtube.com/watch?v=ZgomZF_Eaao&list=PLROIqh_5RZeBAnmi0rqLkyZIAVmT5lZxG&index=30  
 clase 30:  DOM - Insertar, clonar y borrar elementos - Curso básico de JavaScript 2019  
 https://www.youtube.com/watch?v=NnRd-glMupU&list=PLROIqh_5RZeBAnmi0rqLkyZIAVmT5lZxG&index=31  
+31 - Objetos nativos y timers - Curso básico de JavaScript 2019  
+https://www.youtube.com/watch?v=DxcnQD-fmOg&list=PLROIqh_5RZeBAnmi0rqLkyZIAVmT5lZxG&index=32  
 
 
 
