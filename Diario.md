@@ -4,6 +4,7 @@
 https://developer.mozilla.org/es/docs/Web/JavaScript/Data_structures  
 https://github.com/leonardomso/33-js-concepts  
 Symbol.... 
+https://google.github.io/styleguide/jsguide.html  
 
 
 
