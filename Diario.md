@@ -13,6 +13,8 @@ clase 30:  DOM - Insertar, clonar y borrar elementos - Curso básico de JavaScri
 https://www.youtube.com/watch?v=NnRd-glMupU&list=PLROIqh_5RZeBAnmi0rqLkyZIAVmT5lZxG&index=31  
 31 - Objetos nativos y timers - Curso básico de JavaScript 2019  
 https://www.youtube.com/watch?v=DxcnQD-fmOg&list=PLROIqh_5RZeBAnmi0rqLkyZIAVmT5lZxG&index=32  
+para repasar.  
+https://www.w3schools.com/js/js_window.asp  
 
 
 
