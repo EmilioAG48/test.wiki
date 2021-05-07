@@ -2,6 +2,8 @@
 ### 7/5/2021 Viernes.  
 **tipo datos** en javascript.  
 https://developer.mozilla.org/es/docs/Web/JavaScript/Data_structures  
+https://github.com/leonardomso/33-js-concepts  
+
 
 
 
