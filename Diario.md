@@ -1,4 +1,10 @@
 
+### 7/5/2021 Viernes.  
+
+
+
+
+
 ### 6/5/2021 Jueves.  
 "conexion tierrina". en linkedin, trabajo como amigos. parecido boca a boca.  
 scds de hp.  seguir en linkedin a trabajadores.  
