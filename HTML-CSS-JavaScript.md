@@ -30,6 +30,7 @@ https://blog.enriqueoriol.com/wp-content/uploads/2016/05/Aprende-ES6-Javascript-
 Standard Style JavaScript...: https://standardjs.com/rules.html  
 youtube ..: https://www.youtube.com/watch?v=bvkY9ey83yY  
 
-https://github.com/leonardomso/33-js-concepts 
+https://github.com/leonardomso/33-js-concepts  
 https://google.github.io/styleguide/jsguide.html  
+
 
