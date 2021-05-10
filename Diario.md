@@ -9,6 +9,10 @@ https://github.com/DorianDesings/js2018/commit/d514a3907e4dac7f23a2d6052d988f72d
 https://www.youtube.com/watch?v=DxcnQD-fmOg&list=PLROIqh_5RZeBAnmi0rqLkyZIAVmT5lZxG&index=33  
 
 linkedin: activar notificaciones,  
+Magento, Pretashop, shopyd.  
+Ajax, soar, rest.  
+Angular es framework de javascript.
+react: librería.  
 
 
 
