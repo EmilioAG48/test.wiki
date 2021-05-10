@@ -4,6 +4,7 @@ funciones flecha o lambda.
 **DOM:** https://www.w3schools.com/js/js_htmldom.asp  
 **selectores:** https://www.w3schools.com/cssref/css_selectors.asp  
  ............ https://developer.mozilla.org/es/docs/Learn/CSS/Building_blocks/Selectors  
+https://github.com/DorianDesings/js2018/commit/d514a3907e4dac7f23a2d6052d988f72db2543af  
 
 
 
