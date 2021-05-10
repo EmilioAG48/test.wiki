@@ -4,6 +4,7 @@ funciones flecha o lambda.
 **DOM:** https://www.w3schools.com/js/js_htmldom.asp  
 **selectores:** https://www.w3schools.com/cssref/css_selectors.asp  
  ............ https://developer.mozilla.org/es/docs/Learn/CSS/Building_blocks/Selectors  
+31 - Objetos nativos y timers - Curso básico de JavaScript 2019   
 https://github.com/DorianDesings/js2018/commit/d514a3907e4dac7f23a2d6052d988f72db2543af  
 https://www.youtube.com/watch?v=DxcnQD-fmOg&list=PLROIqh_5RZeBAnmi0rqLkyZIAVmT5lZxG&index=33  
 
