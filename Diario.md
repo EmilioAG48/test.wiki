@@ -1,6 +1,7 @@
 
 ### 10/5/2021 Lunes.  
 funciones flecha o lambda.  
+https://www.w3schools.com/js/js_htmldom.asp  
 
 
 
