@@ -1,4 +1,9 @@
 
+### 10/5/2021 Lunes.  
+
+
+
+
 ### 7/5/2021 Viernes.  
 **tipo datos** en javascript.  
 https://developer.mozilla.org/es/docs/Web/JavaScript/Data_structures  
