@@ -1,5 +1,6 @@
 
 ### 10/5/2021 Lunes.  
+funciones flecha o lambda.  
 
 
 
