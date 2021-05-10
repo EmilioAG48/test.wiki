@@ -3,6 +3,7 @@
 funciones flecha o lambda.  
 **DOM:** https://www.w3schools.com/js/js_htmldom.asp  
 **selectores:** https://www.w3schools.com/cssref/css_selectors.asp  
+ ............ https://developer.mozilla.org/es/docs/Learn/CSS/Building_blocks/Selectors  
 
 
 
