@@ -11,7 +11,7 @@ https://www.youtube.com/watch?v=DxcnQD-fmOg&list=PLROIqh_5RZeBAnmi0rqLkyZIAVmT5l
 linkedin: activar notificaciones,  
 Magento, Pretashop, shopyd.  
 Ajax, soar, rest.  
-Angular es framework de javascript.
+Angular es framework de javascript.  
 react: librería.  
 
 
