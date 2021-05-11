@@ -1,5 +1,6 @@
 
 ### 11/5/2021 Martes.  
+https://www.w3schools.com/js/tryit.asp?filename=tryjs_dom_htmlcollection_loop  
 
 
 
