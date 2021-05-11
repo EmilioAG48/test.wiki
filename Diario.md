@@ -9,6 +9,7 @@ https://developer.mozilla.org/es/docs/Web/API/Element/classList
 
 cambiar pulsador intro.  
 logotipo google, color de fondo.  
+repasar atajos teclas crear listas. sintaxis.  
 
 
 ### 10/5/2021 Lunes.  
