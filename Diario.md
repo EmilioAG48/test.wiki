@@ -6,8 +6,9 @@ https://github.com/DorianDesings/js2018/commit/a01a639bc874fded90b257f866cbb0a81
 css seudoclases y selectores css. buscar su video.  
 https://github.com/DorianDesings/js2018/tree/master/Clase%2025  
 https://developer.mozilla.org/es/docs/Web/API/Element/classList  
-cambiar pulsador intro.  
 
+cambiar pulsador intro.  
+logotipo google, color de fondo.  
 
 
 ### 10/5/2021 Lunes.  
