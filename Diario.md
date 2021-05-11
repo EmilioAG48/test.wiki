@@ -5,6 +5,7 @@ https://www.youtube.com/watch?v=_aMg42Zqxa8&list=PLROIqh_5RZeBAnmi0rqLkyZIAVmT5l
 https://github.com/DorianDesings/js2018/commit/a01a639bc874fded90b257f866cbb0a812fc3e72  
 css seudoclases y selectores css. buscar su video.  
 https://github.com/DorianDesings/js2018/tree/master/Clase%2025  
+https://developer.mozilla.org/es/docs/Web/API/Element/classList  
 
 
 
