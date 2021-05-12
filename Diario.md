@@ -4,8 +4,8 @@ preparar curriculum.
 validador html practicar.  validator.  
 estado de los enlaces....  
 tablegenerator.  
-https://divtable.com/generator/  
-https://www.tablesgenerator.com/html_tables  
+https://divtable.com/generator/ ... mejor para stylos.  
+https://www.tablesgenerator.com/html_tables .. mejor para diseñar.  
 
 
 
