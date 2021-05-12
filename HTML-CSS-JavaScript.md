@@ -12,7 +12,7 @@ Según versiones..: https://caniuse.com/
 
 ## Documentación HTML 
 https://htmlreference.io/  
-programas editar tablas..:  https://divtable.com/table-styler/  
+**programas editar tablas..:**  https://divtable.com/table-styler/  
 ------------------------- https://www.tablesgenerator.com/html_tables  
   
 
