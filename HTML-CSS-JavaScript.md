@@ -4,6 +4,9 @@ https://www.w3schools.com/html/html_basic.asp
 https://developer.mozilla.org/es/docs/Web/HTML  
 https://uniwebsidad.com/   
 
+en el github se puede buscar por ejemplo prompt y te sacaa todos los contenido que lo contienen. podemos sacar subrutinas.  
+https://github.com/DorianDesings/js2018  para encontrar algunas rutinas hechas.  
+
 https://www.freecodecamp.org/  
 Según versiones..: https://caniuse.com/  
 
