@@ -5,6 +5,7 @@ validador html practicar.  validator.
 estado de los enlaces....  
 tablegenerator.  
 https://divtable.com/generator/  
+https://www.tablesgenerator.com/html_tables  
 
 
 
