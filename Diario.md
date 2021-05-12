@@ -1,4 +1,8 @@
 
+### 12/5/2021 Miércoles  
+
+
+
 ### 11/5/2021 Martes.  
 https://www.w3schools.com/js/tryit.asp?filename=tryjs_dom_htmlcollection_loop  
 https://www.youtube.com/watch?v=_aMg42Zqxa8&list=PLROIqh_5RZeBAnmi0rqLkyZIAVmT5lZxG&index=25  
