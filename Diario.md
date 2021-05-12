@@ -8,7 +8,8 @@ https://divtable.com/generator/ ... mejor para stylos.
 https://www.tablesgenerator.com/html_tables .. mejor para diseñar.  
 en youtube  compartir sacamos enlaces para video.  
 prompt  
-en el github se puede buscar por ejemplo prompt y te sacaa todos los contenido que lo contienen.  
+en el github se puede buscar por ejemplo prompt y te sacaa todos los contenido que lo contienen. podemos sacar subrutinas.  
+
 
 
 ### 11/5/2021 Martes.  
