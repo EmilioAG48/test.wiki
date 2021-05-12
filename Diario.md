@@ -1,5 +1,7 @@
 
 ### 12/5/2021 Miércoles  
+preparar curriculum.  
+validador html practicar.  
 
 
 
