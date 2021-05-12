@@ -10,6 +10,7 @@ en youtube  compartir sacamos enlaces para video.
 prompt  
 en el github se puede buscar por ejemplo prompt y te sacaa todos los contenido que lo contienen. podemos sacar subrutinas.  
 https://github.com/DorianDesings/js2018  para encontrar algunas rutinas hechas.  
+repasar con dorian en youtube.  
 
 repasar las tabla con todas las funciones. 
 clases.  
