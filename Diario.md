@@ -7,7 +7,7 @@ tablegenerator.
 https://divtable.com/generator/ ... mejor para stylos.  
 https://www.tablesgenerator.com/html_tables .. mejor para diseñar.  
 en youtube  compartir sacamos enlaces para video.  
-
+prompt  
 
 
 ### 11/5/2021 Martes.  
