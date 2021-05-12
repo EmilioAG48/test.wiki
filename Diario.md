@@ -4,6 +4,7 @@ preparar curriculum.
 validador html practicar.  validator.  
 estado de los enlaces....  
 tablegenerator.  
+https://divtable.com/generator/  
 
 
 
