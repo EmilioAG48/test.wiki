@@ -9,6 +9,8 @@ https://www.tablesgenerator.com/html_tables .. mejor para diseñar.
 en youtube  compartir sacamos enlaces para video.  
 prompt  
 en el github se puede buscar por ejemplo prompt y te sacaa todos los contenido que lo contienen. podemos sacar subrutinas.  
+https://github.com/DorianDesings/js2018  para encontrar algunas rutinas hechas.  
+
 repasar las tabla con todas las funciones.  
 
 
