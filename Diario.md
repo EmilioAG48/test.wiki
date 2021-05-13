@@ -5,6 +5,7 @@ while
 usar github de Dorian para buscar funciones o ayudas con lo que tiene hecho.  
 repasar : fragment.  
 https://github.com/DorianDesings/js2018/blob/d79de46300cf3e00a5b5c436acf149875b02eb37/Clase%2028/scripts.js  
+estudiar las clasess..  
 
 
 
