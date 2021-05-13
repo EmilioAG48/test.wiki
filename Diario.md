@@ -1,4 +1,8 @@
 
+### 13/5/2021 Jueves  
+
+
+
 ### 12/5/2021 Miércoles  
 preparar curriculum.  
 validador html practicar.  validator.  
