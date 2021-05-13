@@ -1,5 +1,7 @@
 
 ### 13/5/2021 Jueves  
+comparar numeros,usar (parseInt), prompt, el if, else if, else mayor, menor, igual.  
+while  
 
 
 
