@@ -2,6 +2,8 @@
 ### 13/5/2021 Jueves  
 comparar numeros,usar (parseInt), prompt, el if, else if, else mayor, menor, igual.  
 while  
+usar github de Dorian para buscar funciones o ayudas con lo que tiene hecho.  
+
 
 
 
