@@ -9,6 +9,8 @@ como se quiere que todo el mundo pueda acceder hay que facilitarlo.
 las acciones esten juntas, botones cercanos etc.  
 
 necesitamos saber que es importante y que no, no hacer un puzzle.  
+https://developer.mozilla.org/es/docs/Web/Accessibility  
+https://materials.campus.uoc.edu/daisy/Materials/PID_00280562/html5/PID_00280562.html  
 
 
 
