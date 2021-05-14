@@ -9,13 +9,14 @@ como se quiere que todo el mundo pueda acceder hay que facilitarlo.
 las acciones estén juntas, botones cercanos etc.  
 
 necesitamos saber que es importante y que no, no hacer un puzle.  
+no siempre será simple, a veces se necesitará formación, por ejemplo pilotar un avión, pero es usable.  
 
 https://developer.mozilla.org/es/docs/Web/Accessibility  
 
 https://materials.campus.uoc.edu/daisy/Materials/PID_00280562/html5/PID_00280562.html  
 1.2.Definición de usabilidad  
 
-no siempre será simple, a veces se necesitará formación, por ejemplo pilotar un avión, pero es usable.  
+
 
 
 
