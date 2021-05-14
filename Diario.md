@@ -17,7 +17,7 @@ no siempre será simple, a veces se necesitará formación, por ejemplo pilotar 
 
 
 
-### ---------
+### --------- preparar para el examen.  
 insertar elementos en selector. desplegable. https://github.com/DorianDesings/js2018/commit/15b70dbdaf3d1fbd141b7552c9fd15a990a3368a  
 evento en 6 divs pintando de color al pulsar.. https://github.com/DorianDesings/js2018/commit/ebb02be43aedff10f707643b2e6fce17d766e8ad  
 
