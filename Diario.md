@@ -12,6 +12,8 @@ necesitamos saber que es importante y que no, no hacer un puzzle.
 https://developer.mozilla.org/es/docs/Web/Accessibility  
 https://materials.campus.uoc.edu/daisy/Materials/PID_00280562/html5/PID_00280562.html  
 
+no siempre sera simple, a veces se necesitará formacion, por ejemplo pilotar un avión, pero es usable.  
+
 
 
 ### ---------
