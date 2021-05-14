@@ -16,6 +16,7 @@ https://developer.mozilla.org/es/docs/Web/Accessibility
 https://materials.campus.uoc.edu/daisy/Materials/PID_00280562/html5/PID_00280562.html  
 1.El concepto de usabilidad  
 1.2.Definición de usabilidad  
+1.3.Estándares internacionales  
 
 
 
