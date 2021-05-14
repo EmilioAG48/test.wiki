@@ -1,6 +1,7 @@
 
 ### 14/5/2021 Viernes.  
 Comenzamos con **accesibilidad.**  
+accesibilidad: facil acceso, tenemos 5 sentidos, distinguimos bien los colores, oimos bien, movemos el raton, pero hay gente que no distingue los colores o no puede usar la voz...  
 
 
 
