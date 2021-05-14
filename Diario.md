@@ -6,13 +6,13 @@ Comenzamos con **accesibilidad.** **usabilidad**
 como se quiere que todo el mundo pueda acceder hay que facilitarlo.  
 
 **Usabilidad**: que sea fácil de usar, no necesario explicar mucho.  
-las acciones esten juntas, botones cercanos etc.  
+las acciones estén juntas, botones cercanos etc.  
 
-necesitamos saber que es importante y que no, no hacer un puzzle.  
+necesitamos saber que es importante y que no, no hacer un puzle.  
 https://developer.mozilla.org/es/docs/Web/Accessibility  
 https://materials.campus.uoc.edu/daisy/Materials/PID_00280562/html5/PID_00280562.html  
 
-no siempre sera simple, a veces se necesitará formacion, por ejemplo pilotar un avión, pero es usable.  
+no siempre será simple, a veces se necesitará formación, por ejemplo pilotar un avión, pero es usable.  
 
 
 
@@ -21,9 +21,9 @@ insertar elementos en selector. desplegable. https://github.com/DorianDesings/js
 evento en 6 divs pintando de color al pulsar.. https://github.com/DorianDesings/js2018/commit/ebb02be43aedff10f707643b2e6fce17d766e8ad  
 
 ### 13/5/2021 Jueves  
-comparar numeros,usar (parseInt), prompt, el if, else if, else mayor, menor, igual.  
+comparar números, usar (parseInt), prompt, el if, else if, else mayor, menor, igual.  
 while  
-usar github de Dorian para buscar funciones o ayudas con lo que tiene hecho.  
+usar GitHub de Dorian para buscar funciones o ayudas con lo que tiene hecho.  
 repasar : fragment.  
 https://github.com/DorianDesings/js2018/blob/d79de46300cf3e00a5b5c436acf149875b02eb37/Clase%2028/scripts.js  
 estudiar las clasess..  
@@ -32,7 +32,7 @@ estudiar las clasess..
 
 
 ### 12/5/2021 Miércoles  
-preparar curriculum.  
+preparar currículo.  
 validador html practicar.  validator.  
 estado de los enlaces....  
 tablegenerator.  
@@ -42,7 +42,7 @@ en youtube  compartir sacamos enlaces para video.
 prompt  
 en el github se puede buscar por ejemplo prompt y te sacaa todos los contenido que lo contienen. podemos sacar subrutinas.  
 https://github.com/DorianDesings/js2018  para encontrar algunas rutinas hechas.  
-repasar con dorian en youtube.  
+repasar con Dorian en YouTube.  
 
 repasar las tabla con todas las funciones. 
 clases.  
