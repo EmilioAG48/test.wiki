@@ -18,6 +18,7 @@ no siempre será simple, a veces se necesitará formación, por ejemplo pilotar 
 
 
 ### --------- preparar para el examen.  
+
 cuando nacio internet  
 donde..  
 html tiene hipervinculos lo diferencia de otros lenguajes . la (a) se tipica de html. el enlazar con otras páginas.  
@@ -26,6 +27,8 @@ en el 95 se lanza windows 95, cambio el mercado, hubo un boom.
 insertar elementos en selector. desplegable. https://github.com/DorianDesings/js2018/commit/15b70dbdaf3d1fbd141b7552c9fd15a990a3368a  
 evento en 6 divs pintando de color al pulsar.. https://github.com/DorianDesings/js2018/commit/ebb02be43aedff10f707643b2e6fce17d766e8ad  
 
+### ---------------------------  
+
 ### 13/5/2021 Jueves  
 comparar números, usar (parseInt), prompt, el if, else if, else mayor, menor, igual.  
 while  
@@ -33,9 +36,6 @@ usar GitHub de Dorian para buscar funciones o ayudas con lo que tiene hecho.
 repasar : fragment.  
 https://github.com/DorianDesings/js2018/blob/d79de46300cf3e00a5b5c436acf149875b02eb37/Clase%2028/scripts.js  
 estudiar las clasess..  
-
-### ---------------------------  
-
 
 ### 12/5/2021 Miércoles  
 preparar currículo.  
