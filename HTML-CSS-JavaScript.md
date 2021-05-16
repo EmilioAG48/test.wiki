@@ -19,7 +19,7 @@ https://htmlreference.io/
 ## Documentación CSS  
 Selectores CSS....:  https://htmlcheatsheet.com/css/  
 ------------------:https://css4-selectors.com/selectors/  
-Borja Enlaces animaciones CSS hay videotutoriales.  
+https://es.wikipedia.org/wiki/Colores_web   
 
 
 ## Documentación JavaScript  
