@@ -39,7 +39,8 @@ a veces mucha simplicidad no es más usable.
 
 2.1.3.Utilidad, usabilidad y aceptabilidad  
 2.2.Perspectivas en usabilidad  
-2.3.Dimensiones en usabilidad  
+**2.3.Dimensiones en usabilidad ** 
+facilidad de aprendizaje, eficiencia, facilidad para ser recordado, eficacia, satisfacción  
 
 
 
