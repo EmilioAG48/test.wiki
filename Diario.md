@@ -2,6 +2,13 @@
 ### 17/5/2021 Lunes  
 packt: hay libro gratuito css para descargar.  
 
+antes pensaban que el uso eficiente del ordenador se conseguía con un arduo entrenamiento. dilema de huderback?  
+
+la mayoría de las funciones deben ser aprendidas rápidamente, luego la profesionalidad ya se tarda más. sería los menus mas profundos. se dice
+que el 80% se aprende rápido, luego el 20% se tarda mucho más.  
+
+
+
 
 ### 14/5/2021 Viernes.  
 Comenzamos con **accesibilidad.** **usabilidad**  
