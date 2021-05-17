@@ -2,6 +2,8 @@
 ### 17/5/2021 Lunes  
 packt: hay libro gratuito css para descargar.  
 
+https://materials.campus.uoc.edu/daisy/Materials/PID_00280562/html5/PID_00280562.html#w31aab5b7  
+
 antes pensaban que el uso eficiente del ordenador se conseguía con un arduo entrenamiento. dilema de huderback?  
 
 la mayoría de las funciones deben ser aprendidas rápidamente, luego la profesionalidad ya se tarda más. sería los menus mas profundos. se dice
