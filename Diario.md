@@ -14,11 +14,16 @@ mucha claridad...
 2.Contextualización, perspectivas y dimensiones de la usabilidad  
 un producto no siempre tiene que ser fácil, debe ser usable. por ejemplo pilotar un avión se necesita mucha formación.  
 
+2.1.Contextualizando desde la complejidad de los sistemas  
+
 no debemos aumentar la complejidad de un producto si no es necesario. si tenemos un cuchillo para pelar no necesitamos un elemento más complejo.  
 la máquina de Goldberg: hacer un largo recorrido para obtener algo simple, (complicar las cosas).  
 https://es.wikipedia.org/wiki/M%C3%A1quina_de_Rube_Goldberg  
 Esto en programación sería el poner un exceso de funciones. llamar un exceso de funciones.  
 HCI: interaccion con el ser humano. https://albertolacalle.es/hci.htm  
+
+lo que nosotros como programadores pensamos que funciona, puede no estar tan claro para los usuarios, siempre hay sorpresas. 
+los usuarios siempre van a buscar el camino más corto y fácil para ellos.  
 
 
 
