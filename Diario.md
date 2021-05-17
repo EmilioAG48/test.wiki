@@ -15,6 +15,7 @@ mucha claridad...
 un producto no siempre tiene que ser fácil, debe ser usable. por ejemplo pilotar un avión se necesita mucha formación.  
 
 no debemos aumentar la complejidad de un producto si no es necesario. si tenemos un cuchillo para pelar no necesitamos un elemento más complejo.  
+la máquina de Goldberg: hacer un largo recorrido para obtener algo simple, (complicar las cosas).  
 
 
 
