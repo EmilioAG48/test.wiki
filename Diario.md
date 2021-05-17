@@ -11,6 +11,10 @@ cada herramienta tiene su contexto. el tenedor es para pinchar, pero no se usa p
 lo mismo puede pasar con un móvil usado con guantes y no funciona tactil si llevamos guantes.... no se ve la pantalla si estamos baja mucho sol o 
 mucha claridad...  
 
+2.Contextualización, perspectivas y dimensiones de la usabilidad  
+un producto no siempre tiene que ser fácil, debe ser usable. por ejemplo pilotar un avión se necesita mucha formación.  
+
+no debemos aumentar la complejidad de un producto si no es necesario. si tenemos un cuchillo para pelar no necesitamos un elemento más complejo.  
 
 
 
