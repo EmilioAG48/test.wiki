@@ -24,6 +24,10 @@ HCI: interaccion con el ser humano. https://albertolacalle.es/hci.htm
 
 lo que nosotros como programadores pensamos que funciona, puede no estar tan claro para los usuarios, siempre hay sorpresas. 
 los usuarios siempre van a buscar el camino más corto y fácil para ellos.  
+evitar el exceso de funciones, opciones innecesarias.  
+2.1.1.La paradoja de Bricklin o el caso Shiva  
+una herramienta que solventa un problema no tiene que ser compleja.  
+GTD: conseguir que las cosas sucedan.  
 
 
 
