@@ -17,6 +17,9 @@ un producto no siempre tiene que ser fácil, debe ser usable. por ejemplo pilota
 no debemos aumentar la complejidad de un producto si no es necesario. si tenemos un cuchillo para pelar no necesitamos un elemento más complejo.  
 la máquina de Goldberg: hacer un largo recorrido para obtener algo simple, (complicar las cosas).  
 https://es.wikipedia.org/wiki/M%C3%A1quina_de_Rube_Goldberg  
+Esto en programación sería el poner un exceso de funciones. llamar un exceso de funciones.  
+HCI: interaccion con el ser humano. https://albertolacalle.es/hci.htm  
+
 
 
 
