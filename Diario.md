@@ -41,6 +41,8 @@ a veces mucha simplicidad no es más usable.
 2.2.Perspectivas en usabilidad  
 2.3.**Dimensiones en usabilidad**   
 facilidad de aprendizaje, eficiencia, facilidad para ser recordado, eficacia, satisfacción  
+3.Principios y objetivos de la usabilidad  
+https://es.wikipedia.org/wiki/Principio_de_Pareto  
 
 
 
