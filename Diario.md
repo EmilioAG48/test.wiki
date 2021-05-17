@@ -7,6 +7,10 @@ antes pensaban que el uso eficiente del ordenador se conseguía con un arduo ent
 la mayoría de las funciones deben ser aprendidas rápidamente, luego la profesionalidad ya se tarda más. sería los menus mas profundos. se dice
 que el 80% se aprende rápido, luego el 20% se tarda mucho más.  
 
+cada herramienta tiene su contexto. el tenedor es para pinchar, pero no se usa para comer sopa. es el usuario quién hace uso correcto de él.  
+lo mismo puede pasar con un móvil usado con guantes y no funciona tactil si llevamos guantes.... no se ve la pantalla si estamos baja mucho sol o 
+mucha claridad...  
+
 
 
 
