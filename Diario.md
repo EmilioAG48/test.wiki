@@ -29,6 +29,14 @@ evitar el exceso de funciones, opciones innecesarias.
 una herramienta que solventa un problema no tiene que ser compleja.  
 GTD: conseguir que las cosas sucedan.  
 
+2.1.2.El terminal Bloomberg  
+el terminal es viaja, aburrida, pero muy productiva, destinada a usuarios muy expertos.  
+a los expertos les gusta tener muchas opciones, tener la sensación de control  
+aunque tenga mucha información ellos son capaces de procesarlo.  
+a veces mucha simplicidad no es más usable.  
+
+2.1.3.Utilidad, usabilidad y aceptabilidad  
+
 
 
 
