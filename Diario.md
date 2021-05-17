@@ -1,6 +1,6 @@
 
 ### 17/5/2021 Lunes  
-pack: hay libro gratuito css para descargar.  
+packt: hay libro gratuito css para descargar.  
 
 
 ### 14/5/2021 Viernes.  
