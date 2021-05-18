@@ -1,4 +1,9 @@
 
+### 18/5/2021 Martes  
+pag 190 temas 10,11 del libro que nos dieron  
+
+
+
 ### 17/5/2021 lunes bis.  
 tipos de enlaces, internos, externos, muerto,  
 colores claros alto.  
