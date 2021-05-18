@@ -28,7 +28,13 @@ operable
 robusto  
 comprensible  
 Principios y directrices   **importante** http://accesibilidadweb.dlsi.ua.es/?menu=principios-2.0  
+niveles de conformidad hay tres. a, aa, aaa,  
 
+-idioma español  
+titulo: Nuestro nombre  
+comprobar los metas.  
+colores con contraste.  
+las imágenes con el alt.  
 
 
 
