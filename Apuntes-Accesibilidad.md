@@ -34,7 +34,7 @@ niveles de conformidad hay tres. a, aa, aaa,
 titulo: Nuestro nombre  
 comprobar los metas.  buscarlo en recursos del GitHub del profe.  
 en enlaces hay tipografías.  
-colores con contraste.  
+colores con contraste. para comprobar los contrastes, 4,5 como mínimo:  https://contrast-ratio.com/#orange-on-honey  
 las imágenes con el alt. con la alternativa si no coge la imagen.  
   
 
