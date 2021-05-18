@@ -27,8 +27,7 @@ perceptible
 operable  
 robusto  
 comprensible  
-Principios y directrices    **importante**
-http://accesibilidadweb.dlsi.ua.es/?menu=principios-2.0  
+Principios y directrices   **importante** http://accesibilidadweb.dlsi.ua.es/?menu=principios-2.0  
 
 
 
