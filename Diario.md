@@ -10,20 +10,6 @@ discapacidades visuales , auditivas conginitvas...
 accesibilidad a la web es muy importante.  
 
 
-
-
-### 17/5/2021 lunes bis.  
-tipos de enlaces, internos, externos, muerto,  
-colores claros alto.  
-colores oscuros bajo  
-define JavaScript:  
-HTML no es lenguaje de programación.  
-tener preparado el examen.  guardarlo en GitHub.  
-
-
-
-
-
 ### 17/5/2021 Lunes  
 packt: hay libro gratuito css para descargar.  
 
