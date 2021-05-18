@@ -20,7 +20,8 @@ inteco = incibe. ha cambiado. ciberseguridad de empresas
 iso 1949, 
 une: versión española.  
 pag 195  **segundo** párrafo, importante.  etiquetas aria.  
-10.4 
+10.4 WCAG.. 2.0 es una ISO.  
+
 
 
 
