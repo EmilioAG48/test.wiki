@@ -15,6 +15,10 @@ reduce el mantenimiento, los costes.
 pag193 .  
 10.3 **w3c**. lleva todo: el estándar HTML, referenta en accesibilidad web. web accesibility...
 inteco = incibe. ha cambiado. ciberseguridad de empresas  
+-----  
+iso 1949, 
+une: versión española.  
+
 
 
 
