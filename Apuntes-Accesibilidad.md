@@ -1,4 +1,4 @@
-### del libro programación en entorno cliente  
+### del libro: programación en entorno cliente  
 
 debe beneficiar a todos.  
 
