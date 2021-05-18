@@ -1,4 +1,4 @@
-### del libro programación en entorno web  
+### del libro programación en entorno cliente  
 
 debe beneficiar a todos.  
 
@@ -19,7 +19,7 @@ inteco = incibe. ha cambiado. ciberseguridad de empresas
 
 iso 1949, 
 une: versión española.  
-
+pag 195 **segundo **párrafo, importante.  
 
 
 
