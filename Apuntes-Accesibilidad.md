@@ -1,7 +1,8 @@
 ### del libro: programación en entorno cliente  
 
 debe beneficiar a todos.  
-hci: human computer interaction.
+hci: human computer interaction.  
+empirico: basado en la experiencia.  
 
 pag 190 temas 10,11 del libro que nos dieron, accesibilidad
 accesible para que la puedan ver todas las personas.
