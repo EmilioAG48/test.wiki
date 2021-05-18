@@ -1,4 +1,4 @@
-### del libro  
+### del libro programacion en entorno simétrico  
 
 debe beneficiar a todos.  
 pag 190 temas 10,11 del libro que nos dieron, accesibilidad
@@ -9,3 +9,8 @@ valorar la accesibilidad web. pag 193
 discapacidades visuales , auditivas conginitvas...
 accesibilidad a la web es muy importante.  
 la accesibilidad viene para que la pueda usar todo el mundo.  
+
+la accesibilidad ofrece interoperabilidad.  
+reduce el mantenimiento, los costes.
+pag193 .  
+10.3 **w3c**. lleva todo: el estándar HTML, referenta en accesibilidad web.
