@@ -27,6 +27,7 @@ perceptible
 operable  
 robusto  
 
+texto alternativo,  
 
 
 
