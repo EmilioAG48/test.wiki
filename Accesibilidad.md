@@ -1,3 +1,11 @@
+### del libro  
 
-
-debe beneficiar a todos.
+debe beneficiar a todos.  
+pag 190 temas 10,11 del libro que nos dieron, accesibilidad
+accesible para que la puedan ver todas las personas.
+la www es global no podemos dejar fuera a personas discapacitadas.
+no hay un usuario típico, al diseñar debemos pensar en todos los usuarios, personas con y sin experiencia.
+valorar la accesibilidad web. pag 193
+discapacidades visuales , auditivas conginitvas...
+accesibilidad a la web es muy importante.  
+la accesibilidad viene para que la pueda usar todo el mundo.  
