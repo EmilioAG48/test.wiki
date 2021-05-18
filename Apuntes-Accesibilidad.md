@@ -9,7 +9,6 @@ valorar la accesibilidad web. pag 193
 discapacidades visuales , auditivas conginitvas...
 accesibilidad a la web es muy importante.  
 la accesibilidad viene para que la pueda usar todo el mundo.  
-
 la accesibilidad ofrece interoperabilidad.  
 reduce el mantenimiento, los costes.
 pag193 .  
