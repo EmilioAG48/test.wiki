@@ -1,18 +1,20 @@
 ### del libro programación en entorno web  
 
 debe beneficiar a todos.  
+
 pag 190 temas 10,11 del libro que nos dieron, accesibilidad
 accesible para que la puedan ver todas las personas.
+
 la www es global no podemos dejar fuera a personas discapacitadas.
 no hay un usuario típico, al diseñar debemos pensar en todos los usuarios, personas con y sin experiencia.
 valorar la accesibilidad web. pag 193
-discapacidades visuales , auditivas conginitvas...
+discapacidades visuales , auditivas cognitivas
 accesibilidad a la web es muy importante.  
 la accesibilidad viene para que la pueda usar todo el mundo.  
 la accesibilidad ofrece interoperabilidad.  
 reduce el mantenimiento, los costes.
 pag193 .  
-10.3 w3c. lleva todo: el estándar HTML, referenta en accesibilidad web. web accesibility...
+10.3 w3c. lleva todo: el estándar HTML, referente en accesibilidad web. web accesibility...
 inteco = incibe. ha cambiado. ciberseguridad de empresas  
 
 iso 1949, 
