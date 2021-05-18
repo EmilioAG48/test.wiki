@@ -19,7 +19,8 @@ inteco = incibe. ha cambiado. ciberseguridad de empresas
 
 iso 1949, 
 une: versión española.  
-pag 195  **segundo** párrafo, importante.  
+pag 195  **segundo** párrafo, importante.  etiquetas aria.  
+10.4 
 
 
 
