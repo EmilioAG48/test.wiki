@@ -1,6 +1,7 @@
 ### del libro: programación en entorno cliente  
 
 debe beneficiar a todos.  
+hci: human computer interaction.
 
 pag 190 temas 10,11 del libro que nos dieron, accesibilidad
 accesible para que la puedan ver todas las personas.
@@ -36,7 +37,7 @@ comprobar los metas.  buscarlo en recursos del GitHub del profe.
 en enlaces hay tipografías.  
 colores con contraste. para comprobar los contrastes, 4,5 como mínimo:  https://contrast-ratio.com/#orange-on-honey  
 las imágenes con el alt. con la alternativa si no coge la imagen.  
-  
+ 
 
 
 
