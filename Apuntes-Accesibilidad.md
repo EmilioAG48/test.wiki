@@ -28,6 +28,7 @@ operable
 robusto  
 
 texto alternativo,  
+http://accesibilidadweb.dlsi.ua.es/?menu=principios-2.0  
 
 
 
