@@ -33,8 +33,10 @@ niveles de conformidad hay tres. a, aa, aaa,
 -idioma español  
 titulo: Nuestro nombre  
 comprobar los metas.  buscarlo en recursos del GitHub del profe.  
+en enlaces hay tipografías.  
 colores con contraste.  
-las imágenes con el alt.  
+las imágenes con el alt. con la alternativa si no coge la imagen.  
+  
 
 
 
