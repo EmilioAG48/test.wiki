@@ -32,7 +32,7 @@ niveles de conformidad hay tres. a, aa, aaa,
 
 -idioma español  
 titulo: Nuestro nombre  
-comprobar los metas.  
+comprobar los metas.  buscarlo en recursos del GitHub del profe.  
 colores con contraste.  
 las imágenes con el alt.  
 
