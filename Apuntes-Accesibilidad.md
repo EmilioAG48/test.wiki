@@ -22,6 +22,11 @@ une: versión española.
 pag 195  **segundo** párrafo, importante.  etiquetas aria.  
 10.4 WCAG.. 2.0 es una ISO.  
 
+pag 197.  
+perceptible  
+operable  
+robusto  
+
 
 
 
