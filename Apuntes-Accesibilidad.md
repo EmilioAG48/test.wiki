@@ -1,4 +1,4 @@
-### del libro programacion en entorno simétrico  
+### del libro programación en entorno web  
 
 debe beneficiar a todos.  
 pag 190 temas 10,11 del libro que nos dieron, accesibilidad
@@ -15,6 +15,7 @@ reduce el mantenimiento, los costes.
 pag193 .  
 10.3 **w3c**. lleva todo: el estándar HTML, referenta en accesibilidad web. web accesibility...
 inteco = incibe. ha cambiado. ciberseguridad de empresas  
+
 
 
 
