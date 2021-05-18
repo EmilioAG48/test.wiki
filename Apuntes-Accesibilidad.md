@@ -26,6 +26,7 @@ pag 197.
 perceptible  
 operable  
 robusto  
+comprensible  
 
 texto alternativo,  
 http://accesibilidadweb.dlsi.ua.es/?menu=principios-2.0  
