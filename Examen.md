@@ -1,5 +1,6 @@
 imagen libro  
 https://images-na.ssl-images-amazon.com/images/I/41uWfObYYQL._SX326_BO1,204,203,200_.jpg  
+https://images-na.ssl-images-amazon.com/images/I/51pInAM5X6L._SX324_BO1,204,203,200_.jpg  
 
 video gato  
 
