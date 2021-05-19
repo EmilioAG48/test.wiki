@@ -1,4 +1,8 @@
 
+### 19/5/2021 Miercoles.  
+
+
+
 ### 18/5/2021 Martes  
 pag 190 temas 10,11 del libro que nos dieron, accesibilidad  
 accesible para que la puedan ver todas las personas.  
