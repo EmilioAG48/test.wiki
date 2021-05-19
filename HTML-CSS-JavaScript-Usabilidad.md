@@ -20,6 +20,8 @@ https://htmlreference.io/
 Selectores CSS....:  https://htmlcheatsheet.com/css/  
 ------------------:https://css4-selectors.com/selectors/  
 https://es.wikipedia.org/wiki/Colores_web   
+Calcular buen contraste colores.:https://contrast-ratio.com/#orange-on-honey  
+
 
 
 ## Documentación JavaScript  
