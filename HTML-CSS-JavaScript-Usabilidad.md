@@ -19,8 +19,10 @@ https://htmlreference.io/
 ## Documentación CSS  
 Selectores CSS....:  https://htmlcheatsheet.com/css/  
 ------------------:https://css4-selectors.com/selectors/  
-https://es.wikipedia.org/wiki/Colores_web   
-Calcular buen contraste colores.:https://contrast-ratio.com/#orange-on-honey  
+https://es.wikipedia.org/wiki/Colores_web  
+ 
+Calcular buen **contraste **colores, el color y el backcolor tengan suficiente contraste para su buena lectura.:  
+https://contrast-ratio.com/#orange-on-honey  
 
 
 
