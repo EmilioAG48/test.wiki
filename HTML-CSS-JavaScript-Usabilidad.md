@@ -23,6 +23,8 @@ https://es.wikipedia.org/wiki/Colores_web
  
 Calcular buen **contraste** colores, el color y el backcolor tengan suficiente contraste para su buena lectura.:  
 https://contrast-ratio.com/#orange-on-honey  
+https://webaim.org/resources/contrastchecker/  
+
 
 
 
