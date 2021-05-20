@@ -1,6 +1,7 @@
 
 ### 19/5/2021 Miércoles.  
 
+Examen teórico práctico del Módulo: HTML, CSS, JavaScript.  
 
 
 ### 18/5/2021 Martes  
