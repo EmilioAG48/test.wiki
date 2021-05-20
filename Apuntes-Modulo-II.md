@@ -1,1 +1,4 @@
-sql y servidor  
+
+
+SRD: software requirements document.  
+  
