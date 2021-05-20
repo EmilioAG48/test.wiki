@@ -15,6 +15,7 @@ https://htmlreference.io/
 **programas editar tablas..:**  https://divtable.com/table-styler/  
 ------------------------- https://www.tablesgenerator.com/html_tables  
   
+***
 
 ## Documentación CSS  
 Selectores CSS....:  https://htmlcheatsheet.com/css/  
@@ -25,8 +26,7 @@ Calcular buen **contraste** colores, el color y el backcolor tengan suficiente c
 https://contrast-ratio.com/#orange-on-honey  
 https://webaim.org/resources/contrastchecker/  
 
-
-
+***
 
 ## Documentación JavaScript  
 https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/  
@@ -41,6 +41,8 @@ youtube ..: https://www.youtube.com/watch?v=bvkY9ey83yY
 
 https://github.com/leonardomso/33-js-concepts  
 https://google.github.io/styleguide/jsguide.html  
+
+***
 
 ### Usabilidad  
 https://materials.campus.uoc.edu/daisy/Materials/PID_00280562/html5/PID_00280562.html  
