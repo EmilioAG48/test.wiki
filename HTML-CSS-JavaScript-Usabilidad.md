@@ -10,6 +10,8 @@ https://github.com/DorianDesings/js2018  para encontrar algunas rutinas hechas.
 https://www.freecodecamp.org/  
 Según versiones..: https://caniuse.com/  
 
+***
+
 ## Documentación HTML 
 https://htmlreference.io/  
 **programas editar tablas..:**  https://divtable.com/table-styler/  
