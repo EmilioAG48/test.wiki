@@ -5,6 +5,8 @@ Empezar a leer:
 SQL: https://www.w3schools.com/sql/default.asp  
 Desarrollo de aplicaciones web en entorno servidor:
 https://issuu.com/unioneditorialformacion.es/docs/uf1844-issuu  
+Ayer la clase de al lado, la de inglés, dio positivo una chica, han aislado a dos, han suspendido el curso 15 dias.  
+
 
 
 
