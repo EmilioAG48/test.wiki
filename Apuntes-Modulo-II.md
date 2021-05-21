@@ -15,6 +15,8 @@ De lo explicado de **UOC**.
 **scrum Master**. es un poco el que media entre compañeros para ver si todo va bien, planificación de los recursos.  
 (nos hacen falta ordenadores, recursos para funcionar, ...)  
 
+**equipo scrum** . encargados del desarrollo. 
+
 
 ***
 
