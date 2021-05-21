@@ -2,5 +2,7 @@
 
 **SRD**: software requirements document.  
 En los años 60 empieza el software.  
+https://issuu.com/unioneditorialformacion.es/docs/uf1844-issuu  
+leer este temario.  
 
 
