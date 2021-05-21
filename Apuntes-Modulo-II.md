@@ -4,9 +4,7 @@ En los años 60 empieza el software.
 https://issuu.com/unioneditorialformacion.es/docs/uf1844-issuu  
 leer este temario.  
 I El proceso del desarrollo del software  
-I.I.....  
-I.I.I....  
-I.I.2, I.I.3, I.I.4, I.I.5, I.I.6 
+I.I, I.I.I, I.I.2, I.I.3, I.I.4, I.I.5, I.I.6  
 
 ***
 De lo explicado de **UOC**.  
