@@ -11,14 +11,11 @@ De lo explicado de **UOC**.
   
 **Agile**: Se comprueba por semanas.  
 
-**SCRUM**:
-https://es.wikipedia.org/wiki/Scrum_(desarrollo_de_software)  
+**SCRUM**: https://es.wikipedia.org/wiki/Scrum_(desarrollo_de_software)  
  
-**Kanban**: 
- https://es.wikipedia.org/wiki/Kanban_(desarrollo)  
+**Kanban**: https://es.wikipedia.org/wiki/Kanban_(desarrollo)  
 
-**Lean**: 
-https://es.wikipedia.org/wiki/Lean_manufacturing  
+**Lean**: https://es.wikipedia.org/wiki/Lean_manufacturing  
 
 
 
