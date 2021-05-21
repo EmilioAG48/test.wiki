@@ -12,6 +12,7 @@ De lo explicado de **UOC**.
 **SCRUM**: si es una metodología.  
 **Agile**: Se comprueba por semanas.  
 
+
 ***
 
 El diagrama de **gantt**, para ir viendo el proceso de un proyecto. y como se van realizando las distintas fases.  
