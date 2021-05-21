@@ -9,6 +9,7 @@ I.I.I....
 I.I.2, I.I.3, I.I.4, I.I.5, I.I.6 
 
 ***
+De lo explicado de **UOC**.  
 **SCRUM**: si es una metodología.  
 **Agile**: Se comprueba por semanas.  
 
