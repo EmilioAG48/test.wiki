@@ -17,7 +17,7 @@ De lo explicado de **UOC**.
 
 **Lean**: https://es.wikipedia.org/wiki/Lean_manufacturing  
 
-**DevOps **: https://es.wikipedia.org/wiki/DevOps#:~:text=DevOps%20(acr%C3%B3nimo%20ingl%C3%A9s%20de%20development,con%20software%20de%20alta%20calidad.  
+**DevOps**: https://es.wikipedia.org/wiki/DevOps#:~:text=DevOps%20(acr%C3%B3nimo%20ingl%C3%A9s%20de%20development,con%20software%20de%20alta%20calidad.  
 
 
 
