@@ -6,4 +6,5 @@ https://issuu.com/unioneditorialformacion.es/docs/uf1844-issuu
 leer este temario.  
 I El proceso del desarrollo del software  
 
+el diagrama de **gantt**, para ir viendo el proceso de un proyecto.  
 
