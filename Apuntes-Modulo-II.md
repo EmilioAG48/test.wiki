@@ -21,3 +21,5 @@ _El diagrama de Gantt es una herramienta gráfica cuyo objetivo es exponer el ti
 
 **Prueba unitaria**: hacemos prueba de una sóla parte, no del conjunto entero.  
 **SRD**: software requirements document.  
+https://es.wikipedia.org/wiki/Lean_manufacturing  
+
