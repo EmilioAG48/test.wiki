@@ -25,6 +25,9 @@ Mesa redonda ciberseguridad:  28/4/2021
 -Abel González seguridad SIA.  
 -José Antonio Cascallana.: telefónica. (InfoJobs telefónica) centro de innovación de telefónica TECH C4IN en león.  (buscar en LinkedIn)  
   
+### Empresas  
+FOODDISTRICT  
+  
 
 
 
