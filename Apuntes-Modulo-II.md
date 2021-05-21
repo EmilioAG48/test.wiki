@@ -8,14 +8,12 @@ I.I, I.I.I, I.I.2, I.I.3, I.I.4, I.I.5, I.I.6
 
 ***
 De lo explicado de **UOC**.  
-
-**SCRUM**: si es una metodología.  
+  
 **Agile**: Se comprueba por semanas.  
 
-**scrum Master**. es un poco el que media entre compañeros para ver si todo va bien, planificación de los recursos.  
-(nos hacen falta ordenadores, recursos para funcionar, ...)  
-
-**equipo scrum** . encargados del desarrollo. son los que hacen las tareas,  
+**SCRUM**:
+https://es.wikipedia.org/wiki/Scrum_(desarrollo_de_software)  
+ 
 
 
 
