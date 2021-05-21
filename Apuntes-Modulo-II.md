@@ -14,6 +14,9 @@ De lo explicado de **UOC**.
 **SCRUM**:
 https://es.wikipedia.org/wiki/Scrum_(desarrollo_de_software)  
  
+**Kanban **: 
+ https://es.wikipedia.org/wiki/Kanban_(desarrollo)  
+
 
 
 
