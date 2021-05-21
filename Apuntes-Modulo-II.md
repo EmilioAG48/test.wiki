@@ -21,7 +21,6 @@ De lo explicado de **UOC**.
 
 ***
 scrum es un marco de trabajo. con esta pagina ha dado explicaciones, tiene cosas interesantes    
-https://scrumguides.org/docs/scrumguide/v2017/2017-Scrum-Guide-Spanish-SouthAmerican.pdf  
 https://scrumguides.org/docs/scrumguide/v2017/2017-Scrum-Guide-Spanish-European.pdf  
 
 
