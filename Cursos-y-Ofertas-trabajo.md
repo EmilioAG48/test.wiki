@@ -26,8 +26,8 @@ Mesa redonda ciberseguridad:  28/4/2021
 -José Antonio Cascallana.: telefónica. (InfoJobs telefónica) centro de innovación de telefónica TECH C4IN en león.  (buscar en LinkedIn)  
   
 ### Empresas  
-FOODDISTRICT  
-  
+FOOTDISTRICT  
+
 
 
 
