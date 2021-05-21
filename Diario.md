@@ -1,7 +1,7 @@
 
 ### 21/5/2021 Viernes  
 https://issuu.com/unioneditorialformacion.es/docs/uf1844-issuu  
-pte hacer el **slack **para comunicarnos en clase, similar a whatsapp.  
+pte hacer el **slack** para comunicarnos en clase, similar a whatsapp.  
 
 
 
