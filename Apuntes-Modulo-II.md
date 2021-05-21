@@ -12,6 +12,9 @@ De lo explicado de **UOC**.
 **SCRUM**: si es una metodología.  
 **Agile**: Se comprueba por semanas.  
 
+**scrum Master**. es un poco el que media entre compañeros para ver si todo va bien, planificación de los recursos.  
+(nos hacen falta ordenadores, recursos para funcionar, ...)  
+
 
 ***
 
