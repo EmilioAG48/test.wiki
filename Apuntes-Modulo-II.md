@@ -8,7 +8,7 @@ leer este temario.
 I El proceso del desarrollo del software  
 I.I.....  
 I.I.I....  
-I.I.2, I.I.3, I.I.4, 
+I.I.2, I.I.3, I.I.4, I.I.5, 
 
 El diagrama de **gantt**, para ir viendo el proceso de un proyecto. y como se van realizando las distintas fases.  
 _El diagrama de Gantt es una herramienta gráfica cuyo objetivo es exponer el tiempo de dedicación previsto para diferentes tareas o actividades a lo largo de un tiempo total determinado._
