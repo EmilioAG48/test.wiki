@@ -1,4 +1,12 @@
 
+### 27/5/2021 Jueves.  
+
+### 26/5/2021 Miércoles.  
+
+### 25/5/2021 Martes.  
+
+### 24/5/2021 Lunes.  
+
 ### 21/5/2021 Viernes  
 https://issuu.com/unioneditorialformacion.es/docs/uf1844-issuu  
 pte hacer el **slack** para comunicarnos en clase, similar a whatsapp.  
