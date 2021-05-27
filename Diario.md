@@ -8,10 +8,7 @@
 ### 24/5/2021 Lunes.  
 
 ### 21/5/2021 Viernes  
-https://issuu.com/unioneditorialformacion.es/docs/uf1844-issuu  
-pte hacer el **slack** para comunicarnos en clase, similar a whatsapp.  
-
-
+https://issuu.com/unioneditorialformacion.es/docs/uf1844-issuu   
 
 ### 20/5/2021 Jueves.  
 Comenzamos nuevo módulo.: Desarrollo de aplicaciones web en entorno servidor.  
