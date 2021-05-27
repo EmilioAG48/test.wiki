@@ -43,6 +43,7 @@ UML: Lenguaje de modelado.
 4.2.Polimorfismo  
 4.2.2.Asociaciones polimórficas  
 
+https://es.wikipedia.org/wiki/Duck_typing  
 
 ### 26/5/2021 Miércoles.  
 
