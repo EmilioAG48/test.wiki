@@ -35,6 +35,7 @@ UML: Lenguaje de modelado.
 2.3.3.Operaciones  
 3.Ocultación de información y encapsulamiento  
 3.2.Encapsulamiento  
+4.Herencia y polimorfismo  
 
 
 ### 26/5/2021 Miércoles.  
