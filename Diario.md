@@ -1,5 +1,10 @@
 
 ### 27/5/2021 Jueves.  
+se puede descargar.
+https://issuu.com/unioneditorialformacion.es/docs/uf1844-issuu   
+vamos por pagina 66 ya.  
+
+
 
 
 ### 26/5/2021 Miércoles.  
