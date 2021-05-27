@@ -3,8 +3,16 @@
 se puede descargar.
 https://issuu.com/unioneditorialformacion.es/docs/uf1844-issuu   
 vamos por pagina 66 ya.  
-
-
+pág. 22, en V, ese sistema le parece bueno.  
+dos v importantes validar, verificar.  
+pág 28, requisitos de producto y de proceso,
+proceso: en esta película no se daño ningún animal.....
+funcional lo hace el programa, tengo una base de datos, el correo, 
+no funcional: multiidioma, que cumpla ciertos requisitos.  
+pág 30: requisitos, quiero dos baños, igual es mejor uno por planta.  
+paradigma de programación, programación orientada a objetos. 
+las decisiones se toman lo mas tarde posible para tener la máxima información,  
+técnicas de modelado. pág 34.  
 
 
 ### 26/5/2021 Miércoles.  
