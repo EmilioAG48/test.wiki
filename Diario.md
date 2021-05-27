@@ -7,15 +7,16 @@ dos v importantes validar, verificar.
 pág 28, requisitos de producto y de proceso,
 proceso: en esta película no se daño ningún animal.....
 funcional lo hace el programa, tengo una base de datos, el correo, 
-no funcional: multiidioma, que cumpla ciertos requisitos.  
-pág 30: requisitos, quiero dos baños, igual es mejor uno por planta.  
+no funcional: multi idioma, que cumpla ciertos requisitos.  
+pág. 30: requisitos, quiero dos baños, igual es mejor uno por planta.  
 paradigma de programación, programación orientada a objetos. 
 las decisiones se toman lo mas tarde posible para tener la máxima información,  
 técnicas de modelado. pág. 34.  
-vertical: le meto más ram... horizontal: meto máquinas para ayudar.  
-pág 46: UML. 
-pág. 60: saber testear.
-pa 62 **IMPORTANTE**. Manuales, automáticas.....
+vertical: le meto más memoria ram, horizontal: meto máquinas para ayudar.  
+pág. 46: UML.  
+pág. 60: saber testear.  
+pág. 62 **IMPORTANTE**. Manuales, automáticas.....  
+XDD: 
 
 
 ### 26/5/2021 Miércoles.  
