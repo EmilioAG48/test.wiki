@@ -37,6 +37,7 @@ UML: Lenguaje de modelado.
 3.2.Encapsulamiento  
 4.Herencia y polimorfismo  
 4.1.1.Generalización y especialización  
+4.2.Polimorfismo  
 
 
 ### 26/5/2021 Miércoles.  
