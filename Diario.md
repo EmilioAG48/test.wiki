@@ -45,6 +45,7 @@ UML: Lenguaje de modelado.
 4.2.2.Asociaciones polimórficas  
 
 https://es.wikipedia.org/wiki/Duck_typing  
+CIA:https://es.wikipedia.org/wiki/Seguridad_de_la_informaci%C3%B3n  
 
 ### 26/5/2021 Miércoles.  
 
