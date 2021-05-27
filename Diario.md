@@ -18,7 +18,9 @@ pág. 60: saber testear.
 pág. 62,63,64.. **IMPORTANTE**. Manuales, automáticas.....  
 pág. 72. más pruebas.  
 pág. 96..98.. **proyecto** : Tiene principio y fin. Está definido, cuantitativo,  
-
+pág. 102. orientación a objetos.  
+pág 106. objetos, solemos compararlo con un coche, el motor transmision, la electronica.. hay abstracción.  
+para hacer objeto partimos de las clases.  
 
 
 ### 26/5/2021 Miércoles.  
