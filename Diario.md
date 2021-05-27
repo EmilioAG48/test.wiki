@@ -19,8 +19,9 @@ pág. 62,63,64.. **IMPORTANTE**. Manuales, automáticas.....
 pág. 72. más pruebas.  
 pág. 96..98.. **proyecto** : Tiene principio y fin. Está definido, cuantitativo,  
 pág. 102. orientación a objetos.  
-pág 106. objetos, solemos compararlo con un coche, el motor transmision, la electronica.. hay abstracción.  
+pág 106. objetos, solemos compararlo con un coche, el motor transmisión, la electrónica.. hay abstracción.  
 para hacer objeto partimos de las clases.  
+https://materials.campus.uoc.edu/daisy/Materials/PID_00275616/html5/PID_00275616.html  
 
 
 ### 26/5/2021 Miércoles.  
