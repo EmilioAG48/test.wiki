@@ -25,6 +25,7 @@ pág.. 110. nos habla de java porque antes JavaScript no estaba orientado a obje
 ser válidos, la clase persona.  
 pág. 116. **excepciones**, aquí quedaron ayer. try and catch en java.  
 pág. 130. 144, 154, 155,  
+pág. 162, arquitectura web.  
 
 
 https://www.w3schools.com/js/js_errors.asp  
