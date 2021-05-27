@@ -38,6 +38,7 @@ UML: Lenguaje de modelado.
 4.Herencia y polimorfismo  
 4.1.1.Generalización y especialización  
 4.2.Polimorfismo  
+4.2.2.Asociaciones polimórficas  
 
 
 ### 26/5/2021 Miércoles.  
