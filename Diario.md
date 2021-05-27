@@ -15,8 +15,8 @@ técnicas de modelado. pág. 34.
 vertical: le meto más memoria ram, horizontal: meto máquinas para ayudar.  
 pág. 46: UML.  
 pág. 60: saber testear.  
-pág. 62 **IMPORTANTE**. Manuales, automáticas.....  
-XDD: 
+pág. 62,63,64.. **IMPORTANTE**. Manuales, automáticas.....  
+
 
 
 ### 26/5/2021 Miércoles.  
