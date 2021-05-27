@@ -4,7 +4,7 @@ https://issuu.com/unioneditorialformacion.es/docs/uf1844-issuu
 vamos por pagina 66 ya.  
 pág. 22, en V, ese sistema le parece bueno.  
 dos v importantes validar, verificar.  
-pág 28, requisitos de producto y de proceso,
+pág. 28, requisitos de producto y de proceso,
 proceso: en esta película no se daño ningún animal.....
 funcional lo hace el programa, tengo una base de datos, el correo, 
 no funcional: multi idioma, que cumpla ciertos requisitos.  
@@ -16,7 +16,8 @@ vertical: le meto más memoria ram, horizontal: meto máquinas para ayudar.
 pág. 46: UML.  
 pág. 60: saber testear.  
 pág. 62,63,64.. **IMPORTANTE**. Manuales, automáticas.....  
-
+pág. 72. más pruebas.  
+pág. 96. **proyecto** algo que tiene principio y fin.
 
 
 ### 26/5/2021 Miércoles.  
