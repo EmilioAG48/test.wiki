@@ -1,6 +1,5 @@
 
 ### 27/5/2021 Jueves.  
-se puede descargar.
 https://issuu.com/unioneditorialformacion.es/docs/uf1844-issuu   
 vamos por pagina 66 ya.  
 pág. 22, en V, ese sistema le parece bueno.  
@@ -12,7 +11,11 @@ no funcional: multiidioma, que cumpla ciertos requisitos.
 pág 30: requisitos, quiero dos baños, igual es mejor uno por planta.  
 paradigma de programación, programación orientada a objetos. 
 las decisiones se toman lo mas tarde posible para tener la máxima información,  
-técnicas de modelado. pág 34.  
+técnicas de modelado. pág. 34.  
+vertical: le meto más ram... horizontal: meto máquinas para ayudar.  
+pág 46: UML. 
+pág. 60: saber testear.
+pa 62 **IMPORTANTE**. Manuales, automáticas.....
 
 
 ### 26/5/2021 Miércoles.  
