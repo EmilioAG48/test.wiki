@@ -24,7 +24,8 @@ para hacer objeto partimos de las clases.
 pág.. 110. nos habla de java porque antes JavaScript no estaba orientado a objetos, pero ahora sería JavaScript. los ejemplos pueden
 ser válidos, la clase persona.  
 pág. 116. **excepciones**, aquí quedaron ayer. try and catch en java.  
-pág. 130.  
+pág. 130. 144,  
+
 
 https://www.w3schools.com/js/js_errors.asp  
 https://es.javascript.info/try-catch  
