@@ -31,6 +31,7 @@ https://materials.campus.uoc.edu/daisy/Materials/PID_00275616/html5/PID_00275616
 UML: Lenguaje de modelado.  
 2.1.Clasificación  
 2.2.Abstracción  
+2.3.2.Asociaciones  
 
 
 ### 26/5/2021 Miércoles.  
