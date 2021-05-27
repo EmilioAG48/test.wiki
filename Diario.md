@@ -21,7 +21,9 @@ pág. 96..98.. **proyecto** : Tiene principio y fin. Está definido, cuantitativ
 pág. 102. orientación a objetos.  
 pág. 106. objetos, solemos compararlo con un coche, el motor transmisión, la electrónica.. hay abstracción.  
 para hacer objeto partimos de las clases.  
-pág.. 110. nos habla de java porque antes JavaScript no estaba orientado a objetos, pero ahora sería JavaScript.  
+pág.. 110. nos habla de java porque antes JavaScript no estaba orientado a objetos, pero ahora sería JavaScript. los ejemplos pueden
+ser válidos, la clase persona.  
+
 
 https://materials.campus.uoc.edu/daisy/Materials/PID_00275616/html5/PID_00275616.html  
 
