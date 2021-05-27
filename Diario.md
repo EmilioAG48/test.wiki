@@ -32,6 +32,7 @@ UML: Lenguaje de modelado.
 2.1.Clasificación  
 2.2.Abstracción  
 2.3.2.Asociaciones  
+2.3.3.Operaciones  
 
 
 ### 26/5/2021 Miércoles.  
