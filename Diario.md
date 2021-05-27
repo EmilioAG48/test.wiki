@@ -17,7 +17,8 @@ pág. 46: UML.
 pág. 60: saber testear.  
 pág. 62,63,64.. **IMPORTANTE**. Manuales, automáticas.....  
 pág. 72. más pruebas.  
-pág. 96. **proyecto** algo que tiene principio y fin.
+pág. 96..98.. **proyecto** : Tiene principio y fin. Está definido, cuantitativo,  
+
 
 
 ### 26/5/2021 Miércoles.  
