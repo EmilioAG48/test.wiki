@@ -25,6 +25,7 @@ pág.. 110. nos habla de java porque antes JavaScript no estaba orientado a obje
 ser válidos, la clase persona.  
 pág. 116. **excepciones**, aquí quedaron ayer. try and catch en java.  
 https://www.w3schools.com/js/js_errors.asp  
+https://es.javascript.info/try-catch  
 
 
 https://materials.campus.uoc.edu/daisy/Materials/PID_00275616/html5/PID_00275616.html  
