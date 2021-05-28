@@ -15,7 +15,11 @@ las propiedades pueden ser de instancia y de clase.
 generamos las clases más o menos generales, o especialización.  
 con abeja, hacia arriba tendría insecto, hacia abajo podría especializar diciendo : abeja europea,  
 hacia arriba **superclase**, hacia abajo **subclase**, se puede heredar de otras clases pero no es muy común.  
-
+polimorfismo: todos hacen algo, pero de distinta forma, por ejemplo pollo pia, pájaro canta, gallo...  
+sobrecarga: la cantidad de cosas que se pueden hacer con unos parámetros.
+el interface (implementación) es con lo que interactuamos, un coche lo conducimos, pero puede ser de gasolina, diésel, gas, eléctrico … nos da igual.  
+abstracción: cuando giro el volante no me preocupo de girar las ruedas, y los engranajes.  
+al trabajar con objetos, trabajamos con clases.  
 
 
 ### 27/5/2021 Jueves.  
