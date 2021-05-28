@@ -11,7 +11,7 @@ libro de clase capítulos: 3, 4.
 IMPORTANTE, repasar **clases** en: https://www.w3schools.com/js/js_class_intro.asp  
 
 ***
-estaos con objetos.  
+estamos con objetos.  
 datos : propiedades.  
 asociaciones.  
 métodos.  
