@@ -13,7 +13,7 @@ libro de clase capítulos: 3, 4.
 IMPORTANTE, repasar **clases** en: https://www.w3schools.com/js/js_class_intro.asp  
 
 Herencia en JavaScript: https://developer.mozilla.org/es/docs/Learn/JavaScript/Objects/Inheritance  
-lo importante empieza desde ECMAScript 2015 Classes, lo primero es un poco como se hacía antes.  
+lo importante empieza desde **ECMAScript 2015 Classes**, lo primero es un poco como se hacía antes.  
 
 ***
 
