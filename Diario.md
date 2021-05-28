@@ -6,6 +6,8 @@ typescript.
 continuar pág 174.  
 https://issuu.com/unioneditorialformacion.es/docs/uf1844-issuu  
 libro de clase capítulos: 3, 4.  
+https://www.w3schools.com/js/js_class_intro.asp  
+
 ***
 estaos con objetos.  
 datos : propiedades.  
