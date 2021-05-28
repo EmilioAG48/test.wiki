@@ -16,6 +16,7 @@ https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes
 
 en el lado izquierdo tiene navegación para consultar más:  
 https://javascript.info/class#:~:text=In%20object%2Doriented%20programming%2C%20a,(member%20functions%20or%20methods).  
+https://es.javascript.info/class  
 
 
 ***
