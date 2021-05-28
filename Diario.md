@@ -8,7 +8,7 @@ https://issuu.com/unioneditorialformacion.es/docs/uf1844-issuu
 
 libro de clase capítulos: 3, 4.  
 
-consultar diario de Borja.  
+**consultar diario de Borja.**  
 
 ***
 
