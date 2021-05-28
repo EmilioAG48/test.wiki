@@ -27,5 +27,7 @@ https://stackoverflow.com/questions/22156326/private-properties-in-javascript-es
 para hacer curso de Microsoft  
 https://docs.microsoft.com/es-es/learn/modules/typescript-get-started/  
 
+Manual typescript:  
 https://www.typescriptlang.org/docs/handbook/intro.html  
+
 https://www.typescriptlang.org/es/play  
