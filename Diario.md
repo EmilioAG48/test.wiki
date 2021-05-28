@@ -8,7 +8,7 @@ https://issuu.com/unioneditorialformacion.es/docs/uf1844-issuu
 
 libro de clase capítulos: 3, 4.  
 
-repasar **clases** en: https://www.w3schools.com/js/js_class_intro.asp  
+IMPORTANTE, repasar **clases** en: https://www.w3schools.com/js/js_class_intro.asp  
 
 ***
 estaos con objetos.  
