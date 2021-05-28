@@ -14,7 +14,8 @@ métodos.
 las propiedades pueden ser de instancia y de clase.  
 generamos las clases más o menos generales, o especialización.  
 con abeja, hacia arriba tendría insecto, hacia abajo podría especializar diciendo : abeja europea,  
-hacia arriba **superclase**, hacia abajo **subclase**,  
+hacia arriba **superclase**, hacia abajo **subclase**, se puede heredar de otras clases pero no es muy común.  
+
 
 
 ### 27/5/2021 Jueves.  
