@@ -50,6 +50,7 @@ UML: Lenguaje de modelado.
 
 https://es.wikipedia.org/wiki/Duck_typing  
 **CIA** :https://es.wikipedia.org/wiki/Seguridad_de_la_informaci%C3%B3n  
+NOS ENTREGARON LIBRO DEL MODULO II.  
 
 ### 26/5/2021 Miércoles.  
 
