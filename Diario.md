@@ -9,6 +9,7 @@ https://issuu.com/unioneditorialformacion.es/docs/uf1844-issuu
 libro de clase capítulos: 3, 4.  
 
 IMPORTANTE, repasar **clases** en: https://www.w3schools.com/js/js_class_intro.asp  
+Herencia en JavaScript: https://developer.mozilla.org/es/docs/Learn/JavaScript/Objects/Inheritance  
 
 ***
 estamos con objetos.  
