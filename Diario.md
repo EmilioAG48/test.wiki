@@ -6,8 +6,11 @@ typescript.
 continuar pág 174.  
 https://issuu.com/unioneditorialformacion.es/docs/uf1844-issuu  
 libro de clase capítulos: 3, 4.  
-
 ***
+estaos con objetos.  
+datos : propiedades.  
+asociaciones.  
+métodos.  
 
 
 ### 27/5/2021 Jueves.  
