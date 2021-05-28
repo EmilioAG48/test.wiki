@@ -14,7 +14,7 @@ https://fullstackseries.com/es6-clases-y-herencias/
 https://developer.mozilla.org/es/docs/Web/JavaScript/Reference/Classes  
 https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes  
 
-en el lado izquierdo tiene navegación para consultar:  
+en el lado izquierdo tiene navegación para consultar más:  
 https://javascript.info/class#:~:text=In%20object%2Doriented%20programming%2C%20a,(member%20functions%20or%20methods).  
 
 
