@@ -3,7 +3,7 @@ Módulo II
 
 ***
 
-Objetos, Herencia, Clases..  
+**Objetos, Herencia, Clases**  
 
 https://www.w3schools.com/js/js_class_intro.asp  
 
