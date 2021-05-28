@@ -11,6 +11,10 @@ estaos con objetos.
 datos : propiedades.  
 asociaciones.  
 métodos.  
+las propiedades pueden ser de instancia y de clase.  
+generamos las clases más o menos generales, o especialización.  
+con abeja, hacia arriba tendría insecto, hacia abajo podría especializar diciendo : abeja europea,  
+hacia arriba **superclase**, hacia abajo **subclase**,  
 
 
 ### 27/5/2021 Jueves.  
