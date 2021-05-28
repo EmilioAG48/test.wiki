@@ -17,6 +17,9 @@ IMPORTANTE, repasar **clases** en: https://www.w3schools.com/js/js_class_intro.a
 Herencia en JavaScript: https://developer.mozilla.org/es/docs/Learn/JavaScript/Objects/Inheritance  
 lo importante empieza desde **ECMAScript 2015 Classes**, lo primero del principio es un poco como se hacía antes.  
 
+https://fullstackseries.com/es6-clases-y-herencias/  
+
+
 ***
 
 typescript, superset de javascript.  
