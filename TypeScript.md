@@ -5,6 +5,6 @@ https://www.typescriptlang.org/docs/handbook/intro.html
 
 ***
 
-Editor en linea de typescritp..:  
+Editor de **prueba** typescritp..:  
 https://www.typescriptlang.org/es/play  
 
