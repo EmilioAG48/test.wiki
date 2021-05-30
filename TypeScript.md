@@ -12,4 +12,8 @@ Ayuda opciones compilador en línea comandos:
 https://www.typescriptlang.org/docs/handbook/compiler-options.html  
 
 ***
+tsc --init  
+en vez de esto tuve que poner: cmd. para crear el archivo **.json**  
+
+***
 
