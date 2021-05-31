@@ -1,4 +1,9 @@
 
+### 31/5/2021 Lunes.  
+
+
+
+
 ### 28/5/2021 Viernes.  
 npm: gestor de paquetes de node.  
 typescript.  
