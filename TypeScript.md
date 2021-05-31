@@ -1,4 +1,5 @@
 
+consultar (typescript) en el diario del profe.  
 
 
 ***
