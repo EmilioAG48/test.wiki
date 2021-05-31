@@ -1,5 +1,9 @@
 
 ### 31/5/2021 Lunes.  
+UOC, repasar tipos de **pruebas**:  
+pruebas unitarias, de caja negra, manuales.
+de integración, de sistema, de aceptación (cumple los requisitos que han pedido),
+
 
 
 
