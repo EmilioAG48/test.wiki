@@ -7,6 +7,8 @@ buen mantenimiento del código, que se pueda modificar fácilmente.
 
 desarrollo ágil.  
 
+repasar clases y herencias del profe.  
+
 ***
 orientacion a objetos.:  
 https://materials.campus.uoc.edu/daisy/Materials/PID_00275616/html5/PID_00275616.html  
