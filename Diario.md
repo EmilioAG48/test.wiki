@@ -12,7 +12,9 @@ orientacion a objetos.:
 https://materials.campus.uoc.edu/daisy/Materials/PID_00275616/html5/PID_00275616.html  
 
 ***
-visibilidad de getters and setters : publica, privada, protegida, de paquete,
+visibilidad de getters and setters : publica, privada, protegida, de paquete,  
+**Linter**: sirve para mejorar nuestro codigo, cuando escribimos código la rallita roja que nos sale debajo si está mal escrito el codigo.  
+
 
 ### 28/5/2021 Viernes.  
 npm: gestor de paquetes de node.  
