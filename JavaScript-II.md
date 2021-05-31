@@ -1,5 +1,12 @@
 Módulo II  
 
+***
+
+Curso JavaScript:  
+https://www.youtube.com/playlist?list=PLlrxD0HtieHhW0NCG7M536uHGOtJ95Ut2
+
+Curso Desarrollo Agil.:  
+https://www.eventbrite.es/e/entradas-ai-tech-learning-curso-de-desarrollo-agil-5a-edicion-151778007105  
 
 ***
 
