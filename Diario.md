@@ -7,6 +7,8 @@ buen mantenimiento del código, que se pueda modificar fácilmente.
 
 desarrollo ágil.  
 
+***
+
 ### 28/5/2021 Viernes.  
 npm: gestor de paquetes de node.  
 typescript.  
