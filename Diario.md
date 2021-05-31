@@ -11,6 +11,8 @@ desarrollo ágil.
 orientacion a objetos.:  
 https://materials.campus.uoc.edu/daisy/Materials/PID_00275616/html5/PID_00275616.html  
 
+***
+
 
 ### 28/5/2021 Viernes.  
 npm: gestor de paquetes de node.  
