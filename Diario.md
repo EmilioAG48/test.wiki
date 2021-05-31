@@ -12,7 +12,7 @@ orientacion a objetos.:
 https://materials.campus.uoc.edu/daisy/Materials/PID_00275616/html5/PID_00275616.html  
 
 ***
-visibilidad de getters and setters : publica, privada, protegida, de paquete,  
+visibilidad de getters and setters : **publica, privada, protegida, de paquete**,  
 
 **Linter**: sirve para mejorar nuestro código, cuando escribimos código la rayita roja que nos sale debajo si está mal escrito el código.  
 
