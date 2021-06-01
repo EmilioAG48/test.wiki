@@ -10,6 +10,7 @@ _Asíncrono_: no sincronizado, por ejemplo el correo electrónico, (WhatsApp es 
 _paralelo_: puedo hacer varias cosas a la vez.  
 
 ***
+espacios de nombres: https://es.wikipedia.org/wiki/Espacio_de_nombres  
 
 
 
