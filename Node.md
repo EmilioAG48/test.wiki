@@ -5,5 +5,5 @@
 
 
 ***
-**node -h**: con esta instrucción en la consola nos da ayuda.  
+**node -h**: con esta instrucción en la _consola/terminal_ nos da ayuda.  
 
