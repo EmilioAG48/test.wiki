@@ -5,6 +5,9 @@ hay una nueva tanda de lenguajes orientados a internet, seguridad, conexiones,: 
 ***
 
 concurrencia: peticiones a la misma vez, tenemos miles de peticiones para gestionar a la vez.
+procesado de streams: flujo de bits, cuando abrimos un fichero hay un flujo de datos.  
+el streaming de YouTube viene de esto.  
+
 
 
 ### 31/5/2021 Lunes.  
