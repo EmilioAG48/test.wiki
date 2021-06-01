@@ -5,4 +5,5 @@
 
 
 ***
+**node -h**: con esta instrucción en la consola nos da ayuda.  
 
