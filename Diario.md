@@ -21,6 +21,7 @@ _paralelo_: puedo hacer varias cosas a la vez.
 
 comprar los dominios: en joker.com  
 si queremos montar un dominio, antes de nada comprarlo para que no nos lo quiten.  
+interesante saber manejar el **cpanel**.  
 
 
 
