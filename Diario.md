@@ -16,9 +16,6 @@ _paralelo_: puedo hacer varias cosas a la vez.
 **espacios de nombres**: https://es.wikipedia.org/wiki/Espacio_de_nombres  
 **clases abstractas**: no puedes instanciar, son muy generales. (la clase animal).  
 
-
-***
-
 ***
 **ildefe**, _montar tu negocio por internet (monta tu negocio en 5 minutos)_.  
 
@@ -26,7 +23,9 @@ comprar los dominios: en joker.com
 si queremos montar un dominio, antes de nada comprarlo para que no nos lo quiten.  
 interesante saber manejar el **cpanel**.  
 
+***
 
+instalar node y typescript.  
 
 ### 31/5/2021 Lunes.  
 **UOC**, repasar tipos de **pruebas**:  
