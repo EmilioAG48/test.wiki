@@ -1,5 +1,7 @@
 
 ### 1/6/2021 Martes.  
+hay una nueva tanda de lenguajes orientados a internet, seguridad, conexiones,: ballerina,
+
 
 
 ### 31/5/2021 Lunes.  
@@ -10,10 +12,10 @@ buen mantenimiento del código, que se pueda modificar fácilmente.
 
 desarrollo ágil.  
 
-repasar clases y herencias de borja.  
+repasar clases y herencias de Borja.  
 
 ***
-orientacion a objetos.:  
+orientación a objetos.:  
 https://materials.campus.uoc.edu/daisy/Materials/PID_00275616/html5/PID_00275616.html  
 
 ***
