@@ -6,7 +6,10 @@ hay una nueva tanda de lenguajes orientados a internet, seguridad, conexiones,: 
 
 concurrencia: peticiones a la misma vez, tenemos miles de peticiones para gestionar a la vez.
 procesado de streams: flujo de bits, cuando abrimos un fichero hay un flujo de datos.  
-el streaming de YouTube viene de esto.  
+el streaming de YouTube  o ver en streaming, viene de esto.  
+_gRPC_: enviar mensajes entre programas,  
+_Asíncrono_: no sincronizado, por ejemplo el correo electrónico, (WhatsApp es síncrono).  
+_paralelo_: puedo hacer varias cosas a la vez.  
 
 
 
