@@ -2,6 +2,9 @@
 ### 1/6/2021 Martes.  
 hay una nueva tanda de lenguajes orientados a internet, seguridad, conexiones,: ballerina,
 
+***
+
+concurrencia: peticiones a la misma vez, tenemos miles de peticiones para gestionar a la vez.
 
 
 ### 31/5/2021 Lunes.  
