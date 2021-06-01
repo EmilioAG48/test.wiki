@@ -9,6 +9,8 @@ _gRPC_: enviar mensajes entre programas,
 _Asíncrono_: no sincronizado, por ejemplo el correo electrónico, (WhatsApp es síncrono).  
 _paralelo_: puedo hacer varias cosas a la vez.  
 
+***
+
 
 
 ### 31/5/2021 Lunes.  
