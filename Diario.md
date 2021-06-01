@@ -1,4 +1,7 @@
 
+### 1/6/2021 Martes.  
+
+
 ### 31/5/2021 Lunes.  
 **UOC**, repasar tipos de **pruebas**:  
 pruebas unitarias, de caja negra, manuales.  
