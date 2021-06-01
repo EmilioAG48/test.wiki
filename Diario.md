@@ -17,6 +17,7 @@ _paralelo_: puedo hacer varias cosas a la vez.
 **clases abstractas**: no puedes instanciar, son muy generales. (la clase animal).  
 
 ***
+**ildefe**, montar tu negocio por internet  
 
 comprar los dominios: en joker.com  
 si queremos montar un dominio, antes de nada comprarlo para que no nos lo quiten.  
