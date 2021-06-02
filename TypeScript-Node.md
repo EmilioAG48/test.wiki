@@ -1,3 +1,15 @@
+TypeScript
+
+para hacer curso de Microsoft
+https://docs.microsoft.com/es-es/learn/modules/typescript-get-started/
+
+Manual typescript:
+https://www.typescriptlang.org/docs/handbook/intro.html
+
+Editor TypeScript:
+https://www.typescriptlang.org/es/play  
+
+***
 
 consultar (typescript) en el diario del profe.  
 
