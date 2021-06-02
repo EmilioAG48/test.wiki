@@ -24,7 +24,7 @@ https://www.staging-typescript.org/tsconfig
 ### Node  
 
 **Node**: https://www.w3schools.com/nodejs/  
-https://bluuweb.github.io/node/01-fundamentos/#%C2%BFque-es-node-js  
+ejercicio en clase: https://bluuweb.github.io/node/01-fundamentos/#%C2%BFque-es-node-js  
 
 
 ***
