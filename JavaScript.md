@@ -5,7 +5,8 @@ _> 10 Fundamentos de JAVASCRIPT MODERNO! Que debes conocer_
 
 https://www.youtube.com/watch?v=Z4TuS0HEJP8  
 minuto 36 empiezan: los **objetos, detructurin object**    
-sobre el minuto 42 habla de **fetch**.(_temas muy interesantes_).    
+sobre el minuto 42 habla de fetch.   
+minuto 51: **async/await** mejoras de fetch.(_temas muy interesantes_).  
 
 https://wesbos.com/destructuring-objects  
 https://wesbos.com/javascript  
