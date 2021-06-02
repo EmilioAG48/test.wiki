@@ -3,7 +3,8 @@
 ### Node  
 
 **Node**: https://www.w3schools.com/nodejs/  
-de Microsoft: https://docs.microsoft.com/es-es/learn/modules/intro-to-nodejs/  
+
+curso de Microsoft: https://docs.microsoft.com/es-es/learn/modules/intro-to-nodejs/  
 
 ejercicio en clase y mucha teoría : https://bluuweb.github.io/node/01-fundamentos/#%C2%BFque-es-node-js  
 
