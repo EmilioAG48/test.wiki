@@ -20,6 +20,15 @@ Ayuda con tsconfig reference:
 https://www.staging-typescript.org/tsconfig  
 
 ***
+
+### Node  
+
+**Node**: https://www.w3schools.com/nodejs/  
+
+
+***
+**node -h**: con esta instrucción en la _consola/terminal_ nos da ayuda.  
+
 en la configuración dicen de poner este comando: tsc --init , pero no funcionaba.  
 en vez de esto tuve que poner: _**cmd**_. para crear el archivo **tsconfig.json**  
 
