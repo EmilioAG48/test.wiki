@@ -5,7 +5,9 @@
 **Node**: https://www.w3schools.com/nodejs/  
 
 ejercicio en clase y mucha teoría : https://bluuweb.github.io/node/01-fundamentos/#%C2%BFque-es-node-js  
-en YouTube: https://www.youtube.com/watch?v=gXFS4OQ34UI&list=PLPl81lqbj-4IEnmCXEJeEXPepr8gWtsl6&index=5  
+
+en youtube estan todas las clases:  
+https://www.youtube.com/watch?v=gXFS4OQ34UI&list=PLPl81lqbj-4IEnmCXEJeEXPepr8gWtsl6&index=5  
 
 
 ***
