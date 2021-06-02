@@ -27,6 +27,8 @@ https://www.staging-typescript.org/tsconfig
 
 
 ***
+## _Comandos usados_.  
+
 **node -h**: con esta instrucción en la _consola/terminal_ nos da ayuda.  
 
 en la configuración dicen de poner este comando: tsc --init , pero no funcionaba.  
