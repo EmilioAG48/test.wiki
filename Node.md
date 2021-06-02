@@ -23,6 +23,7 @@ Inicialización de un archivo package.json
 en la configuración dicen de poner este comando: tsc --init , pero no funcionaba.  
 en vez de esto tuve que poner: _**cmd**_. para crear el archivo **tsconfig.json**  
 
-**node** (_nombre del archivo con/sin extensión_) : ejecuta el archivo js en el terminal.  
+**node** (_nombre del archivo con/sin extensión_) : ejecuta el archivo js en el terminal.: _node script.js_  
+ 
 
 ***
