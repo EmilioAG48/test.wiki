@@ -1,4 +1,10 @@
 
+
+https://wesbos.com/destructuring-objects  
+https://wesbos.com/javascript  
+
+***
+
 Documentación JavaScript  
 https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/  
 UOC..: https://materials.campus.uoc.edu/daisy/Materials/PID_00220468/html5/PID_00220468.html  
