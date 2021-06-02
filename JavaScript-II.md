@@ -45,14 +45,4 @@ Página de respuestas:
 https://stackoverflow.com/questions/22156326/private-properties-in-javascript-es6-classes/52237988#52237988  
 
 ***
-**TypeScript**  
-
-para hacer curso de Microsoft  
-https://docs.microsoft.com/es-es/learn/modules/typescript-get-started/  
-
-Manual typescript:  
-https://www.typescriptlang.org/docs/handbook/intro.html  
-
-Editor TypeScript:  
-https://www.typescriptlang.org/es/play  
 
