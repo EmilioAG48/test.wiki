@@ -21,6 +21,8 @@ Inicialización de un archivo package.json
 
 **node -h**: con esta instrucción en la _consola/terminal_ nos da ayuda.  
 
+**node -v** : nos da la versión del node instalado.  
+
 en la configuración dicen de poner este comando: tsc --init , pero no funcionaba.  
 en vez de esto tuve que poner: _**cmd**_. para crear el archivo **tsconfig.json**  
 
