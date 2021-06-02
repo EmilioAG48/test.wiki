@@ -1,4 +1,4 @@
-TypeScript
+**TypeScript**
 
 para hacer curso de Microsoft
 https://docs.microsoft.com/es-es/learn/modules/typescript-get-started/
@@ -12,7 +12,6 @@ https://www.typescriptlang.org/es/play
 ***
 
 consultar (typescript) en el diario del profe.  
-
 
 ***
 
@@ -48,7 +47,6 @@ en la configuración dicen de poner este comando: tsc --init , pero no funcionab
 en vez de esto tuve que poner: _**cmd**_. para crear el archivo **tsconfig.json**  
 
 **node app** : ejecuta el archivo js en el terminal.  
-
 
 ***
 
