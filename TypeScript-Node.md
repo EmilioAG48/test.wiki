@@ -35,5 +35,8 @@ ejercicio en clase: https://bluuweb.github.io/node/01-fundamentos/#%C2%BFque-es-
 en la configuración dicen de poner este comando: tsc --init , pero no funcionaba.  
 en vez de esto tuve que poner: _**cmd**_. para crear el archivo **tsconfig.json**  
 
+**node app** : ejecuta el archivo js en el terminal.  
+
+
 ***
 
