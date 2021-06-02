@@ -31,22 +31,6 @@ https://webaim.org/resources/contrastchecker/
 
 ***
 
-## Documentación JavaScript  
-https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/  
-**UOC..:**  https://materials.campus.uoc.edu/daisy/Materials/PID_00220468/html5/PID_00220468.html  
-
-**Guia javascript** ..: https://developer.mozilla.org/es/docs/Web/JavaScript/Guide  
-
-https://blog.enriqueoriol.com/wp-content/uploads/2016/05/Aprende-ES6-Javascript-moderno-Gu%C3%ADa-pr%C3%A1ctica.pdf  
-
-Standard Style JavaScript...: https://standardjs.com/rules.html  
-youtube ..: https://www.youtube.com/watch?v=bvkY9ey83yY  
-
-https://github.com/leonardomso/33-js-concepts  
-https://google.github.io/styleguide/jsguide.html  
-
-***
-
 ## Usabilidad  
 https://materials.campus.uoc.edu/daisy/Materials/PID_00280562/html5/PID_00280562.html  
 http://accesibilidadweb.dlsi.ua.es/?menu=principios-2.0  
