@@ -1,6 +1,7 @@
 
 ### 2/6/2021 Miércoles.  
 primera vacuna.  
+https://bluuweb.github.io/node/01-fundamentos/#%C2%BFque-es-node-js  
 
 
 ### 1/6/2021 Martes.  
