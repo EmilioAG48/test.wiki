@@ -1,4 +1,8 @@
 
+### 2/6/2021 Miércoles.  
+primera vacuna.  
+
+
 ### 1/6/2021 Martes.  
 hay una nueva tanda de lenguajes orientados a internet, seguridad, conexiones,: ballerina,
 
