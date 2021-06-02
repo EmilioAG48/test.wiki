@@ -8,6 +8,7 @@ minuto 36 empiezan: los **objetos, detructurin object**
 sobre el minuto 42 habla de fetch.   
 minuto 51: **async/await** mejoras de fetch.(_temas muy interesantes_).  
 minuto 55: **map**  
+minuto 60: **filter**  
 
 https://wesbos.com/destructuring-objects  
 https://wesbos.com/javascript  
