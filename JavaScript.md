@@ -4,6 +4,8 @@
 10 Fundamentos de JAVASCRIPT MODERNO! Que debes conocer  
 
 https://www.youtube.com/watch?v=Z4TuS0HEJP8  
+sobre el minuto 45 habla de fetch.(_algo nuevo_).    
+
 https://wesbos.com/destructuring-objects  
 https://wesbos.com/javascript  
 
