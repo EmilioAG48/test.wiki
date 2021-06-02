@@ -1,6 +1,7 @@
 
 
 ***
+10 Fundamentos de JAVASCRIPT MODERNO! Que debes conocer  
 
 https://www.youtube.com/watch?v=Z4TuS0HEJP8  
 https://wesbos.com/destructuring-objects  
