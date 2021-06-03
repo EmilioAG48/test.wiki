@@ -23,6 +23,15 @@ _Inicialización de un archivo package.json_  (inicializar un proyecto de Node.j
 **npm start** : ejecutar el json que hemos creado o que viene con la aplicación.  
 
 ***
+Cuando instala un paquete con npm, puede realizar 2 tipos de instalación:
+Local: **npm install** _<package-name>_ (se crea la carpeta node_modules)
+Global: **npm install -g** _<package-name>_
+
+
+***
+
+
+
 
 **node -h**: con esta instrucción en la _consola/terminal_ nos da ayuda.  
 
