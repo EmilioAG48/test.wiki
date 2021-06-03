@@ -24,8 +24,8 @@ _Inicialización de un archivo package.json_  (inicializar un proyecto de Node.j
 
 ***
 Cuando instala un paquete con npm, puede realizar 2 tipos de instalación:  
-Local: **npm install** _<package-name>_ (se crea la carpeta node_modules)  
-Local: **npm i** _<package-name>_ (version corta)  
+Local: **npm install** _package-name_ (se crea la carpeta node_modules)  
+Local: **npm i** _package-name_ (version corta)  
 
 Global: **npm install -g** _<package-name>_  
 
