@@ -24,6 +24,8 @@ _Inicialización de un archivo package.json_  (inicializar un proyecto de Node.j
 
 **node -v** : nos da la versión del node instalado.  
 
+**exports, require** : importar de otros archivos (js).  
+
 en la configuración dicen de poner este comando: tsc --init , pero no funcionaba.  
 en vez de esto tuve que poner: _**cmd**_. para crear el archivo **tsconfig.json**  
 
@@ -31,7 +33,7 @@ en vez de esto tuve que poner: _**cmd**_. para crear el archivo **tsconfig.json*
  
 **npm start** : ejecutar el json.  
 
-**exports, require** : importar de otros archivos (js).  
+
 
 
 ***
