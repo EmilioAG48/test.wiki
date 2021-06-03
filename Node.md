@@ -12,7 +12,7 @@ Curso Node.js
 https://bluuweb.github.io/node/01-fundamentos/#%C2%BFque-es-node-js  
 En YouTube están todas los cursos de node:  
 https://www.youtube.com/watch?v=gXFS4OQ34UI&list=PLPl81lqbj-4IEnmCXEJeEXPepr8gWtsl6&index=5  
-
+https://www.youtube.com/watch?v=mG4U9t5nWG8&list=PLPl81lqbj-4IEnmCXEJeEXPepr8gWtsl6&index=2  
 
 ***
 ## _Comandos usados_.  
