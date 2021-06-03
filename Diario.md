@@ -9,7 +9,6 @@ primera vacuna.
 
 ejercicio video y teoría: https://bluuweb.github.io/node/01-fundamentos/#%C2%BFque-es-node-js  
 
-
 ***
 
 ### 1/6/2021 Martes.  
@@ -62,7 +61,6 @@ visibilidad de atributos y metodos. : **publica, privada, protegida, de paquete*
 
 **Linter**: sirve para mejorar nuestro código, cuando escribimos código la rayita roja que nos sale debajo si está mal escrito el código.  
 
-
 ***
 
 ### 28/5/2021 Viernes.  
@@ -85,7 +83,6 @@ lo importante empieza desde **ECMAScript 2015 Classes**, lo primero del principi
 
 https://fullstackseries.com/es6-clases-y-herencias/  
 
-
 ***
 
 typescript, superset de javascript.  
@@ -94,11 +91,8 @@ nodejs para el lado del servidor.
 Lenguajes de guion, son mas lenguajes de hacer cosas no de programar.  
 laravel = framework  
 
-
 ***
 
-
-***
 estamos con objetos.  
 datos : propiedades.  
 asociaciones.  
@@ -112,7 +106,6 @@ sobrecarga: la cantidad de cosas que se pueden hacer con unos parámetros.
 el interface (implementación) es con lo que interactuamos, un coche lo conducimos, pero puede ser de gasolina, diésel, gas, eléctrico … nos da igual.  
 abstracción: cuando giro el volante no me preocupo de girar las ruedas, y los engranajes.  
 al trabajar con objetos, trabajamos con clases.  
-
 
 ***
 
@@ -143,7 +136,6 @@ ser válidos, la clase persona.
 pág. 116. **excepciones**, aquí quedaron ayer. try and catch en java.  
 pág. 130. 144, 154, 155,  
 pág. 162, arquitectura web.  
-
 
 ***
 
@@ -194,17 +186,13 @@ Desarrollo de aplicaciones web en entorno servidor:
 https://issuu.com/unioneditorialformacion.es/docs/uf1844-issuu  
 Ayer la clase de al lado, la de inglés, dio positivo una chica, han aislado a dos, han suspendido el curso 15 dias.  
 
-
 ***
-
-
 
 ### 19/5/2021 Miércoles.  
 
 Examen teórico/práctico del Módulo: HTML, CSS, JavaScript.  
 
 ***
-
 
 ### 18/5/2021 Martes  
 pag 190 temas 10,11 del libro que nos dieron, accesibilidad  
@@ -217,7 +205,6 @@ discapacidades visuales , auditivas conginitvas...
 accesibilidad a la web es muy importante.  
 
 ***
-
 
 ### 17/5/2021 Lunes  
 packt: hay libro gratuito css para descargar.  
@@ -264,10 +251,6 @@ facilidad de aprendizaje, eficiencia, facilidad para ser recordado, eficacia, sa
 3.Principios y objetivos de la usabilidad  
 https://es.wikipedia.org/wiki/Principio_de_Pareto  
 
-
-
-
-
 ***
 
 ### 14/5/2021 Viernes.  
@@ -290,10 +273,7 @@ https://materials.campus.uoc.edu/daisy/Materials/PID_00280562/html5/PID_00280562
 1.3.Estándares internacionales  
 1.3.1.La calidad en el uso  
 
-
-
 ***
-
 
 ### --------- preparar para el examen. ------------------
 
@@ -306,7 +286,6 @@ insertar elementos en selector. desplegable. https://github.com/DorianDesings/js
 evento en 6 divs pintando de color al pulsar.. https://github.com/DorianDesings/js2018/commit/ebb02be43aedff10f707643b2e6fce17d766e8ad  
 usar los colores rgb, hls....  
 video los controls  
-
 
 ***
 
@@ -338,9 +317,6 @@ repasar con Dorian en YouTube.
 repasar las tabla con todas las funciones. 
 clases.  
  
-
-
-
 ***
 
 ### 11/5/2021 Martes.  
@@ -355,7 +331,6 @@ cambiar pulsador intro.
 logotipo google, color de fondo.  
 repasar atajos teclas crear listas. sintaxis.  
 objetos en javascript  
-
 
 ***
 
@@ -373,8 +348,6 @@ Magento, Pretashop, shopyd.
 Ajax, soar, rest.  
 Angular es framework de javascript.  
 react: librería.  
-
-
 
 ***
 
@@ -395,10 +368,7 @@ https://www.youtube.com/watch?v=DxcnQD-fmOg&list=PLROIqh_5RZeBAnmi0rqLkyZIAVmT5l
 para repasar.  
 https://www.w3schools.com/js/js_window.asp  
 
-
-
 ***
-
 
 ### 6/5/2021 Jueves.  
 "conexion tierrina". en linkedin, trabajo como amigos. parecido boca a boca.  
@@ -418,10 +388,7 @@ https://www.youtube.com/watch?v=Up67WpXIy70&list=PLROIqh_5RZeBAnmi0rqLkyZIAVmT5l
 https://developer.mozilla.org/es/docs/Web/Events  
 clase 27 eventos.
 
-
-
 ***
-
 
 ### 5/5/2021 Miércoles.  
 https://developer.mozilla.org/es/docs/Web/JavaScript/Guide  
@@ -561,5 +528,7 @@ Llevamos tres días de clase
 estamos con introducciones generales sobre todo lo que va ha ser el curso.  
 Nos hemos dado de alta en GitHub.  
 Comenzamos con etiquetas HTML, en w3shools.com  
+
+***
 
 
