@@ -2,11 +2,15 @@
 ### 3/6/2021 Jueves.  
 
 
+***
+
 ### 2/6/2021 Miércoles.  
 primera vacuna.  
 
 ejercicio video y teoría: https://bluuweb.github.io/node/01-fundamentos/#%C2%BFque-es-node-js  
 
+
+***
 
 ### 1/6/2021 Martes.  
 hay una nueva tanda de lenguajes orientados a internet, seguridad, conexiones,: ballerina,
@@ -36,6 +40,8 @@ interesante saber manejar el **cpanel**.
 
 instalar node y typescript.  
 
+***
+
 ### 31/5/2021 Lunes.  
 **UOC**, repasar tipos de **pruebas**:  
 pruebas unitarias, de caja negra, manuales.  
@@ -56,6 +62,8 @@ visibilidad de atributos y metodos. : **publica, privada, protegida, de paquete*
 
 **Linter**: sirve para mejorar nuestro código, cuando escribimos código la rayita roja que nos sale debajo si está mal escrito el código.  
 
+
+***
 
 ### 28/5/2021 Viernes.  
 npm: gestor de paquetes de node.  
@@ -87,6 +95,8 @@ Lenguajes de guion, son mas lenguajes de hacer cosas no de programar.
 laravel = framework  
 
 
+***
+
 
 ***
 estamos con objetos.  
@@ -103,6 +113,8 @@ el interface (implementación) es con lo que interactuamos, un coche lo conducim
 abstracción: cuando giro el volante no me preocupo de girar las ruedas, y los engranajes.  
 al trabajar con objetos, trabajamos con clases.  
 
+
+***
 
 ### 27/5/2021 Jueves.  
 https://issuu.com/unioneditorialformacion.es/docs/uf1844-issuu   
@@ -133,6 +145,8 @@ pág. 130. 144, 154, 155,
 pág. 162, arquitectura web.  
 
 
+***
+
 https://www.w3schools.com/js/js_errors.asp  
 https://es.javascript.info/try-catch  
 
@@ -153,14 +167,24 @@ https://es.wikipedia.org/wiki/Duck_typing
 **CIA** :https://es.wikipedia.org/wiki/Seguridad_de_la_informaci%C3%B3n  
 NOS ENTREGARON LIBRO DEL MODULO II.  
 
+***
+
 ### 26/5/2021 Miércoles.  
+
+***
 
 ### 25/5/2021 Martes.  
 
+***
+
 ### 24/5/2021 Lunes.  
+
+***
 
 ### 21/5/2021 Viernes  
 https://issuu.com/unioneditorialformacion.es/docs/uf1844-issuu   
+
+***
 
 ### 20/5/2021 Jueves.  
 Comenzamos nuevo módulo.: Desarrollo de aplicaciones web en entorno servidor.  
@@ -171,11 +195,15 @@ https://issuu.com/unioneditorialformacion.es/docs/uf1844-issuu
 Ayer la clase de al lado, la de inglés, dio positivo una chica, han aislado a dos, han suspendido el curso 15 dias.  
 
 
+***
+
 
 
 ### 19/5/2021 Miércoles.  
 
 Examen teórico/práctico del Módulo: HTML, CSS, JavaScript.  
+
+***
 
 
 ### 18/5/2021 Martes  
@@ -187,6 +215,8 @@ valorar la accesibilidad web.
 pag 193  
 discapacidades visuales , auditivas conginitvas...  
 accesibilidad a la web es muy importante.  
+
+***
 
 
 ### 17/5/2021 Lunes  
@@ -238,6 +268,8 @@ https://es.wikipedia.org/wiki/Principio_de_Pareto
 
 
 
+***
+
 ### 14/5/2021 Viernes.  
 Comenzamos con **accesibilidad.** **usabilidad**  
 
@@ -260,6 +292,8 @@ https://materials.campus.uoc.edu/daisy/Materials/PID_00280562/html5/PID_00280562
 
 
 
+***
+
 
 ### --------- preparar para el examen. ------------------
 
@@ -274,6 +308,8 @@ usar los colores rgb, hls....
 video los controls  
 
 
+***
+
 ### --------------------------------------------------------  
 
 ### 13/5/2021 Jueves  
@@ -283,6 +319,8 @@ usar GitHub de Dorian para buscar funciones o ayudas con lo que tiene hecho.
 repasar : fragment.  
 https://github.com/DorianDesings/js2018/blob/d79de46300cf3e00a5b5c436acf149875b02eb37/Clase%2028/scripts.js  
 estudiar las clasess..  
+
+***
 
 ### 12/5/2021 Miércoles  
 preparar currículo.  
@@ -303,6 +341,8 @@ clases.
 
 
 
+***
+
 ### 11/5/2021 Martes.  
 https://www.w3schools.com/js/tryit.asp?filename=tryjs_dom_htmlcollection_loop  
 https://www.youtube.com/watch?v=_aMg42Zqxa8&list=PLROIqh_5RZeBAnmi0rqLkyZIAVmT5lZxG&index=25  
@@ -316,6 +356,8 @@ logotipo google, color de fondo.
 repasar atajos teclas crear listas. sintaxis.  
 objetos en javascript  
 
+
+***
 
 ### 10/5/2021 Lunes.  
 funciones flecha o lambda.  
@@ -333,6 +375,8 @@ Angular es framework de javascript.
 react: librería.  
 
 
+
+***
 
 ### 7/5/2021 Viernes.  
 **tipo datos** en javascript.  
@@ -352,6 +396,8 @@ para repasar.
 https://www.w3schools.com/js/js_window.asp  
 
 
+
+***
 
 
 ### 6/5/2021 Jueves.  
@@ -374,6 +420,8 @@ clase 27 eventos.
 
 
 
+***
+
 
 ### 5/5/2021 Miércoles.  
 https://developer.mozilla.org/es/docs/Web/JavaScript/Guide  
@@ -385,11 +433,15 @@ https://www.youtube.com/watch?v=_aMg42Zqxa8
 speed operator.  
 https://www.w3schools.com/js/js_functions.asp  
 
+***
+
 ### 4/5/2021 Martes.  
 https://blog.enriqueoriol.com/wp-content/uploads/2016/05/Aprende-ES6-Javascript-moderno-Gu%C3%ADa-pr%C3%A1ctica.pdf  
 https://www.youtube.com/watch?v=AvkyOrWkuQc  
 https://medium.com/@manjuladube/understanding-deep-and-shallow-copy-in-javascript-13438bad941c  
 https://www.w3schools.com/JS/js_object_constructors.asp  
+
+***
 
 ### 3/5/2021 Lunes.  
 https://materials.campus.uoc.edu/daisy/Materials/PID_00220498/html5/PID_00220498.html#w31aab7b5  
@@ -398,9 +450,13 @@ https://materials.campus.uoc.edu/daisy/Materials/PID_00220498/html5/PID_00220498
 https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Arrow_functions  
 https://www.youtube.com/watch?v=TAFKy1DWVuk  
 
+***
+
 ### 30/4/2021 Viernes  
 read, angular, vue.js,  
 UOC... : 4.2.Funciones predefinidas  
+
+***
 
 ### 29/4/2021 Jueves  
 mi tienda de arte.... vende mucho por internet.  Víctor Juárez.. seguir en LinkedIn??  
@@ -412,8 +468,12 @@ UOC... 3.6 operadores... Estudiar.
 3.7.Estructuras de control condicionales  
 prestashop  
 
+***
+
 ### 28/4/2021 Miércoles  
 ciberseguridad.  
+
+***
 
 ### 27/4/2021 Martes  
 return  
@@ -421,11 +481,15 @@ let, const,
 hoisting videos youtube.  
 JavaScript Functions  
 
+***
+
 ### 26/4/2021 Lunes  
 JavaScript Data Types  
 JavaScript Operators  
 push en freecodecamp.  
 pop..  shift  
+
+***
 
 ### 22/4/2021 Jueves  
 javascript  
@@ -435,15 +499,21 @@ tablas, arrays... [0]
 Manipulate Arrays With push()  
 JavaScript Variables  let constantnn
 
+***
+
 ### 21/4/2021 Miércoles  
 JavaScript  
 practicar javascript en freecodecamp.  
+
+***
 
 ### 20/4/2021 Martes  
 selectores css  
 3 Unidades de medida y colores...  
 HTML Media/video/audio..javascript dentro  en w3schools  
 seguir haciendo... freecodecamp, html, css.
+
+***
 
 ### 19/4/2021 Lunes  
 formularios  
@@ -452,10 +522,14 @@ consultar web: uniwebsidad para aprender CSS.
 flukeout.. programa para practicar selectores. buscar en google.  
 seguir con ejercicios de freecodecamp...  
 
+***
+
 ### 16/4/2021 Viernes  
 trabajar con visual studio code. creando: página WEB.  
 CSS Selectors
 asterisco que  afecta a todo el documento  
+
+***
 
 ### 15/4/2021  Jueves  
 HTML Head    
@@ -463,16 +537,24 @@ HTML Classes
 HTML id  
 CSS  
 
+***
+
 ###  14/4/2021 Miércoles  
 hacer ejercicios con todo lo que vamos dando.  
+
+***
 
 ### 13/4/2021 Martes  
 Estamos con Tablas y seguimos con Formularios  
 Ya empieza a haber mucho con lo que trabajar.  
 
+***
+
 ###  12/4/2021 Lunes  
 Hemos dado un montón de etiquetas nuevas.  
 hemos intentado hacer una página web, 
+
+***
 
 ###  9/4/2021 Viernes.
 Llevamos tres días de clase  
