@@ -31,6 +31,8 @@ Local: **npm i** _package-name_ (version corta)
 
 Global: **npm install -g** _<package-name>_  
 
+**npx**: esto ejecuta un paquete de npm _sin necesidad de instalarlo de forma global o local_.
+Por ejemplo si ejecutamos en la terminal CMD: npx cowsay "Hola mundo"  
 
 ***
 
