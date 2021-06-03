@@ -31,5 +31,7 @@ en vez de esto tuve que poner: _**cmd**_. para crear el archivo **tsconfig.json*
  
 **npm start** : ejecutar el json.  
 
+**exports, require** : importar de otros archivos (js).  
+
 
 ***
