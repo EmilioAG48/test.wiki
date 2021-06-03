@@ -29,5 +29,7 @@ en vez de esto tuve que poner: _**cmd**_. para crear el archivo **tsconfig.json*
 
 **node** (_nombre del archivo con/sin extensión_) : ejecuta el archivo js en el terminal.: _node script.js_  
  
+**npm start** : ejecutar el json.  
+
 
 ***
