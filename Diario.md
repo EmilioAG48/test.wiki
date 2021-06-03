@@ -3,6 +3,8 @@
 ver vídeos de este curso Node:  
 https://www.youtube.com/watch?v=mG4U9t5nWG8&list=PLPl81lqbj-4IEnmCXEJeEXPepr8gWtsl6&index=2  
 
+practicar:  
+https://docs.microsoft.com/es-es/learn/modules/create-nodejs-project-dependencies/3-exercise-package-json  
 
 ***
 
