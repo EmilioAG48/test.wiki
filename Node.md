@@ -17,7 +17,7 @@ https://www.youtube.com/watch?v=mG4U9t5nWG8&list=PLPl81lqbj-4IEnmCXEJeEXPepr8gWt
 ***
 ## _Comandos usados_.  
 
-_Inicialización de un archivo package.json_  
+_Inicialización de un archivo package.json_  (inicializar un proyecto de Node.js).  
 **npm init -y**. Este comando, con la marca -y, es una versión más rápida de npm init. Es más rápido en el sentido de que no es interactivo. En su lugar, asigna valores predeterminados para todos los valores que se le pedirían si ejecutara npm init.  
 
 **node -h**: con esta instrucción en la _consola/terminal_ nos da ayuda.  
