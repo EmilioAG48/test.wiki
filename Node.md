@@ -32,7 +32,7 @@ _Inicialización de un archivo package.json_  (inicializar un proyecto de Node.j
 ***
 Todos los paquetes deben tener una página donde el desarrollador explica como utilizar el paquete.  
 
-Cuando instala un paquete con npm, puede realizar 2 tipos de instalación:  
+_**Cuando instala un paquete con npm**_, puede realizar 2 tipos de instalación:  
 Local: **npm install** _package-name_ (se crea la carpeta node_modules)  
 Local: **npm i** _package-name_ (version corta)  
 
