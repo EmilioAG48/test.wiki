@@ -1,7 +1,8 @@
 
 ### 4/6/2021 Viernes.  
 tema 3 del curso microsoft: debugear. solo por encima, es demasiado complicado.  
-si intersanta la parte que usa visual studio en ese tema.  
+si intersanta la parte que usa visual studio en ese tema. https://docs.microsoft.com/es-es/learn/modules/debug-nodejs/6-use-vs-code-debugger  
+
 
 
 ### 3/6/2021 Jueves.  
