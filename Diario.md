@@ -1,4 +1,9 @@
 
+### 4/6/2021 Viernes.  
+tema 3 del curso microsoft: debugear. solo por encima, es demasiado complicado.  
+
+
+
 ### 3/6/2021 Jueves.  
 ver vídeos de este curso Node:  
 https://www.youtube.com/watch?v=mG4U9t5nWG8&list=PLPl81lqbj-4IEnmCXEJeEXPepr8gWtsl6&index=2  
