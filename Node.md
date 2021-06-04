@@ -15,6 +15,12 @@ https://www.youtube.com/watch?v=gXFS4OQ34UI&list=PLPl81lqbj-4IEnmCXEJeEXPepr8gWt
 https://www.youtube.com/watch?v=mG4U9t5nWG8&list=PLPl81lqbj-4IEnmCXEJeEXPepr8gWtsl6&index=2  
 
 ***
+
+Aprender a usar la herramienta de línea de comandos **npm ** y el registro global npm para agregar bibliotecas al código de la aplicación
+
+
+***
+
 ## _Comandos usados_.  
 
 _Inicialización de un archivo package.json_  (inicializar un proyecto de Node.js).  
