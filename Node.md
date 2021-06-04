@@ -28,6 +28,9 @@ _**Inicialización de un archivo package.json**_  (inicializar un proyecto de No
 
 **npm init -y**. Este comando, con la marca -y, es una versión más rápida de npm init. Es más rápido en el sentido de que no es interactivo. En su lugar, asigna valores predeterminados para todos los valores que se le pedirían si ejecutara npm init.  
 
+
+***
+
 **npm start** : ejecutar el json que hemos creado o que viene con la aplicación.  
 
 ***
