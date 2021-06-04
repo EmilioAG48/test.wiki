@@ -1,7 +1,7 @@
 
 ### 4/6/2021 Viernes.  
 tema 3 del curso microsoft: debugear. solo por encima, es demasiado complicado.  
-
+si intersanta la parte que usa visual studio en ese tema.  
 
 
 ### 3/6/2021 Jueves.  
