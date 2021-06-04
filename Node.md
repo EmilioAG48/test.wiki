@@ -15,6 +15,11 @@ https://www.youtube.com/watch?v=gXFS4OQ34UI&list=PLPl81lqbj-4IEnmCXEJeEXPepr8gWt
 https://www.youtube.com/watch?v=mG4U9t5nWG8&list=PLPl81lqbj-4IEnmCXEJeEXPepr8gWtsl6&index=2  
 
 ***
+teoría y ejercicio servidor node:  
+https://www.digitalocean.com/community/tutorials/how-to-create-a-web-server-in-node-js-with-the-http-module-es  
+
+***
+
 
 Aprender a usar la herramienta de línea de comandos **npm** y el registro global npm para **agregar bibliotecas al código de la aplicación**  
 
