@@ -16,7 +16,7 @@ https://www.youtube.com/watch?v=mG4U9t5nWG8&list=PLPl81lqbj-4IEnmCXEJeEXPepr8gWt
 
 ***
 
-Aprender a usar la herramienta de línea de comandos **npm ** y el registro global npm para agregar bibliotecas al código de la aplicación
+Aprender a usar la herramienta de línea de comandos **npm** y el registro global npm para agregar bibliotecas al código de la aplicación
 
 
 ***
