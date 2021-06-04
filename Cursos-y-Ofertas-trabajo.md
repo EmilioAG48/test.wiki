@@ -14,6 +14,10 @@ chollometro..: https://www.chollometro.com/search?q=cursos
 hay libros gratis..: https://www.packtpub.com/  
 
 ***
+para hacer curriculum:  
+https://europa.eu/europass/es  
+
+***
 
 ## Trabajo  
 (ildefe) Trabajo y Cursos: https://talento.ildefe.es/ofertas-de-trabajo/  
