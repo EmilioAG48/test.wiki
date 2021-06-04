@@ -6,6 +6,8 @@ si intersante la parte que usa visual studio en ese tema. https://docs.microsoft
 Ejercicio clase: https://www.digitalocean.com/community/tutorials/how-to-create-a-web-server-in-node-js-with-the-http-module-es  
 
 
+***
+
 ### 3/6/2021 Jueves.  
 ver vídeos de este curso Node:  
 https://www.youtube.com/watch?v=mG4U9t5nWG8&list=PLPl81lqbj-4IEnmCXEJeEXPepr8gWtsl6&index=2  
