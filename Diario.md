@@ -7,6 +7,10 @@ Creación de una API web con **Node.js** y **Express** (Estudiar la teoría).
 https://docs.microsoft.com/es-es/learn/modules/build-web-api-nodejs-express/  
 
 ***
+el fichero app.js, crea un servidor,  
+get: obtener datos.  
+post: añadir, enviar datos al servidor.  
+put: hace el update, poner los nuevos datos, modificar.  
 
 
 ***
