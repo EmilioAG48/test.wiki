@@ -27,6 +27,7 @@ Aprender a usar la herramienta de línea de comandos **npm** y el registro globa
 
 
 ***
+? : indica un atributo en la lista del navegador.  
 
 ## _Comandos usados_.  
 
@@ -37,7 +38,7 @@ _**Inicialización de un archivo package.json**_  (inicializar un proyecto de No
 
 ***
 
-**npm start** : ejecutar el json que hemos creado o que viene con la aplicación.  
+ 
 
 ***
 Todos los paquetes deben tener una página donde el desarrollador explica como utilizar el paquete.  
