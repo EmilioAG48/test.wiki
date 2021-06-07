@@ -53,9 +53,6 @@ Por ejemplo si ejecutamos en la terminal CMD: npx cowsay "Hola mundo"
 
 ***
 
-
-
-
 **node -h**: con esta instrucción en la _consola/terminal_ nos da ayuda.  
 
 **node -v** : nos da la versión del node instalado.  
@@ -67,9 +64,18 @@ en vez de esto tuve que poner: _**cmd**_. para crear el archivo **tsconfig.json*
 
 **node** (_**nombre del archivo con/sin extensión**_) : ejecuta el archivo js en el terminal.: _node script.js_  
  
-
-
-
-
-
 ***
+En el ejercicio de microsoft:  
+
+https://docs.microsoft.com/en-us/learn/modules/build-web-api-nodejs-express/5-exercise-route-management  
+node client-get.js  
+
+node client-post.js  
+
+node client-put.js  
+
+node client-delete.js  
+
+node client-delete-route.js  
+
+
