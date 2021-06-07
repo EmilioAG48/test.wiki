@@ -26,7 +26,7 @@ Aprender a usar la herramienta de línea de comandos **npm** y el registro globa
 
 ***
 **?** : indica un atributo en la lista del navegador.  
-h ttp://localhost:3000/products**?**page=2&pageSize=2
+h ttp://localhost:3000/products **?** page=2&pageSize=2
 
 ***
 
