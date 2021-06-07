@@ -12,6 +12,8 @@ post: añadir, enviar datos al servidor.
 put: hace el update, poner los nuevos datos, modificar.  
 
 ***
+
+Vistas  
 https://bluuweb.github.io/node/03-vistas/  
 https://www.youtube.com/watch?v=1cHUZQFb4bo&list=PLPl81lqbj-4IEnmCXEJeEXPepr8gWtsl6&index=7  
 
