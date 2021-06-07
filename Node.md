@@ -69,6 +69,8 @@ En el ejercicio de microsoft:
 
 https://docs.microsoft.com/en-us/learn/modules/build-web-api-nodejs-express/5-exercise-route-management  
 
+npm install  
+
 node client-get.js  
 
 node client-post.js  
