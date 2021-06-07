@@ -24,21 +24,17 @@ https://www.digitalocean.com/community/tutorials/how-to-create-a-web-server-in-n
 
 Aprender a usar la herramienta de línea de comandos **npm** y el registro global npm para **agregar bibliotecas al código de la aplicación**  
 
+***
+**?** : indica un atributo en la lista del navegador.  
 
 
 ***
-? : indica un atributo en la lista del navegador.  
 
 ## _Comandos usados_.  
 
 _**Inicialización de un archivo package.json**_  (inicializar un proyecto de Node.js).  
 
 **npm init -y**. Este comando, con la marca -y, es una versión más rápida de npm init. Es más rápido en el sentido de que no es interactivo. En su lugar, asigna valores predeterminados para todos los valores que se le pedirían si ejecutara npm init.  
-
-
-***
-
- 
 
 ***
 Todos los paquetes deben tener una página donde el desarrollador explica como utilizar el paquete.  
