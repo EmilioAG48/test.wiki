@@ -11,7 +11,8 @@
 tema 3 del curso microsoft: **debugear**. muy complicado.  
 si intersante la parte que usa visual studio en ese tema. https://docs.microsoft.com/es-es/learn/modules/debug-nodejs/6-use-vs-code-debugger  
 
-Ejercicio clase: https://www.digitalocean.com/community/tutorials/how-to-create-a-web-server-in-node-js-with-the-http-module-es  
+Ejercicio clase: Cómo crear un servidor web en Node.js con el módulo HTTP  
+https://www.digitalocean.com/community/tutorials/how-to-create-a-web-server-in-node-js-with-the-http-module-es  
 
 ***
 
