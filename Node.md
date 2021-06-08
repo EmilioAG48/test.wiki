@@ -19,6 +19,9 @@ https://www.youtube.com/watch?v=mG4U9t5nWG8&list=PLPl81lqbj-4IEnmCXEJeEXPepr8gWt
 **teoría** y ejercicio servidor node:  
 https://www.digitalocean.com/community/tutorials/how-to-create-a-web-server-in-node-js-with-the-http-module-es  
 
+TUTORIAL Cómo usar módulos Node.js con npm y package.json  
+https://www.digitalocean.com/community/tutorials/how-to-use-node-js-modules-with-npm-and-package-json-es  
+
 ***
 
 
