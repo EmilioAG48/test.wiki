@@ -13,9 +13,9 @@ https://www.youtube.com/watch?v=mG4U9t5nWG8&list=PLPl81lqbj-4IEnmCXEJeEXPepr8gWt
 
 ***
 https://tailwindcss.com/  
-bootstrap: Descargar.  
+bootstrap: Descargar.  consultar ejemplos.  
 
-video navvar.  
+video navbar.  
 
 ***
 
