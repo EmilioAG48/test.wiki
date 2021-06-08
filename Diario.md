@@ -2,7 +2,7 @@
 
 ***
 
-### 7/6/2021 Martes.  
+### 8/6/2021 Martes.  
 MEVN  
 MEAN  
 
@@ -14,6 +14,8 @@ https://www.youtube.com/watch?v=mG4U9t5nWG8&list=PLPl81lqbj-4IEnmCXEJeEXPepr8gWt
 ***
 https://tailwindcss.com/  
 bootstrap: Descargar.  
+
+video navvar.  
 
 ***
 
