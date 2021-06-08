@@ -24,7 +24,7 @@ al instalar **node.js**, se instaló **npm**, que contiene muchos paquetes (expr
  
 Dentro del json:
 * en Scripts se pueden poner rutas para ejecutar.  
-* en dependencias iran los módulos que usamos.  
+* en dependencias irán los paquetes que vayamos instalando.  
 
 
 En el vídeo 4 está el ejercicio de la vaca.  
