@@ -56,6 +56,17 @@ https://www.youtube.com/watch?v=gXFS4OQ34UI&list=PLPl81lqbj-4IEnmCXEJeEXPepr8gWt
 * si ejecutamos (node app.js) desde la terminal, nos devuelve el contenido del listen.  
 * si abrimos el navegador y ponemos (localhost 3000), recibe "escuchando".. que es la respuesta del servidor. Hubo un **requerimiento** y recibe una **respuesta**.   
 Cada vez que modificamos algo, debemos reiniciar la llamada desde el terminal.(de momento). **Para evitar esto instalamos** un paquete de forma global, **Nodemon**.  
+**instal -g nodemon** Desde el terminal para instalarlo a nivel global.  
+Ahora para utilizar el paquete pondremos : (nodemon app.js). Y de esta forma cualquier modificación en (app.js) será reiniciado automáticamente el servidor, y al actualizar la página web se actualiza. **lo hemos hecho dinámico**.  
+
+**Todo este proceso se ha hecho mucho más sencillo con express**.  
+
+**video 5. Introducción a Esxpress**  
+
+
+
+
+
 
 
 
