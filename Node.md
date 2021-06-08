@@ -20,8 +20,9 @@ https://www.youtube.com/watch?v=mG4U9t5nWG8&list=PLPl81lqbj-4IEnmCXEJeEXPepr8gWt
 
 **Video 3**  
 al instalar **node.js**, se instaló **npm**, que contiene muchos paquetes (express).  
-**package.json**: Si ejecutamos: **npm init -y**, Se nos creará un archivo el cual tendrá información sobre nuestro proyecto, un listado de los paquetes que vamos a usar.    
-Dentro del json:  
+**package.json**: Si ejecutamos: **npm init -y**, Se nos creará un archivo el cual tendrá información sobre nuestro proyecto, un listado de los paquetes que vamos a usar.   
+ 
+Dentro del json:
 * en Scripts se pueden poner rutas para ejecutar.  
 * en dependencias iran los módulos que usamos.  
 
