@@ -20,7 +20,7 @@ https://www.youtube.com/watch?v=mG4U9t5nWG8&list=PLPl81lqbj-4IEnmCXEJeEXPepr8gWt
 
 **Video 3**  
 al instalar **node.js**, se instaló **npm**, que contiene muchos paquetes (express).  
-**package.json**: Si ejecutamos: **npm init -y**, Se nos creará un archivo el cual tendrá información sobre nuestro proyecto  
+**package.json**: Si ejecutamos: **npm init -y**, Se nos creará un archivo el cual tendrá información sobre nuestro proyecto, un listado de los paquetes que vamos a usar.    
 
 En el vídeo 4 está el ejercicio de la vaca.  
 https://www.youtube.com/watch?v=gXFS4OQ34UI&list=PLPl81lqbj-4IEnmCXEJeEXPepr8gWtsl6&index=5  
