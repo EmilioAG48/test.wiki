@@ -29,7 +29,7 @@ Aprender a usar la herramienta de línea de comandos **npm** y el registro globa
 
 ***
 
-Nodemon: Esta herramienta se instala a través de npm y nos sirve para estar escuchando cambios en nuestra configuración de node.js y reinicia automáticamente el servidor.  
+**Nodemon**: Esta herramienta se instala a través de npm y nos sirve para estar escuchando cambios en nuestra configuración de node.js y reinicia automáticamente el servidor.  
 
 ***
 **?** : indica un atributo en la lista del navegador.  
