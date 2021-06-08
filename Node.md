@@ -28,12 +28,12 @@ Todos los paquetes deben tener una página donde el desarrollador explica como u
 
 _**Cuando instala un paquete con npm**_, puede realizar 2 tipos de instalación:  
 Local: **npm install** _package-name_ (se crea la carpeta node_modules)  
-Local: **npm i** _package-name_ (version corta)  
+Local: **npm i** _package-name_ (version corta)  (ejp: npm i cowsay). en la página nos ha indicado como se hace.
 
 Global: **npm install -g** _<package-name>_  
 
 **npx**: esto ejecuta un paquete de npm _sin necesidad de instalarlo de forma global o local_.
-Por ejemplo si ejecutamos en la terminal CMD: npx cowsay "Hola mundo"  
+Por ejemplo si ejecutamos en la terminal CMD: npx cowsay "Hola mundo" 
 
 En el vídeo 4 está el ejercicio de la vaca.  
 https://www.youtube.com/watch?v=gXFS4OQ34UI&list=PLPl81lqbj-4IEnmCXEJeEXPepr8gWtsl6&index=5  
