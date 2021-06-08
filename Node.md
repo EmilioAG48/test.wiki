@@ -14,9 +14,11 @@ https://www.youtube.com/watch?v=gXFS4OQ34UI&list=PLPl81lqbj-4IEnmCXEJeEXPepr8gWt
 https://www.youtube.com/watch?v=mG4U9t5nWG8&list=PLPl81lqbj-4IEnmCXEJeEXPepr8gWtsl6&index=2  
 
 **Video 2**  
+
 **exports, require** : importar de otros archivos (js). https://www.youtube.com/watch?v=eyFlEH6cwFQ&list=PLPl81lqbj-4IEnmCXEJeEXPepr8gWtsl6&index=2  
 
 **Video 3**  
+
 al instalar **node.js**, se instaló **npm**, que contiene muchos paquetes (express).  
 **package.json**: Si ejecutamos: **npm init -y**, Se nos creará un archivo el cual tendrá información sobre nuestro proyecto, un listado de los paquetes que vamos a usar.   
  
