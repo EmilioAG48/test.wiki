@@ -41,6 +41,7 @@ node (nombre del archivo), ahora nos sale dibujada una vaca.
 para ver el js desde el terminal ...> **node app.js**, que se llama asi en este ejemplo, y veremos la vaca.  
 
 Global: **npm install -g** _<package-name>_  
+Si lo instalamos de forma global, podemos desde el terminal en cualquier directorio poner (cowsay hola) y la vaca dice hola.  
 
 **npx**: esto ejecuta un paquete de npm _sin necesidad de instalarlo de forma global o local_.
 Por ejemplo si ejecutamos en la terminal CMD: npx cowsay "Hola mundo" 
