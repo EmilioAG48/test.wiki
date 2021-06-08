@@ -49,11 +49,11 @@ Por ejemplo si ejecutamos en la terminal CMD: npx cowsay "Hola mundo"
 **video 4. Fundamentos de HTTP**.  
 
 https://www.youtube.com/watch?v=gXFS4OQ34UI&list=PLPl81lqbj-4IEnmCXEJeEXPepr8gWtsl6&index=5  
-requerimos el http, que node ya lo trae, no hace falta instalar el paquete.  
-Creamos el servidor.  
-  
-https://www.youtube.com/watch?v=gXFS4OQ34UI&list=PLPl81lqbj-4IEnmCXEJeEXPepr8gWtsl6&index=5  
-https://www.youtube.com/watch?v=mG4U9t5nWG8&list=PLPl81lqbj-4IEnmCXEJeEXPepr8gWtsl6&index=2  
+* requerimos el http, que node ya lo trae, no hace falta instalar el paquete.  
+* Creamos el servidor, a través de una función de flecha con los parámetros ( **req res**).Requerimiento y Respuesta. Nosotros requerimos y obtenemos una respuesta. (ojo, ahora desde el terminal nosotros somos la respuesta.).  
+* creamos un puerto.  
+* ponemos el **servidor** a la escucha por si recibe algo por el **puerto**. (hacemos un **listen** con una función de flecha.).  
+
 
 ***
 **teoría** y ejercicio servidor node:  
