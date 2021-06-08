@@ -10,12 +10,11 @@ CDN: Content Delivery Network
 
 #EJS y Express: https://bluuweb.github.io/node/03-vistas/#include  
 https://www.youtube.com/watch?v=mG4U9t5nWG8&list=PLPl81lqbj-4IEnmCXEJeEXPepr8gWtsl6&index=2  
+Continuar con video navbar.  
 
 ***
 https://tailwindcss.com/  
-bootstrap: Descargar.  consultar ejemplos.  
-
-video navbar.  
+bootstrap: Descargar.  consultar ejemplos.   
 
 ***
 
