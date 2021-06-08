@@ -61,7 +61,7 @@ Por ejemplo si ejecutamos en la terminal CMD: npx cowsay "Hola mundo"
 
 **node -v** : nos da la versión del node instalado.  
 
-**exports, require** : importar de otros archivos (js).  
+**exports, require** : importar de otros archivos (js). https://www.youtube.com/watch?v=eyFlEH6cwFQ&list=PLPl81lqbj-4IEnmCXEJeEXPepr8gWtsl6&index=2  
 
 en la configuración dicen de poner este comando: tsc --init , pero no funcionaba.  
 en vez de esto tuve que poner: _**cmd**_. para crear el archivo **tsconfig.json**  
