@@ -28,6 +28,10 @@ https://www.digitalocean.com/community/tutorials/how-to-use-node-js-modules-with
 Aprender a usar la herramienta de línea de comandos **npm** y el registro global npm para **agregar bibliotecas al código de la aplicación**  
 
 ***
+
+Nodemon: Esta herramienta se instala a través de npm y nos sirve para estar escuchando cambios en nuestra configuración de node.js y reinicia automáticamente el servidor.  
+
+***
 **?** : indica un atributo en la lista del navegador.  
 h ttp://localhost:3000/products **?** page=2&pageSize=2
 
