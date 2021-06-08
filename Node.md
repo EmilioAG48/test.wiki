@@ -28,7 +28,11 @@ Todos los paquetes deben tener una página donde el desarrollador explica como u
 
 _**Cuando instala un paquete con npm**_, puede realizar 2 tipos de instalación:  
 Local: **npm install** _package-name_ (se crea la carpeta node_modules)  
-Local: **npm i** _package-name_ (version corta)  _**(ejp: npm i cowsay)**_. en la página nos ha indicado el desarrollador como se hace.  
+Local: **npm i** _package-name_ (version corta)  _**  
+
+Desde el terminal.  
+(ejp: npm i cowsay)**_. en la página nos ha indicado el desarrollador como se hace.  
+Esta acción instala los paquetes. y en las **dependencias** del json  aparece el (nombre, versión) del paquete que hemos instalado.
 
 Global: **npm install -g** _<package-name>_  
 
