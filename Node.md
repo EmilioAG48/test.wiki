@@ -13,10 +13,12 @@ En YouTube está curso completo de node:
 https://www.youtube.com/watch?v=gXFS4OQ34UI&list=PLPl81lqbj-4IEnmCXEJeEXPepr8gWtsl6&index=5  
 https://www.youtube.com/watch?v=mG4U9t5nWG8&list=PLPl81lqbj-4IEnmCXEJeEXPepr8gWtsl6&index=2  
 
+***
 **Video 2**  
 
 **exports, require** : importar de otros archivos (js). https://www.youtube.com/watch?v=eyFlEH6cwFQ&list=PLPl81lqbj-4IEnmCXEJeEXPepr8gWtsl6&index=2  
 
+***
 **Video 3**  
 
 al instalar **node.js**, se instaló **npm**, que contiene muchos paquetes (express).  
@@ -46,6 +48,7 @@ Si lo instalamos de forma global, podemos desde el terminal en cualquier directo
 **npx**: esto ejecuta un paquete de npm _sin necesidad de instalarlo de forma global o local_.
 Por ejemplo si ejecutamos en la terminal CMD: npx cowsay "Hola mundo" 
 
+***
 **video 4. Fundamentos de HTTP**.  
 
 https://www.youtube.com/watch?v=gXFS4OQ34UI&list=PLPl81lqbj-4IEnmCXEJeEXPepr8gWtsl6&index=5  
@@ -61,9 +64,8 @@ Ahora para utilizar el paquete pondremos : (nodemon app.js). Y de esta forma cua
 
 **Todo este proceso se ha hecho mucho más sencillo con express**.  
 
+***
 **video 5. Introducción a Esxpress**  
-
-
 
 
 
