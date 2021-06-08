@@ -5,7 +5,7 @@ _> 10 Fundamentos de JAVASCRIPT MODERNO! Que debes conocer_
 
 https://www.youtube.com/watch?v=Z4TuS0HEJP8  
 minuto 36 empiezan: los **objetos, detructurin object**    
-sobre el minuto 42 habla de fetch.   
+sobre el minuto 42 habla de **fetch**.   
 minuto 51: **async/await** mejoras de fetch.(_temas muy interesantes_).  
 minuto 55: **map**  
 minuto 60: **filter**  
