@@ -38,6 +38,7 @@ Esta acción instala los paquetes. y en las **dependencias** del json  se ha añ
 Nos indica el desarrollador que debemos hacer un **require** en el (xxx.js) principal, y tambien un **console.log**. Al ejecuar en la consola
 node (nombre del archivo), ahora nos sale dibujada una vaca.  
 **si borramos la carpeta que nos descargó, ejecutamos (npm i) y como tiene el json, sabe los paquetes que tiene que instalar.**  
+para ver el js desde el terminal ...> **node app.js**, que se llama asi en este ejemplo.  
 
 Global: **npm install -g** _<package-name>_  
 
