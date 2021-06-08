@@ -53,6 +53,10 @@ https://www.youtube.com/watch?v=gXFS4OQ34UI&list=PLPl81lqbj-4IEnmCXEJeEXPepr8gWt
 * Creamos el servidor, a través de una función de flecha con los parámetros ( **req res**).Requerimiento y Respuesta. Nosotros requerimos y obtenemos una respuesta. (ojo, ahora desde el terminal nosotros somos la respuesta.).  
 * creamos un puerto.  
 * ponemos el **servidor** a la escucha por si recibe algo por el **puerto**. (hacemos un **listen** con una función de flecha.).  
+* si ejecutamos (node app.js) desde la terminal, nos devuelve el contenido del listen.  
+* si abrimos el navegador y ponemos (localhost 3000), recibe "escuchando".. que es la respuesta del servidor. Hubo un **requerimiento** y recibe una **respuesta**.   
+Cada vez que modificamos algo, debemos reiniciar la llamada desde el terminal.(de momento). **Para evitar esto instalamos** un paquete de forma global, **Nodemon**.  
+
 
 
 ***
