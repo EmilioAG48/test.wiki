@@ -9,13 +9,11 @@ _**Realizando curso de Microsoft**_: https://docs.microsoft.com/es-es/learn/modu
 ## Curso Node.js, (bluuweb)  
 
 ***
-
 https://bluuweb.github.io/node/01-fundamentos/#%C2%BFque-es-node-js  
 En YouTube está curso completo de node:  
 https://www.youtube.com/watch?v=gXFS4OQ34UI&list=PLPl81lqbj-4IEnmCXEJeEXPepr8gWtsl6&index=5  
 https://www.youtube.com/watch?v=mG4U9t5nWG8&list=PLPl81lqbj-4IEnmCXEJeEXPepr8gWtsl6&index=2  
 
-***
 **Video 2**  
 **exports, require** : importar de otros archivos (js). https://www.youtube.com/watch?v=eyFlEH6cwFQ&list=PLPl81lqbj-4IEnmCXEJeEXPepr8gWtsl6&index=2  
 
