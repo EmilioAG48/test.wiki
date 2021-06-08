@@ -32,7 +32,9 @@ Local: **npm i** _package-name_ (version corta)  _**
 
 Desde el terminal.  
 (ejp: npm i cowsay)**_. en la página nos ha indicado el desarrollador como se hace.  
-Esta acción instala los paquetes. y en las **dependencias** del json  aparece el (nombre, versión) del paquete que hemos instalado.
+Esta acción instala los paquetes. y en las **dependencias** del json  se ha añadido el (nombre, versión) del paquete que hemos instalado.  
+Nos indica el desarrollador que debemos hacer un **require** en el (xxx.js) principal, y tambien un **console.log**. Al ejecuar en la consola
+node (nombre del archivo), ahora nos sale dibujada una vaca.  
 
 Global: **npm install -g** _<package-name>_  
 
