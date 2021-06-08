@@ -17,6 +17,8 @@ video 9. rutas.
 https://tailwindcss.com/  
 bootstrap: Descargar.  consultar ejemplos.   
 
+instalar EJS Language Support.  
+
 ***
 
 ### 7/6/2021 Lunes.  
