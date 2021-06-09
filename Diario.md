@@ -7,7 +7,7 @@ https://www.youtube.com/watch?v=VmH4tPbbDsM&list=PLPl81lqbj-4IEnmCXEJeEXPepr8gWt
 
 https://bluuweb.github.io/node/04-router/#rutas  
 https://www.youtube.com/watch?v=bab8b2Ix4K0&list=PLPl81lqbj-4IEnmCXEJeEXPepr8gWtsl6&index=11  
-Consultar el github: https://github.com/bluuweb/curso-node-youtube/tree/02-router  
+Consultar el github para **descargar código**: https://github.com/bluuweb/curso-node-youtube/tree/02-router  
 
 
 ***
