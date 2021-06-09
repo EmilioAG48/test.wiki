@@ -11,6 +11,8 @@ https://www.youtube.com/watch?v=bab8b2Ix4K0&list=PLPl81lqbj-4IEnmCXEJeEXPepr8gWt
 ***
 express soporta plantillas, ejs, nos viene bien porque usa el html como lo conocemos.  
 
+ejs snippets: pequeños fragmentos de código, instalado en visual studio code.  
+
 
 ***
 ### 8/6/2021 Martes.  
