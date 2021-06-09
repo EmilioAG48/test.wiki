@@ -1,5 +1,5 @@
 
-http://localhost:3000/  
+Posible dirección para comprobar: http://localhost:3000/  
 
 **Node**: https://www.w3schools.com/nodejs/  
 
