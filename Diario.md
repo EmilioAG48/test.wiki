@@ -1,6 +1,12 @@
 
 ### 9/6/2021 Miércoles.  
 https://bluuweb.github.io/node/03-vistas/#motores-de-plantilla  
+https://www.youtube.com/watch?v=VmH4tPbbDsM&list=PLPl81lqbj-4IEnmCXEJeEXPepr8gWtsl6&index=6  
+
+***
+
+https://bluuweb.github.io/node/04-router/#rutas  
+https://www.youtube.com/watch?v=bab8b2Ix4K0&list=PLPl81lqbj-4IEnmCXEJeEXPepr8gWtsl6&index=11  
 
 ***
 express soporta plantillas, ejs, nos viene bien porque usa el html como lo conocemos.  
