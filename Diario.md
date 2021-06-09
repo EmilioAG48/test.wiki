@@ -1,6 +1,6 @@
 
 ### 9/6/2021 Miércoles.  
-https://github.com/bluuweb/curso-node-youtube/tree/02-router  
+
 https://bluuweb.github.io/node/03-vistas/#motores-de-plantilla  
 https://www.youtube.com/watch?v=VmH4tPbbDsM&list=PLPl81lqbj-4IEnmCXEJeEXPepr8gWtsl6&index=6  
 
