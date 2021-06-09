@@ -59,6 +59,9 @@ https://www.youtube.com/watch?v=gXFS4OQ34UI&list=PLPl81lqbj-4IEnmCXEJeEXPepr8gWt
 * si ejecutamos (node app.js) desde la terminal, nos devuelve el contenido del listen.  
 * si abrimos el navegador y ponemos (localhost 3000), recibe "escuchando".. que es la respuesta del servidor. Hubo un **requerimiento** y recibe una **respuesta**.   
 Cada vez que modificamos algo, debemos reiniciar la llamada desde el terminal.(de momento). **Para evitar esto instalamos** un paquete de forma global, **Nodemon**.  
+
+**Nodemon**: Esta herramienta se instala a través de npm y nos sirve para estar escuchando cambios en nuestra configuración de node.js y reinicia automáticamente el servidor.  
+
 **instal -g nodemon** Desde el terminal para instalarlo a nivel global.  
 Ahora para utilizar el paquete pondremos : (nodemon app.js). Y de esta forma cualquier modificación en (app.js) será reiniciado automáticamente el servidor, y al actualizar la página web se actualiza. **lo hemos hecho dinámico**.  
 
@@ -66,11 +69,6 @@ Ahora para utilizar el paquete pondremos : (nodemon app.js). Y de esta forma cua
 
 ***
 **video 5. Introducción a Esxpress**  
-
-
-
-
-
 
 ***
 **teoría** y ejercicio servidor node:  
@@ -84,9 +82,7 @@ https://www.digitalocean.com/community/tutorials/how-to-use-node-js-modules-with
 
 Aprender a usar la herramienta de línea de comandos **npm** y el registro global npm para **agregar bibliotecas al código de la aplicación**  
 
-***
 
-**Nodemon**: Esta herramienta se instala a través de npm y nos sirve para estar escuchando cambios en nuestra configuración de node.js y reinicia automáticamente el servidor.  
 
 ***
 **?** : indica un atributo en la lista del navegador.  
