@@ -70,7 +70,10 @@ Ahora para utilizar el paquete pondremos : (nodemon app.js). Y de esta forma cua
 ***
 **video 5. Introducción a Esxpress**  
 
+
 ***
+***
+
 **teoría** y ejercicio servidor node:  
 https://www.digitalocean.com/community/tutorials/how-to-create-a-web-server-in-node-js-with-the-http-module-es  
 
