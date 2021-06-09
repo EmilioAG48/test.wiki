@@ -15,6 +15,8 @@ Tenemos un proyecto que funciona:
 * **npm i nodemon** : para instalar nodemon.  
 * **npm install -g nodemon** : para instalarlo a nivel global. por lo que he comprobado lo tengo que instalar cada vez que empiezo un proyecto. _(con este me funcionó mejor)_.  
 
+* **npm i express**: para instalar express desde el terminal.  
+
 
 ***
 ***
@@ -84,6 +86,8 @@ Cada vez que modificamos algo, debemos reiniciar la llamada desde el terminal.(d
 **video 5. Introducción a Express**  
 
 Mediante express hacemos nuestro sitio web dinámico, conectarnos a base de datos.  
+**npm i express**: instalaremos primero express desde el terminal.  
+
 **get**: mediante esta función el cliente hace una petición. Es lo que solicitamos mediante el navegador, solicitamos información al servidor.  
 
 
