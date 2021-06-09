@@ -6,6 +6,8 @@ Posible dirección para comprobar: http://localhost:3000/
 _**Realizando curso de Microsoft**_: https://docs.microsoft.com/es-es/learn/modules/intro-to-nodejs/  
 
 ***
+Tenemos un proyecto que funciona:  
+con: node (nombre
 
 
 ***
