@@ -15,7 +15,7 @@ Tenemos un proyecto que funciona:
 * **npm i nodemon** : para instalar nodemon.  
 * **npm install -g nodemon** : para instalarlo a nivel global. por lo que he comprobado lo tengo que instalar cada vez que empiezo un proyecto. _(con este me funcionó mejor)_.  
 
-* **npm i express**: para instalar express desde el terminal.  
+* **npm i express**: para instalar express desde el terminal, (necesario si lo requerimos dentro de la aplicación).  
 
 
 ***
