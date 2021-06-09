@@ -12,7 +12,7 @@ Tenemos un proyecto que funciona:
 * **node** (nombre del archivo con/sin extensión) : ejecuta el archivo js en el terminal.: node script.js  
 * Podemos **instalar el archivo json** para organizar el proyecto: **npm init -y** desde el terminal cmd.  
 * Si instalamos un paquete externo **no olvidar los required**.  
-
+* **npm i nodemon** para instalar nodemon.  
 
 
 
@@ -75,7 +75,7 @@ Cada vez que modificamos algo, debemos reiniciar la llamada desde el terminal.(d
 
 **Nodemon**: Esta herramienta se instala a través de npm y nos sirve para estar escuchando cambios en nuestra configuración de node.js y reinicia automáticamente el servidor.  
 
-**install -g nodemon** Desde el terminal para instalarlo a nivel global.  
+**npm i nodemon** Desde el terminal para instalarlo.  
 * **Ahora para utilizar el paquete pondremos : (nodemon app.js).** Y de esta forma cualquier modificación en (app.js) será reiniciado automáticamente el servidor, y al actualizar la página web se actualiza. **lo hemos hecho dinámico**.  
 
 **Todo este proceso se ha hecho mucho más sencillo con express**.  
