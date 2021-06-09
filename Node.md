@@ -83,6 +83,8 @@ Cada vez que modificamos algo, debemos reiniciar la llamada desde el terminal.(d
 ***
 **video 5. Introducción a Express**  
 
+**get**: mediante esta función el cliente hace una petición. Es lo que solicitamos mediante el navegador, solicitamos información al servidor.  
+
 
 ***
 ***
