@@ -13,7 +13,7 @@ Tenemos un proyecto que funciona:
 * Podemos **instalar el archivo json** para organizar el proyecto: **npm init -y** desde el terminal cmd.  
 * Si instalamos un paquete externo **no olvidar los required**.  
 * **npm i nodemon** : para instalar nodemon.  
-
+* npm install -g nodemon : para instalarlo a nivel global _(con este me funcionó mejor)_.  
 
 
 ***
