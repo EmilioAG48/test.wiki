@@ -7,7 +7,11 @@ _**Realizando curso de Microsoft**_: https://docs.microsoft.com/es-es/learn/modu
 
 ***
 Tenemos un proyecto que funciona:  
-con: node (nombre
+
+**node** (nombre del archivo con/sin extensión) : ejecuta el archivo js en el terminal.: node script.js  
+Podemos instalar el archivo json para organizar el proyecto: **npm init -y** desde el terminal cmd.  
+
+
 
 
 ***
