@@ -1,4 +1,6 @@
 
+http://localhost:3000/  
+
 **Node**: https://www.w3schools.com/nodejs/  
 
 _**Realizando curso de Microsoft**_: https://docs.microsoft.com/es-es/learn/modules/intro-to-nodejs/  
@@ -68,7 +70,7 @@ Ahora para utilizar el paquete pondremos : (nodemon app.js). Y de esta forma cua
 **Todo este proceso se ha hecho mucho más sencillo con express**.  
 
 ***
-**video 5. Introducción a Esxpress**  
+**video 5. Introducción a Express**  
 
 
 ***
