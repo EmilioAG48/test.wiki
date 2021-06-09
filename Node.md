@@ -64,7 +64,7 @@ Cada vez que modificamos algo, debemos reiniciar la llamada desde el terminal.(d
 
 **Nodemon**: Esta herramienta se instala a través de npm y nos sirve para estar escuchando cambios en nuestra configuración de node.js y reinicia automáticamente el servidor.  
 
-**instal -g nodemon** Desde el terminal para instalarlo a nivel global.  
+**install -g nodemon** Desde el terminal para instalarlo a nivel global.  
 Ahora para utilizar el paquete pondremos : (nodemon app.js). Y de esta forma cualquier modificación en (app.js) será reiniciado automáticamente el servidor, y al actualizar la página web se actualiza. **lo hemos hecho dinámico**.  
 
 **Todo este proceso se ha hecho mucho más sencillo con express**.  
