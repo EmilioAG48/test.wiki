@@ -3,6 +3,7 @@
 https://bluuweb.github.io/node/03-vistas/#motores-de-plantilla  
 
 ***
+express soporta plantillas, ejs, nos viene bien porque usa el html como lo conocemos.  
 
 
 ***
