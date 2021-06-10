@@ -5,7 +5,9 @@
 
 EMPEZAMOS CON SQL.  
 
+leyendo y haciendo el try it.  
 https://www.w3schools.com/sql/default.asp  
+
 https://issuu.com/unioneditorialformacion.es/docs/uf1845-issuu  
 
 libro: capítulo 5 en adelante.  
