@@ -88,7 +88,10 @@ Cada vez que modificamos algo, debemos reiniciar la llamada desde el terminal.(d
 Mediante express hacemos nuestro sitio web dinámico, conectarnos a base de datos.  
 **npm i express**: instalaremos primero express desde el terminal.  
 
-**get**: mediante esta función el cliente hace una petición. Es lo que solicitamos mediante el navegador, solicitamos información al servidor.  
+**get**: mediante esta función el cliente hace una petición. Es lo que solicitamos mediante el navegador, solicitamos información al servidor, y respondemos con lo que  hay dentro del get.  
+
+Tenemos los archivos generales de nuestra aplicación que subiremos a un servidor.  
+**Creamos una carpeta public** que es donde accederán los usuarios.  
 
 
 ***
