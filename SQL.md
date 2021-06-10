@@ -14,7 +14,7 @@ https://materials.campus.uoc.edu/daisy/Materials/PID_00261968/html5/PID_00261968
 ***
 **ER**: entidad/relación.  
 
-**CSV**:(valores separados por comas). texto separado por comas (guiones..).  
+**CSV**: (valores separados por comas). texto separado por comas (guiones..).  
 
 la codificación de texto es importante, que nos permita ciertos caracteres (utf8).  
 
