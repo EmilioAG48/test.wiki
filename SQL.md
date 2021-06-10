@@ -21,6 +21,7 @@ la codificación de texto es importante, que nos permita ciertos caracteres (utf
 
 ***
 **draw io**: Programa gratuito, bueno para diseño conceptual de bases de datos.  
+https://app.diagrams.net/  
 
 
 ***
