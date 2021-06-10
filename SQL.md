@@ -17,3 +17,5 @@ ER: entidad/relación.
 la codificación de texto es importante, que nos permita ciertos caracteres (utf8).  
 
 
+***
+
