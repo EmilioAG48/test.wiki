@@ -103,7 +103,7 @@ En el ejemplo que esta haciendo el vídeo:
 * _ponemos en el navegador (http://localhost:3000) y lee el **index.html** que tenemos en el directorio public_.  
 
 ***
-**video 6 Template Engines (EJS) con Express** 
+**video 6 Template Engines (EJS) con Express**  
 https://www.youtube.com/watch?v=1cHUZQFb4bo&list=PLPl81lqbj-4IEnmCXEJeEXPepr8gWtsl6&index=7  
 
 
