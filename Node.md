@@ -113,7 +113,7 @@ Crea carpeta view para almacenar archivos EJS para luego trabajar con ellos (**e
 * <%- **include**("templates/cabecera__") %> : este símbolo con el  (- ) Y ( include ) permite recibir también HTML.  
 
 
-Renderizar y plantillas.  
+**Renderizar y plantillas**.  
 
 ***
 ***
