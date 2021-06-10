@@ -12,4 +12,6 @@ https://materials.campus.uoc.edu/daisy/Materials/PID_00255959/html5/PID_00255959
 https://materials.campus.uoc.edu/daisy/Materials/PID_00261968/html5/PID_00261968.html  
 
 ***
+ER: entidad/relación.  
+
 
