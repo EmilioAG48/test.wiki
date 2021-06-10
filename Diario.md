@@ -2,6 +2,7 @@
 
 ***
 ### 10/6/2021 Jueves.  
+https://www.w3schools.com/sql/default.asp  
 
 
 ***
