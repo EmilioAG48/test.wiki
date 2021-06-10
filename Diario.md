@@ -10,9 +10,9 @@ https://issuu.com/unioneditorialformacion.es/docs/uf1845-issuu
 
 libro: capítulo 5 en adelante.  
 
-**Explicado este temario**:  
+**Explicados estos temarios**:  
 https://materials.campus.uoc.edu/daisy/Materials/PID_00255959/html5/PID_00255959.html  
-
+https://materials.campus.uoc.edu/daisy/Materials/PID_00255964/html5/PID_00255964.html  
 
 ***
 https://www.google.com/search?q=piramide+de+conocimiento&tbm=isch&source=iu&ictx=1&fir=9cBjpp82lnSeJM%252Cn7XzmvjjmdoMFM%252C%252Fm%252F07lgm3&vet=1&usg=AI4_-kRz_Vyu0rLFJEPL8q-W3rw4JQpQRw&sa=X&ved=2ahUKEwiu4seOxYzxAhUuz4UKHauVALkQ_B16BAgeEAE#imgrc=9cBjpp82lnSeJM  
