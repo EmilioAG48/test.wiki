@@ -85,13 +85,15 @@ Cada vez que modificamos algo, debemos reiniciar la llamada desde el terminal.(d
 ***
 **video 5. Introducción a Express**  
 
+https://www.youtube.com/watch?v=VmH4tPbbDsM&list=PLPl81lqbj-4IEnmCXEJeEXPepr8gWtsl6&index=6  
 Mediante express hacemos nuestro sitio web dinámico, conectarnos a base de datos.  
 **npm i express**: instalaremos primero express desde el terminal.  
 
 **get**: mediante esta función el cliente hace una petición. Es lo que solicitamos mediante el navegador, solicitamos información al servidor, y respondemos con lo que  hay dentro del get.  
 
 Tenemos los archivos generales de nuestra aplicación que subiremos a un servidor.  
-**Creamos una carpeta public** que es donde accederán los usuarios.  
+**Creamos una carpeta public** que es donde accederán los usuarios. Allí almacenamos los archivos estáticos (imágenes, vídeos..) y archivos dinámicos.  
+
 
 
 ***
