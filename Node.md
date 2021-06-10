@@ -14,10 +14,8 @@ Tenemos un proyecto que funciona:
 * Si instalamos un paquete externo **no olvidar los required**.  
 * **npm i nodemon** : para instalar nodemon.  
 * **npm install -g nodemon** : para instalarlo a nivel global. por lo que he comprobado lo tengo que instalar cada vez que empiezo un proyecto. _(con este me funcionó mejor)_.  
-* **npm i ejs** : para instalar EJS.  
-
 * **npm i express**: para instalar express desde el terminal, (necesario si lo requerimos dentro de la aplicación).  
-
+* **npm i ejs** : para instalar EJS.  
 
 ***
 ***
