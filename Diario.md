@@ -10,7 +10,7 @@ https://issuu.com/unioneditorialformacion.es/docs/uf1845-issuu
 
 libro: capítulo 5 en adelante.  
 
-**Explicados estos temarios**:  
+**Explicados estos temarios** de la UOC:  
 https://materials.campus.uoc.edu/daisy/Materials/PID_00255959/html5/PID_00255959.html  
 https://materials.campus.uoc.edu/daisy/Materials/PID_00255964/html5/PID_00255964.html  
 
