@@ -12,9 +12,9 @@ https://materials.campus.uoc.edu/daisy/Materials/PID_00255959/html5/PID_00255959
 https://materials.campus.uoc.edu/daisy/Materials/PID_00261968/html5/PID_00261968.html  
 
 ***
-ER: entidad/relación.  
+**ER**: entidad/relación.  
 
-CSV: texto separado por comas (guiones..)  
+**CSV**: texto separado por comas (guiones..)  
 
 la codificación de texto es importante, que nos permita ciertos caracteres (utf8).  
 
