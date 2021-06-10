@@ -3,6 +3,8 @@
 ***
 ### 10/6/2021 Jueves.  
 
+EMPEZAMOS CON SQL.  
+
 https://www.w3schools.com/sql/default.asp  
 https://issuu.com/unioneditorialformacion.es/docs/uf1845-issuu  
 
