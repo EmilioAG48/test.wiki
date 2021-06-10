@@ -96,6 +96,7 @@ Tenemos los archivos generales de nuestra aplicación que subiremos a un servido
 Para el servicio de archivos estáticos como, por ejemplo, imágenes, archivos CSS y archivos JavaScript, **utilizamos la función de middleware** incorporado **express.static** de Express.
 * Cree una carpeta public.  
 * **app.use(express.static(__dirname + "/public"))**;  
+
 En el ejemplo que esta haciendo el vídeo:  
 * _en el terminal ejecutamos: nodemon app_
 * _ponemos en el navegador (http://localhost:3000/404.html) y lee el html que tenemos en el directorio_._  
