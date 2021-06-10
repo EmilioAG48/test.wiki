@@ -102,7 +102,7 @@ En el ejemplo que esta haciendo el vídeo:
 * _ponemos en el navegador (http://localhost:3000/404.html) y lee el html que tenemos en el directorio public_.  
 * _ponemos en el navegador (http://localhost:3000) y lee el **index.html** que tenemos en el directorio public_.  
 
-**Crea un directorio _vistas_** para manejar los archivos dinámicos.  
+**Crea un directorio _(vistas)_** para manejar los archivos dinámicos.  
 
 
 ***
