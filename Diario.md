@@ -23,7 +23,7 @@ https://materials.campus.uoc.edu/daisy/Materials/PID_00255964/html5/PID_00255964
 
 Diseño lógico de bases de datos. Transformación a relacional a partir del modelo ER  
 https://materials.campus.uoc.edu/daisy/Materials/PID_00267039/html5/PID_00267039.html  
-
+Importante: superclave, clave foránea, 
 
 ***
 https://www.google.com/search?q=piramide+de+conocimiento&tbm=isch&source=iu&ictx=1&fir=9cBjpp82lnSeJM%252Cn7XzmvjjmdoMFM%252C%252Fm%252F07lgm3&vet=1&usg=AI4_-kRz_Vyu0rLFJEPL8q-W3rw4JQpQRw&sa=X&ved=2ahUKEwiu4seOxYzxAhUuz4UKHauVALkQ_B16BAgeEAE#imgrc=9cBjpp82lnSeJM  
