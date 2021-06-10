@@ -5,7 +5,7 @@
 
 EMPEZAMOS CON SQL.  
 
-leyendo y haciendo el try it.  
+leyendo y haciendo el Yourself.  
 https://www.w3schools.com/sql/default.asp  
 
 https://issuu.com/unioneditorialformacion.es/docs/uf1845-issuu  
