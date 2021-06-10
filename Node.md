@@ -104,7 +104,10 @@ En el ejemplo que esta haciendo el vídeo:
 
 ***
 **video 6 Template Engines (EJS) con Express**  
+
 https://www.youtube.com/watch?v=1cHUZQFb4bo&list=PLPl81lqbj-4IEnmCXEJeEXPepr8gWtsl6&index=7  
+
+* Instalar EJS: **npm i ejs** desde el terminal.  
 
 
 ***
