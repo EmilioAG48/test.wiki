@@ -95,7 +95,7 @@ Tenemos los archivos generales de nuestra aplicación que subiremos a un servido
 **Creamos una carpeta public** que es donde accederán los usuarios. Allí almacenamos los archivos estáticos (imágenes, vídeos..) y archivos dinámicos.  
 Para el servicio de archivos estáticos como, por ejemplo, imágenes, archivos CSS y archivos JavaScript, **utilizamos la función de middleware** incorporado **express.static** de Express.
 * Cree una carpeta public.  
-* **app.use(express.static(__dirname + "/public"))**;  
+* **app.use(express.static(__dirname + "/public"))**; (_Esto se llama middleware porque ejecutamos la funcion antes de hacer las solicitudes 'get, post..'_.
 
 En el ejemplo que esta haciendo el vídeo:  
 * _en el terminal ejecutamos: nodemon app_
