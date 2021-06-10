@@ -109,7 +109,7 @@ https://www.youtube.com/watch?v=1cHUZQFb4bo&list=PLPl81lqbj-4IEnmCXEJeEXPepr8gWt
 * Instalar EJS: **npm i ejs** desde el terminal.  
 Crea carpeta view para almacenar archivos EJS para luego trabajar con ellos (**express los renderiza para convertirlos en archivos que el navegador pueda leer**. HTML,CSS,JS). los ejs el navegador no los lee.  
 
-* <%= titulo => : estos símbolos con el ( = )nos permiten recibir parámetros (dinámicos) de otros archivos. solo datos puros.  
+* <%= titulo %> : estos símbolos con el ( = )nos permiten recibir parámetros (dinámicos) de otros archivos. solo datos puros.  
 * <%- include('navbar') %> : este símbolo con el  (- ) Y ( include ) permite recibir también HTML.  
 
 
