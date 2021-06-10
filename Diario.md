@@ -4,7 +4,11 @@
 ### 10/6/2021 Jueves.  
 
 https://www.w3schools.com/sql/default.asp  
+https://issuu.com/unioneditorialformacion.es/docs/uf1845-issuu  
+
 libro: capítulo 5 en adelante.  
+
+***
 
 
 ***
