@@ -94,6 +94,9 @@ Mediante express hacemos nuestro sitio web dinámico, conectarnos a base de dato
 Tenemos los archivos generales de nuestra aplicación que subiremos a un servidor.  
 **Creamos una carpeta public** que es donde accederán los usuarios. Allí almacenamos los archivos estáticos (imágenes, vídeos..) y archivos dinámicos.  
 
+Para el servicio de archivos estáticos como, por ejemplo, imágenes, archivos CSS y archivos JavaScript, **utilice la función de middleware** incorporado **express.static** de Express.
+* Cree una carpeta public.  
+* **app.use(express.static(__dirname + "/public"))**;  
 
 
 ***
