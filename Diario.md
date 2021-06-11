@@ -24,6 +24,8 @@ pág. 150: relaciones, tipos, subtipos. Cardinalidad.
 
 ***
 Diseñar base datos para ajedrez.  
+Consultar wiki de ifc210.  
+
 
 ***
 ### 10/6/2021 Jueves.  
