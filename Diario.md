@@ -7,6 +7,12 @@ https://www.w3schools.com/sql/default.asp
 
 https://issuu.com/unioneditorialformacion.es/docs/uf1845-issuu  
 página 14.  
+**implícito**: se da por supuesto.  
+**explícito**: además se dice.  
+funcional: lo que tiene que hacer el programa.  
+no funcional: dónde lo va a hacer.  
+Modelo conceptual.  
+
 
 ***
 
