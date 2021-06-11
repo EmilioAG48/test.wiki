@@ -158,6 +158,7 @@ en vez de esto tuve que poner: _**cmd**_. para crear el archivo **tsconfig.json*
 **node** (_**nombre del archivo con/sin extensión**_) : ejecuta el archivo js en el terminal.: _node script.js_  
  
 ***
+***
 ### En el ejercicio de microsoft:  
 
 https://docs.microsoft.com/en-us/learn/modules/build-web-api-nodejs-express/5-exercise-route-management  
