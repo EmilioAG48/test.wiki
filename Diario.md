@@ -2,13 +2,16 @@
 ***
 ### 11/6/2021 Viernes.  
 https://www.w3schools.com/sql/default.asp  
+
+***
+
 https://issuu.com/unioneditorialformacion.es/docs/uf1845-issuu  
 
 ***
 
 libro de clase:  
 pág. 137: programación de transacciones. ACID.  
-
+pág. 144: Modelos de datos.  
 
 
 
