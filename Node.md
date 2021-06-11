@@ -7,6 +7,18 @@ _**Realizando curso de Microsoft**_: https://docs.microsoft.com/es-es/learn/modu
 
 ***
 ***
+Teoría y ejercicios prácticos:  
+
+https://www.digitalocean.com/community/tutorials/how-to-use-ejs-to-template-your-node-application  
+https://www.digitalocean.com/community/tutorials/nodejs-express-template-engines  
+https://www.digitalocean.com/community/tutorials/nodejs-express-routing  
+https://www.digitalocean.com/community/tutorials/nodejs-express-basics  
+https://www.digitalocean.com/community/tutorials/nodejs-res-object-in-expressjs  
+https://www.digitalocean.com/community/tutorials/nodejs-jwt-expressjs  
+https://www.digitalocean.com/community/tutorials/nodejs-getting-started-morgan  
+
+***
+***
 Tenemos un proyecto que funciona:  
 
 * **node** (nombre del archivo con/sin extensión) : ejecuta el archivo js en el terminal.: node script.js  
@@ -129,8 +141,6 @@ https://www.digitalocean.com/community/tutorials/how-to-use-node-js-modules-with
 
 Aprender a usar la herramienta de línea de comandos **npm** y el registro global npm para **agregar bibliotecas al código de la aplicación**  
 
-
-
 ***
 **?** : indica un atributo en la lista del navegador.  
 h ttp://localhost:3000/products **?** page=2&pageSize=2
@@ -145,14 +155,9 @@ _**Inicialización de un archivo package.json**_  (inicializar un proyecto de No
 
 ***
 
-
-***
-
 **node -h**: con esta instrucción en la _consola/terminal_ nos da ayuda.  
 
 **node -v** : nos da la versión del node instalado.  
-
-
 
 en la configuración dicen de poner este comando: tsc --init , pero no funcionaba.  
 en vez de esto tuve que poner: _**cmd**_. para crear el archivo **tsconfig.json**  
