@@ -23,7 +23,7 @@ pág. 144: Modelos de datos, y páginas sucesivas.
 pág. 150: relaciones, tipos, subtipos. Cardinalidad.  
 
 ***
-Diseñar base datos para ajedrez.  
+**Diseñar base datos para ajedrez**.  
 Consultar wiki de ifc0210.  
 
 
