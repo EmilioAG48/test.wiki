@@ -12,6 +12,7 @@ página 14.
 funcional: lo que tiene que hacer el programa.  
 no funcional: dónde lo va a hacer.  
 Modelo conceptual.  
+pág. 30: cardinalidad. Tipos de clave.  
 
 
 ***
@@ -19,6 +20,7 @@ Modelo conceptual.
 libro de clase:  
 pág. 137: programación de transacciones. ACID.  
 pág. 144: Modelos de datos, y páginas sucesivas.  
+pág. 150: relaciones, tipos, subtipos. Cardinalidad.  
 
 
 
