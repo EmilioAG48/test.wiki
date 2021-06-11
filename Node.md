@@ -127,6 +127,8 @@ Crea carpeta view para almacenar archivos EJS para luego trabajar con ellos (**e
 
 **Renderizar y plantillas**.  
 
+* bootstrap  
+
 ***
 ***
 
