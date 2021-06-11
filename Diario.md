@@ -22,8 +22,8 @@ pág. 137: programación de transacciones. ACID.
 pág. 144: Modelos de datos, y páginas sucesivas.  
 pág. 150: relaciones, tipos, subtipos. Cardinalidad.  
 
-
-
+***
+Diseñar base datos para ajedrez.  
 
 ***
 ### 10/6/2021 Jueves.  
