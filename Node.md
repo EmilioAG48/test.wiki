@@ -137,11 +137,6 @@ TUTORIAL Cómo usar módulos Node.js con npm y package.json
 https://www.digitalocean.com/community/tutorials/how-to-use-node-js-modules-with-npm-and-package-json-es  
 
 ***
-
-
-Aprender a usar la herramienta de línea de comandos **npm** y el registro global npm para **agregar bibliotecas al código de la aplicación**  
-
-***
 **?** : indica un atributo en la lista del navegador.  
 h ttp://localhost:3000/products **?** page=2&pageSize=2
 
@@ -152,8 +147,6 @@ h ttp://localhost:3000/products **?** page=2&pageSize=2
 _**Inicialización de un archivo package.json**_  (inicializar un proyecto de Node.js).  
 
 **npm init -y**. Este comando, con la marca -y, es una versión más rápida de npm init. Es más rápido en el sentido de que no es interactivo. En su lugar, asigna valores predeterminados para todos los valores que se le pedirían si ejecutara npm init.  
-
-***
 
 **node -h**: con esta instrucción en la _consola/terminal_ nos da ayuda.  
 
