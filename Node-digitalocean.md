@@ -1,6 +1,8 @@
 
-**teoría** y ejercicio servidor node:  
+**teoría** y ejercicio: Cómo crear un servidor web en Node.js con el módulo HTTP    
 https://www.digitalocean.com/community/tutorials/how-to-create-a-web-server-in-node-js-with-the-http-module-es  
+
+***
 
 TUTORIAL Cómo usar módulos Node.js con npm y package.json  
 https://www.digitalocean.com/community/tutorials/how-to-use-node-js-modules-with-npm-and-package-json-es  
