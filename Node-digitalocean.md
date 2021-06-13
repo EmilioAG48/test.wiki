@@ -4,6 +4,8 @@
 https://www.digitalocean.com/community/tutorials/how-to-create-a-web-server-in-node-js-with-the-http-module-es  
 
 **teoría** y ejercicio: ****Cómo crear un servidor web en Node.js con el módulo HTTP****    
+		Paso 1: Crear un servidor HTTP básico
+		Paso 2: Devolver tipos de contenido diferentes
 
 Esta página tiene enlaces a otras páginas con información muy interesante.  
 Contiene mucha información  interesante sobre **funcionamiento de servidores**.  
