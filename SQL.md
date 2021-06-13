@@ -7,7 +7,6 @@ https://app.diagrams.net/
 ***
 ***
 
-https://app.diagrams.net/  
 **SQL**: https://www.w3schools.com/sql/default.asp  
 
 
