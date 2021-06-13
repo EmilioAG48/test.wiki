@@ -134,6 +134,10 @@ Crea carpeta view para almacenar archivos EJS para luego trabajar con ellos (**e
 
 * bootstrap  
 
+Ojo: en el buscador sale versión 5.0 y **en el video trabaja con versión 4.5.**  
+https://getbootstrap.com/docs/4.5/getting-started/introduction/  
+
+
 ***
 **video 7: Navbar Responsive con Bootstrap**  
 
