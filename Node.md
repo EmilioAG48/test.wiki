@@ -5,6 +5,8 @@ Posible dirección para comprobar: http://localhost:3000/
 
 _**Realizando curso de Microsoft**_: https://docs.microsoft.com/es-es/learn/modules/intro-to-nodejs/  
 
+***
+
 Tenemos un proyecto que funciona:  
 
 * **node** (nombre del archivo con/sin extensión) : ejecuta el archivo js en el terminal.: node script.js  
@@ -41,5 +43,4 @@ en vez de esto tuve que poner: _**cmd**_. para crear el archivo **tsconfig.json*
 
 **node** (_**nombre del archivo con/sin extensión**_) : ejecuta el archivo js en el terminal.: _node script.js_  
  
-***
 ***
