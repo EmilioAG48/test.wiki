@@ -24,4 +24,8 @@ node client-delete-route.js
 app.use((req, res, next) => {})  
 
 ***
+más adelante en la misma página:  
+**Aproveche los parámetros de ruta y consulta para limitar el tamaño de la respuesta**  
+
+***
 
