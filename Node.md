@@ -143,8 +143,12 @@ _el video 8 no lo hacemos._
 
 **modificar script** en package.json y usar: **npm run dev** , ejecutando así la script que queremos.  
 
-cuando vemos app.use, estamos usando middle
-express.router 
+cuando vemos app.**use**, estamos usando middleware  
+
+**Instalar en visual studio:**  
+* ejs language support  
+* ejs snippets  
+
 
 
 
