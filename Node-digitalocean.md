@@ -8,7 +8,7 @@ https://www.digitalocean.com/community/tutorials/how-to-create-a-web-server-in-n
 > Paso 2: Devolver tipos de contenido diferentes  
 
 Esta página tiene enlaces a otras páginas con información muy interesante.  
-Contiene mucha información  interesante sobre **funcionamiento de servidores**.  
+Contiene mucha información  interesante sobre el **funcionamiento de servidores**.  
 ***
 
 TUTORIAL Cómo usar módulos Node.js con npm y package.json  
