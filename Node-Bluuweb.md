@@ -1,21 +1,5 @@
 
 Posible dirección para comprobar: http://localhost:3000/  
-
-***
-Tenemos un proyecto que funciona:  
-
-* **node** (nombre del archivo con/sin extensión) : ejecuta el archivo js en el terminal.: node script.js  
-* Podemos **instalar el archivo json** para organizar el proyecto: **npm init -y** desde el terminal cmd.  
-* Si instalamos un paquete externo **no olvidar los required**.  
-* **npm i nodemon** : para instalar nodemon.  
-* **npm install -g nodemon** : para instalarlo a nivel global. por lo que he comprobado lo tengo que instalar cada vez que empiezo un proyecto. _(con este me funcionó mejor)_.  
-* **npm i express**: para instalar express desde el terminal, (necesario si lo requerimos dentro de la aplicación).  
-* **npm i ejs** : para instalar EJS.  
-
-Instalar en visual studio:  
-* ejs language support  
-* ejs snippets  
-
 ***
 ***
 ## Curso Node.js, (bluuweb)  
