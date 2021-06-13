@@ -4,6 +4,11 @@
 
 https://docs.microsoft.com/en-us/learn/modules/build-web-api-nodejs-express/5-exercise-route-management  
 
+***
+Practicaremos CRUD, Implement CRUD.  
+
+Instrucciones usadas:  
+
 npm install  
 
 node client-get.js  
