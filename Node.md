@@ -135,6 +135,17 @@ Crea carpeta view para almacenar archivos EJS para luego trabajar con ellos (**e
 
 https://www.youtube.com/watch?v=a_hdvhq1KBs&list=PLPl81lqbj-4IEnmCXEJeEXPepr8gWtsl6&index=9  
 
+***
+_el video 8 no lo hacemos._  
+***
+
+**video 9: Router Express**  
+
+**modificar script** en package.json y usar: **npm run dev** , ejecutando así la script que queremos.  
+
+cuando vemos app.use, estamos usando middle
+express.router 
+
 
 
 
