@@ -1,4 +1,12 @@
 
+**teoría** y ejercicio servidor node:  
+https://www.digitalocean.com/community/tutorials/how-to-create-a-web-server-in-node-js-with-the-http-module-es  
+
+TUTORIAL Cómo usar módulos Node.js con npm y package.json  
+https://www.digitalocean.com/community/tutorials/how-to-use-node-js-modules-with-npm-and-package-json-es  
+
+***
+
 https://www.digitalocean.com/community/tutorials/how-to-use-ejs-to-template-your-node-application  
 https://www.digitalocean.com/community/tutorials/nodejs-express-template-engines  
 https://www.digitalocean.com/community/tutorials/nodejs-express-routing  
@@ -8,9 +16,3 @@ https://www.digitalocean.com/community/tutorials/nodejs-jwt-expressjs
 https://www.digitalocean.com/community/tutorials/nodejs-getting-started-morgan  
 
 ***
-
-**teoría** y ejercicio servidor node:  
-https://www.digitalocean.com/community/tutorials/how-to-create-a-web-server-in-node-js-with-the-http-module-es  
-
-TUTORIAL Cómo usar módulos Node.js con npm y package.json  
-https://www.digitalocean.com/community/tutorials/how-to-use-node-js-modules-with-npm-and-package-json-es  
