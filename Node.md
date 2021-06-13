@@ -29,6 +29,10 @@ Tenemos un proyecto que funciona:
 * **npm i express**: para instalar express desde el terminal, (necesario si lo requerimos dentro de la aplicación).  
 * **npm i ejs** : para instalar EJS.  
 
+Instalar en visual studio:  
+* ejs language support  
+* ejs snippets  
+
 ***
 ***
 ## Curso Node.js, (bluuweb)  
