@@ -149,7 +149,7 @@ _el video 8 no lo hacemos._
 
 **video 9: Router Express**  
 
-**modificar script** en package.json y usar: **npm run dev** , ejecutando así la script que queremos.  
+* **modificar script** en package.json y usar: **npm run dev** , ejecutando así la script que queremos.  
 
 cuando vemos app.**use**, estamos usando middleware  
 
