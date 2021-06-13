@@ -34,6 +34,7 @@ Tenemos un proyecto que funciona:
 ## Curso Node.js, (bluuweb)  
 ***
 
+Página con teoría:  
 https://bluuweb.github.io/node/01-fundamentos/#%C2%BFque-es-node-js  
 En YouTube está curso completo de node:  
 https://www.youtube.com/watch?v=gXFS4OQ34UI&list=PLPl81lqbj-4IEnmCXEJeEXPepr8gWtsl6&index=5  
