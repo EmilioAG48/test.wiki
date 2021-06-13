@@ -5,20 +5,6 @@ Posible dirección para comprobar: http://localhost:3000/
 
 _**Realizando curso de Microsoft**_: https://docs.microsoft.com/es-es/learn/modules/intro-to-nodejs/  
 
-***
-***
-Teoría y ejercicios prácticos:  
-
-https://www.digitalocean.com/community/tutorials/how-to-use-ejs-to-template-your-node-application  
-https://www.digitalocean.com/community/tutorials/nodejs-express-template-engines  
-https://www.digitalocean.com/community/tutorials/nodejs-express-routing  
-https://www.digitalocean.com/community/tutorials/nodejs-express-basics  
-https://www.digitalocean.com/community/tutorials/nodejs-res-object-in-expressjs  
-https://www.digitalocean.com/community/tutorials/nodejs-jwt-expressjs  
-https://www.digitalocean.com/community/tutorials/nodejs-getting-started-morgan  
-
-***
-***
 Tenemos un proyecto que funciona:  
 
 * **node** (nombre del archivo con/sin extensión) : ejecuta el archivo js en el terminal.: node script.js  
@@ -34,17 +20,6 @@ Instalar en visual studio:
 * ejs snippets  
 
 ***
-***
-
-***
-***
-
-**teoría** y ejercicio servidor node:  
-https://www.digitalocean.com/community/tutorials/how-to-create-a-web-server-in-node-js-with-the-http-module-es  
-
-TUTORIAL Cómo usar módulos Node.js con npm y package.json  
-https://www.digitalocean.com/community/tutorials/how-to-use-node-js-modules-with-npm-and-package-json-es  
-
 ***
 **?** : indica un atributo en la lista del navegador.  
 h ttp://localhost:3000/products **?** page=2&pageSize=2
