@@ -130,7 +130,7 @@ Crea carpeta view para almacenar archivos EJS para luego trabajar con ellos (**e
 * bootstrap  
 
 ***
-**video 7:  #07 Navbar Responsive con Bootstrap**  
+**video 7: Navbar Responsive con Bootstrap**  
 
 https://www.youtube.com/watch?v=a_hdvhq1KBs&list=PLPl81lqbj-4IEnmCXEJeEXPepr8gWtsl6&index=9  
 
