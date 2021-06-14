@@ -4,10 +4,12 @@
 
 ### 14/6/2021 Lunes.  
 https://josejuansanchez.org/bd/unidad-02-er/index.html  
-con drawio hay un diseño.  
+
+con drawio hay diseños (ejercicios).  
 > proveedores.drawio  
 > proveedores-1.drawio  
 > transportes.drawio  
+> editorial.drawio  
 
 
 ***
