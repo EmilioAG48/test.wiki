@@ -18,7 +18,7 @@ TUTORIAL Cómo usar módulos Node.js con npm y package.json
 https://www.digitalocean.com/community/tutorials/how-to-use-node-js-modules-with-npm-and-package-json-es  
 
 * _pide usar npm init_, pero no funciona, ( se ve que esta función es para GIT. )  
-* Me funcionó con: **npm init -y**.  
+* Me funcionó con: **npm init -y**. _Este es mejor porque no hace preguntas_, crea el json automaticamente.  
 
  
 ***
