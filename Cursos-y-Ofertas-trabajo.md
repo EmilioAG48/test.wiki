@@ -16,6 +16,7 @@ hay libros gratis..: https://www.packtpub.com/
 
 ***
 **para hacer curriculum**:  
+Es como un linkedin, permite seleccionar partes del curriculum, más bien a nivel eropeo.  
 https://europa.eu/europass/es  
 
 ***
