@@ -1,4 +1,8 @@
 
+### 14/6/2021 Lunes.  
+
+
+
 ***
 ### 11/6/2021 Viernes.  
 https://www.w3schools.com/sql/default.asp  
