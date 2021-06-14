@@ -22,6 +22,7 @@ https://www.digitalocean.com/community/tutorials/how-to-use-node-js-modules-with
 * Me funcionó con: **npm init -y**. _Este es mejor porque no hace preguntas_, crea el json automaticamente.  
 > Paso 2: Instalar módulos  
 * Interesante: si tenemos los json instalados, los podemos copiar a otro directorio y con ejecutar **npm i**, instalará todos los módulos necesarios según indiquen los archivos (**package.json, package-lock.json**).  
+> Paso 3: Administrar módulos  ( quedé aquí.....)  
 
  
 ***
