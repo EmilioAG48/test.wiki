@@ -17,7 +17,7 @@ Contiene mucha información  interesante sobre el **funcionamiento de servidores
 TUTORIAL Cómo usar módulos Node.js con npm y package.json  
 https://www.digitalocean.com/community/tutorials/how-to-use-node-js-modules-with-npm-and-package-json-es  
 
-* pide usar npm init, pero no funciona, **hay que poner npm i**.  
+* _pide usar npm init_, pero no funciona, **hay que poner npm i**.  
 
  
 ***
