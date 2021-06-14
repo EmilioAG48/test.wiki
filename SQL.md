@@ -24,6 +24,8 @@ https://josejuansanchez.org/bd/unidad-02-er/index.html
 
 https://bustamanteg.files.wordpress.com/2010/06/ejercicios-mer-resueltos-para-publicar.pdf  
 
+https://readthedocs.org/projects/gestionbasesdatos/downloads/pdf/stable/  
+
 ***
 **ER**: Modelo de entidad/relación.  
 
