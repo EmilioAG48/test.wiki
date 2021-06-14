@@ -7,7 +7,7 @@ https://www.digitalocean.com/community/tutorials/how-to-create-a-web-server-in-n
 > Paso 1: Crear un servidor HTTP básico  
 > Paso 2: Devolver tipos de contenido diferentes  
 > Paso 3: Presentar una página HTML desde un archivo  
-> Paso 4: Administrar rutas usando un objeto de solicitud HTTP (pte hacer este tramo de ejercicio.)  
+> Paso 4: Administrar rutas usando un objeto de solicitud HTTP.  
 
 
 Esta página tiene enlaces a otras páginas con información muy interesante.  
