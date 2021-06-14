@@ -12,7 +12,9 @@ con drawio hay diseños (ejercicios).
 > editorial.drawio  
 
 ***
-europass: es como un linkedin.  
+
+https://gestionbasesdatos.readthedocs.io/es/latest/Tema1/index.html  
+  
 
 ***
 ### 11/6/2021 Viernes.  
