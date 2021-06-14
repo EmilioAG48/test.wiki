@@ -17,7 +17,7 @@ Contiene mucha información  interesante sobre el **funcionamiento de servidores
 TUTORIAL Cómo usar módulos Node.js con npm y package.json  
 https://www.digitalocean.com/community/tutorials/how-to-use-node-js-modules-with-npm-and-package-json-es  
 
-* _pide usar npm init_, pero no funciona, ( se ve que esta función es para GIt. )  
+* _pide usar npm init_, pero no funciona, ( se ve que esta función es para GIT. )  
 * Me funcionó con: **npm i**.  
 
  
