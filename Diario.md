@@ -12,9 +12,11 @@ con drawio hay diseños (ejercicios).
 > editorial.drawio  
 
 ***
-
 https://gestionbasesdatos.readthedocs.io/es/latest/Tema1/index.html  
   
+***
+
+libro pagina 152 y adelante.  
 
 ***
 ### 11/6/2021 Viernes.  
