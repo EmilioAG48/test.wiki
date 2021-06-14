@@ -13,7 +13,10 @@ con drawio hay diseños (ejercicios).
 
 ***
 https://gestionbasesdatos.readthedocs.io/es/latest/Tema1/index.html  
-  
+
+https://gestionbasesdatos.readthedocs.io/es/latest/Tema2/Teoria.html#modelo-relacional  
+2.5. MODELO RELACIONAL  
+
 ***
 
 libro pagina 152 y adelante.  
