@@ -12,7 +12,7 @@ con drawio hay diseños (ejercicios).
 > editorial.drawio  
 
 ***
-
+europass: es como un linkedin.  
 
 ***
 ### 11/6/2021 Viernes.  
