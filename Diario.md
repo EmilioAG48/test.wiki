@@ -24,7 +24,7 @@ página 164 Sistemas de gestión de bases de datos. _leer tema entero_.
 ***
 
 https://www.w3schools.com/sql/sql_join.asp  
-**join : entender bien**.  
+**join : entender bien**. y join en temas sucesivos.   
 
 ***
 ### 14/6/2021 Lunes.  
