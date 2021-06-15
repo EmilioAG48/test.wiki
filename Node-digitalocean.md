@@ -30,7 +30,8 @@ https://www.digitalocean.com/community/tutorials/how-to-use-ejs-to-template-your
 
 >  Step 1 — Setting Up the Project  
 * initialize a new npm project: **npm init -y**  
-* to install the express package: npm install express@4.17.1 (Instalamos esta versión porque trabaja el ejemplo con ella).  
+* to install the express package: **npm install express@4.17.1** (Instalamos esta versión porque trabaja el ejemplo con ella).  
+* install the ejs package: **npm install ejs@3.1.6**  
 
 
 
