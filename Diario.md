@@ -12,6 +12,8 @@ https://materials.campus.uoc.edu/daisy/Materials/PID_00267039/html5/PID_00267039
 Gestión de Bases de Datos, 3.1. INTRODUCCIÓN  
 https://gestionbasesdatos.readthedocs.io/es/latest/Tema3/Teoria.html  
 
+**BLOB (Binary Large OBject)**
+Utilizado para guardar datos binarios de hasta 128 TB de tamaño. Se utilizan para almacenar datos binarios, típicamente imágenes, vídeos, documentos con formato como PDF o similares.  
 ***
 
 libro  
