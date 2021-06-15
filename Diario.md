@@ -21,7 +21,10 @@ página 152 Normalización
 página 153 5.5 Construcción del modelo lógico de datos. _Leer hasta final del tema_.  
 página 164 Sistemas de gestión de bases de datos. _leer tema entero_.  
 
+***
 
+https://www.w3schools.com/sql/sql_join.asp  
+join : entender bien.  
 
 ***
 ### 14/6/2021 Lunes.  
