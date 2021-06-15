@@ -9,25 +9,26 @@ https://app.diagrams.net/
 
 **SQL**: https://www.w3schools.com/sql/default.asp  
 
-Desarrollo de aplicaciones web en entorno servidor: BASES DE DATOS.    
+* Desarrollo de aplicaciones web en entorno servidor: BASES DE DATOS.    
 https://issuu.com/unioneditorialformacion.es/docs/uf1845-issuu  
 
-Diseño conceptual de bases de datos  
+* Diseño conceptual de bases de datos  
 https://materials.campus.uoc.edu/daisy/Materials/PID_00255964/html5/PID_00255964.html  
 
-Diseño lógico de bases de datos. Transformación a relacional a partir del modelo ER  
+* Diseño lógico de bases de datos. Transformación a relacional a partir del modelo ER  
 https://materials.campus.uoc.edu/daisy/Materials/PID_00267039/html5/PID_00267039.html  
 
-Fundamentos de bases de datos  
+* Fundamentos de bases de datos  
 https://materials.campus.uoc.edu/daisy/Materials/PID_00255959/html5/PID_00255959.html  
 
-Programación con bases de datos  
+* Programación con bases de datos  
 https://materials.campus.uoc.edu/daisy/Materials/PID_00261968/html5/PID_00261968.html  
 
 ***
 ### Ejemplos.  
 **Diseño de bases de datos relacionales** (teoría, ejemplos).  
 
+* Gestión de Bases de Datos  
 https://gestionbasesdatos.readthedocs.io/es/latest/index.html  (Bueno).  
 
 https://josejuansanchez.org/bd/unidad-02-er/index.html  
