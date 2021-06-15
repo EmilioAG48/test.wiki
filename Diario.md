@@ -10,6 +10,10 @@ https://materials.campus.uoc.edu/daisy/Materials/PID_00267039/html5/PID_00267039
 3.2.El proceso de normalización  
 3.2.6.Conclusiones sobre dependencias funcionales en las formas normales  
 
+libro  
+página 152  
+
+
 
 ***
 ### 14/6/2021 Lunes.  
