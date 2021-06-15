@@ -4,7 +4,7 @@
 
 ### 15/6/2021 Martes.  
 https://gestionbasesdatos.readthedocs.io/es/latest/Tema2/Teoria.html#diseno-de-bd  
-
+https://materials.campus.uoc.edu/daisy/Materials/PID_00267039/html5/PID_00267039.html#w31aac17c23  
 
 
 ***
