@@ -28,8 +28,8 @@ https://materials.campus.uoc.edu/daisy/Materials/PID_00261968/html5/PID_00261968
 ### Ejemplos.  
 **Diseño de bases de datos relacionales** (teoría, ejemplos).  
 
-* Gestión de Bases de Datos  
-https://gestionbasesdatos.readthedocs.io/es/latest/index.html  (Bueno).  
+* Gestión de Bases de Datos. (Bueno).  
+https://gestionbasesdatos.readthedocs.io/es/latest/index.html    
 
 https://josejuansanchez.org/bd/unidad-02-er/index.html  
 
