@@ -28,9 +28,9 @@ https://www.digitalocean.com/community/tutorials/how-to-use-node-js-modules-with
 
 https://www.digitalocean.com/community/tutorials/how-to-use-ejs-to-template-your-node-application  
 
-* Step 1 — Setting Up the Project  
->  initialize a new npm project: **npm init -y**  
->  to install the express package: npm install express@4.17.1 (Instalamos esta versión porque trabaja el ejemplo con ella).  
+>  Step 1 — Setting Up the Project  
+* initialize a new npm project: **npm init -y**  
+* to install the express package: npm install express@4.17.1 (Instalamos esta versión porque trabaja el ejemplo con ella).  
 
 
 
