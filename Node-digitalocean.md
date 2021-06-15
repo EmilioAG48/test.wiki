@@ -35,7 +35,7 @@ https://www.digitalocean.com/community/tutorials/how-to-use-ejs-to-template-your
 
 En este ejemplo se usan _variables_ :  
  *  <%- include('../partials/head'); %>  
- * <p><%= tagline %></p>  
+ * <%= tagline %>    
  * <%- include('../partials/header', {variant: 'compact'}); %>  
 
 
