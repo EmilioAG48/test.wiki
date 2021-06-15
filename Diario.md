@@ -16,7 +16,8 @@ https://materials.campus.uoc.edu/daisy/Materials/PID_00267039/html5/PID_00267039
 
 libro  
 página 152 Normalización  
-página 153 5.5 Construcción del modelo lógico de datos.  
+página 153 5.5 Construcción del modelo lógico de datos. _Leer hasta final del tema_.  
+página 164 Sistemas de gestión de bases de datos. _leer tema entero_.  
 
 
 
