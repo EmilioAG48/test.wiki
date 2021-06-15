@@ -6,20 +6,22 @@ https://app.diagrams.net/
 
 ***
 ***
-
 * **SQL**: https://www.w3schools.com/sql/default.asp  
+
+* Gestión de Bases de Datos. (Bueno).  
+https://gestionbasesdatos.readthedocs.io/es/latest/index.html    
 
 * Desarrollo de aplicaciones web en entorno servidor: BASES DE DATOS.    
 https://issuu.com/unioneditorialformacion.es/docs/uf1845-issuu  
+
+* Fundamentos de bases de datos  
+https://materials.campus.uoc.edu/daisy/Materials/PID_00255959/html5/PID_00255959.html  
 
 * Diseño conceptual de bases de datos  
 https://materials.campus.uoc.edu/daisy/Materials/PID_00255964/html5/PID_00255964.html  
 
 * Diseño lógico de bases de datos. Transformación a relacional a partir del modelo ER  
 https://materials.campus.uoc.edu/daisy/Materials/PID_00267039/html5/PID_00267039.html  
-
-* Fundamentos de bases de datos  
-https://materials.campus.uoc.edu/daisy/Materials/PID_00255959/html5/PID_00255959.html  
 
 * Programación con bases de datos  
 https://materials.campus.uoc.edu/daisy/Materials/PID_00261968/html5/PID_00261968.html  
@@ -28,8 +30,7 @@ https://materials.campus.uoc.edu/daisy/Materials/PID_00261968/html5/PID_00261968
 ### Ejemplos.  
 **Diseño de bases de datos relacionales** (teoría, ejemplos).  
 
-* Gestión de Bases de Datos. (Bueno).  
-https://gestionbasesdatos.readthedocs.io/es/latest/index.html    
+
 
 https://josejuansanchez.org/bd/unidad-02-er/index.html  
 
