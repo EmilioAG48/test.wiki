@@ -13,7 +13,6 @@ https://www.digitalocean.com/community/tutorials/how-to-create-a-web-server-in-n
 Esta página tiene enlaces a otras páginas con información muy interesante.  
 Contiene mucha información  interesante sobre el **funcionamiento de servidores**.  
 ***
-
 **TUTORIAL Cómo usar módulos Node.js con npm y package.json**  
 
 https://www.digitalocean.com/community/tutorials/how-to-use-node-js-modules-with-npm-and-package-json-es  
@@ -25,8 +24,13 @@ https://www.digitalocean.com/community/tutorials/how-to-use-node-js-modules-with
 * Interesante: si tenemos los json instalados, los podemos copiar a otro directorio y con ejecutar **npm i**, instalará todos los módulos necesarios según indiquen los archivos (**package.json, package-lock.json**).  
 > Paso 3: Administrar módulos.  
 ***
+**How To Use EJS to Template Your Node Application**  
 
 https://www.digitalocean.com/community/tutorials/how-to-use-ejs-to-template-your-node-application  
+
+
+***
+
 https://www.digitalocean.com/community/tutorials/nodejs-express-template-engines  
 https://www.digitalocean.com/community/tutorials/nodejs-express-routing  
 https://www.digitalocean.com/community/tutorials/nodejs-express-basics  
