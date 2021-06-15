@@ -8,6 +8,7 @@ https://gestionbasesdatos.readthedocs.io/es/latest/Tema2/Teoria.html#diseno-de-b
 
 https://materials.campus.uoc.edu/daisy/Materials/PID_00267039/html5/PID_00267039.html#w31aac17c23  
 3.2.El proceso de normalización  
+3.2.6.Conclusiones sobre dependencias funcionales en las formas normales  
 
 
 ***
