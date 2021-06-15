@@ -33,6 +33,11 @@ https://www.digitalocean.com/community/tutorials/how-to-use-ejs-to-template-your
 * to install the express package: **npm install express@4.17.1** (Instalamos esta versión porque trabaja el ejemplo con ella).  
 * install the ejs package: **npm install ejs@3.1.6**  
 
+En este ejemplo se usan _variables_ :  
+ *  <%- include('../partials/head'); %>  
+ * <p><%= tagline %></p>  
+ * <%- include('../partials/header', {variant: 'compact'}); %>  
+
 
 
 ***
