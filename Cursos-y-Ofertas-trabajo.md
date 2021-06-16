@@ -7,7 +7,6 @@ https://www.coursera.org/learn/building-modern-python-applications-on-aws?utm_me
 https://www.udacity.com/  
 
 ***
-
 **Buscar en YouTube**
 
 udemy..: https://www.udemy.com/  
@@ -19,6 +18,8 @@ hay libros gratis..: https://www.packtpub.com/
 https://europa.eu/europass/es  
 linkedin  
 
+Adaptarlo según la empresa a la que se envía.  
+
 ***
 
 ## Trabajo  
@@ -27,13 +28,6 @@ boletín de empleo de castilla y león.
 LinkedIn  
 Facebook  
 InfoJobs  
-
-***
-no solo conocer las bases, es necesario saber mucho más.  
-wordpress, google...  
-
-red.es. para reorientar formación. (reskilling).  
-
 
 ***
 Nocode: no necesitas programar, lo hace una aplicación con los datos que le dás.  
