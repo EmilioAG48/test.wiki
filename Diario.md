@@ -5,6 +5,7 @@
 Matías: ha venido a hacer prácticas.  
 mafer: deja el curso para trabajar en una residencia.  
 
+página 164 Sistemas de gestión de bases de datos. _leer tema entero_.  
 
 ***
 ### 15/6/2021 Martes.  
