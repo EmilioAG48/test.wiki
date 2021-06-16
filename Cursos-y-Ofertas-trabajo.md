@@ -20,7 +20,6 @@ linkedin
 
 Adaptarlo según la empresa a la que se envía. destacar lo que en ese memento pide.  
 
-
 ***
 
 ## Trabajo  
