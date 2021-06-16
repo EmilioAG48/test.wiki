@@ -8,7 +8,7 @@ https://app.diagrams.net/
 ***
 * **SQL**: https://www.w3schools.com/sql/default.asp  
 
-* Gestión de Bases de Datos. (Bueno).  
+* **Gestión de Bases de Datos**. (Bueno).  
 https://gestionbasesdatos.readthedocs.io/es/latest/index.html    
 
 * Desarrollo de aplicaciones web en entorno servidor: BASES DE DATOS.    
