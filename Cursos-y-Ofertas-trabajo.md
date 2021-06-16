@@ -15,9 +15,9 @@ chollometro..: https://www.chollometro.com/search?q=cursos
 hay libros gratis..: https://www.packtpub.com/  
 
 ***
-### Curriculum  
-Es como un linkedin, permite seleccionar partes del curriculum, más bien a nivel europeo.  
+## Curriculum  
 https://europa.eu/europass/es  
+linkedin  
 
 ***
 
