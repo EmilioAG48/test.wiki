@@ -29,6 +29,11 @@ Facebook
 InfoJobs  
 
 ***
+no solo conocer las bases, es necesario saber mucho más.  
+wordpress, google...  
+
+red.es. para reorientar formación. (reskilling).  
+
 
 ***
 
