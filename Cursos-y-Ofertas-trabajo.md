@@ -18,7 +18,7 @@ hay libros gratis..: https://www.packtpub.com/
 https://europa.eu/europass/es  
 linkedin  
 
-Adaptarlo según la empresa a la que se envía. destacar lo que en ese memento pide.  
+Adaptarlo según la empresa a la que se envía. Destacar lo que en ese memento pide.  
 
 ***
 
