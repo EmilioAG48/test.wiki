@@ -36,9 +36,8 @@ red.es. para reorientar formación. (reskilling).
 
 
 ***
+Nocode: no necesitas programar, lo hace una aplicación con los datos que le dás.  
 
-### Empresas  
-FOOTDISTRICT  
 
 
 
