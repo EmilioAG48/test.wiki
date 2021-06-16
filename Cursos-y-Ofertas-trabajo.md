@@ -31,7 +31,7 @@ Facebook
 InfoJobs  
 
 ***
-Nocode: no necesitas programar, lo hace una aplicación con los datos que le dás.  
+
 
 
 
