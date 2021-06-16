@@ -7,7 +7,7 @@ https://www.coursera.org/learn/building-modern-python-applications-on-aws?utm_me
 https://www.udacity.com/  
 
 ***
-Buscar en YouTube
+Hay recursos en YouTube  
 
 udemy..: https://www.udemy.com/  
 chollometro..: https://www.chollometro.com/search?q=cursos  
