@@ -7,9 +7,6 @@ mafer: deja el curso para trabajar en una residencia.
 
 
 ***
-
-
-***
 ### 15/6/2021 Martes.  
 https://gestionbasesdatos.readthedocs.io/es/latest/Tema2/Teoria.html#diseno-de-bd  
 2.6. NORMALIZACIÓN  
