@@ -50,6 +50,8 @@ https://www.digitalocean.com/community/tutorials/nodejs-express-routing
 * **npm install nodemon --save-dev**  
 > Modificamos package.json, para usar nodemon.  
 
+Designing POST, PUT, and DELETE HTTP Request Methods  
+
 
 ***
 
