@@ -45,6 +45,10 @@ En este ejemplo se usan _variables_ :
 
 https://www.digitalocean.com/community/tutorials/nodejs-express-routing  
 
+* **npm init -y** : creamos package.json.  
+
+
+
 ***
 
 https://www.digitalocean.com/community/tutorials/nodejs-express-basics  
