@@ -25,7 +25,8 @@ De lo explicado de **UOC**.
 ***
 **SCRUM**   
 https://scrumguides.org/docs/scrumguide/v2017/2017-Scrum-Guide-Spanish-European.pdf  
-
+Para obtener el certificado:  
+https://certiprof.com/pages/scrum-foundations-professional-certificate-sfpc-spanish  
 
 ***
 
