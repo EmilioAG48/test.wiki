@@ -48,7 +48,7 @@ https://www.digitalocean.com/community/tutorials/nodejs-express-routing
 * **npm init -y** : creamos package.json.  
 * **npm install express --save**  
 * **npm install nodemon --save-dev**  
-
+> Modificamos package.json, para usar nodemon.  
 
 
 ***
