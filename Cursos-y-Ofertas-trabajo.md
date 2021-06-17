@@ -8,6 +8,9 @@ https://www.coursera.org/promo/coursera-birthday-2021
 https://www.coursera.org/learn/building-modern-python-applications-on-aws?utm_medium=coursera&utm_source=promo  
 https://www.udacity.com/  
 
+Página  formación de telefónica  
+https://formacion.miriadax.net/  
+
 ***
 Hay recursos en YouTube  
 
