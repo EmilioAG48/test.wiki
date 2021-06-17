@@ -14,6 +14,9 @@ https://formacion.miriadax.net/
 Buena página pero luego son muy pesados con la publicidad  
 https://www.iebschool.com/  
 
+scrum  
+https://certiprof.com/pages/scrum-foundations-professional-certificate-sfpc-spanish  
+
 ***
 Hay recursos en YouTube  
 
