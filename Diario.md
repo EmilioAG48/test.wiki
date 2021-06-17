@@ -3,7 +3,7 @@
 ***
 
 ### 17/6/2021 Jueves.  
-
+Ismael, Jaime: También han venido a hacer prácticas.  
 
 ***
 ### 16/6/2021 Miércoles.  
