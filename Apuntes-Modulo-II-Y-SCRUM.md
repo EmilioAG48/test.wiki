@@ -23,8 +23,7 @@ De lo explicado de **UOC**.
 **DevOps**: https://es.wikipedia.org/wiki/DevOps#:~:text=DevOps%20(acr%C3%B3nimo%20ingl%C3%A9s%20de%20development,con%20software%20de%20alta%20calidad.  
 
 ***
-scrum es un marco de trabajo.  
-con esta pagina ha dado explicaciones, tiene cosas interesantes para sacar un certificado:  
+**SCRUM**   
 https://scrumguides.org/docs/scrumguide/v2017/2017-Scrum-Guide-Spanish-European.pdf  
 
 
