@@ -26,7 +26,7 @@ Adaptarlo según la empresa a la que se envía. Destacar lo que en ese memento p
 ## Trabajo  
 (ildefe) Trabajo y Cursos: https://talento.ildefe.es/ofertas-de-trabajo/  
 boletín de empleo de castilla y león.  
-LinkedIn  
+Linkedin  
 Facebook  
 InfoJobs  
 
