@@ -5,6 +5,10 @@
 ### 17/6/2021 Jueves.  
 Jaime, Ismael : También han venido a hacer prácticas.  
 
+consultas:  
+https://gestionbasesdatos.readthedocs.io/es/latest/index.html  
+https://www.w3schools.com/sql/sql_join.asp  
+
 ***
 ### 16/6/2021 Miércoles.  
 Matías: ha venido a hacer prácticas.  
