@@ -1,5 +1,6 @@
 ## Cursos  
- Google actívate..: https://learndigital.withgoogle.com/activate/courses  
+ Google actívate..:  
+https://learndigital.withgoogle.com/activate/courses  
 https://pmc.pue.es/pue/ms-fundamentals  
 
 https://capacitateparaelempleo.org/  
