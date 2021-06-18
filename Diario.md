@@ -2,6 +2,11 @@
 
 ***
 
+### 18/6/2021 Viernes.  
+
+
+
+***
 ### 17/6/2021 Jueves.  
 Jaime, Ismael : También han venido a hacer prácticas.  
 
