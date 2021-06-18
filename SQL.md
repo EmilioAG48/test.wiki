@@ -43,7 +43,7 @@ https://readthedocs.org/projects/gestionbasesdatos/downloads/pdf/stable/
 
 la codificación de texto es importante, que nos permita ciertos caracteres (utf8).  
 
-BLOB (Binary Large OBject) Utilizado para guardar datos binarios de hasta 128 TB de tamaño. Se utilizan para almacenar datos binarios, típicamente imágenes, vídeos, documentos con formato como PDF o similares.  
+**BLOB** (Binary Large OBject) Utilizado para guardar datos binarios de hasta 128 TB de tamaño. Se utilizan para almacenar datos binarios, típicamente imágenes, vídeos, documentos con formato como PDF o similares.  
 
 ***
 ***
