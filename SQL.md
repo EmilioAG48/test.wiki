@@ -46,6 +46,8 @@ la codificación de texto es importante, que nos permita ciertos caracteres (utf
 **BLOB** (Binary Large OBject) Utilizado para guardar datos binarios de hasta 128 TB de tamaño. Se utilizan para almacenar datos binarios, típicamente imágenes, vídeos, documentos con formato como PDF o similares.  
 
 ***
+Trabajar con bases datos:  
+
 http://downloads.alphasoftware.com/a5v12Download/northwindmysql.zip  
 
 Bajar Heidi:  
