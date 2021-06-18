@@ -47,6 +47,7 @@ la codificación de texto es importante, que nos permita ciertos caracteres (utf
 
 ***
 prestashop  
+descargar XAMPP  
 
 ***
 
