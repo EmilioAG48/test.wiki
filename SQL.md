@@ -30,8 +30,6 @@ https://issuu.com/unioneditorialformacion.es/docs/uf1845-issuu
 ### Ejemplos.  
 **Diseño de bases de datos relacionales** (teoría, ejemplos).  
 
-
-
 https://josejuansanchez.org/bd/unidad-02-er/index.html  
 
 https://bustamanteg.files.wordpress.com/2010/06/ejercicios-mer-resueltos-para-publicar.pdf  
@@ -45,6 +43,7 @@ https://readthedocs.org/projects/gestionbasesdatos/downloads/pdf/stable/
 
 la codificación de texto es importante, que nos permita ciertos caracteres (utf8).  
 
+BLOB (Binary Large OBject) Utilizado para guardar datos binarios de hasta 128 TB de tamaño. Se utilizan para almacenar datos binarios, típicamente imágenes, vídeos, documentos con formato como PDF o similares.  
 
 ***
 ***
