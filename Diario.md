@@ -4,6 +4,7 @@
 
 ### 18/6/2021 Viernes.  
 descargar XAMPP  
+phpMyAdmin: popular para bases de datos.  
 
 
 
