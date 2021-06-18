@@ -47,6 +47,9 @@ la codificación de texto es importante, que nos permita ciertos caracteres (utf
 
 ***
 descargar **XAMPP**, permite instalar muchas aplicaciones.  
+
+xampp-control; ejecutar desde su directorio.  
+
 prestashop  
 
 ***
