@@ -47,7 +47,9 @@ la codificación de texto es importante, que nos permita ciertos caracteres (utf
 
 ***
 http://downloads.alphasoftware.com/a5v12Download/northwindmysql.zip  
-Bajar Heidi  
+
+Bajar Heidi:  
+https://www.heidisql.com/download.php?download=portable-64  
 
 descargar **XAMPP**, permite instalar muchas aplicaciones.  
 
