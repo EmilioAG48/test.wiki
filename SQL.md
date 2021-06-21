@@ -52,6 +52,8 @@ http://downloads.alphasoftware.com/a5v12Download/northwindmysql.zip
 
 **Heidi (portable)**.  
 https://www.heidisql.com/download.php?download=portable-64  
+para usarlo se entra en el zip y se ejecuta un archivo exe.  
+luego se sigue unos pasos para entrar.  
 
 ***
 
