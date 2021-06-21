@@ -7,8 +7,9 @@ BroadcastChannel: uno difundiendo a varios. (la tv, difunde a muchos, en redes: 
 
 Practicar sql con heidi y phpmyadm.  
 
-***
+Rellenar: RG-055-CONTROL DE CALIDAD INTERMEDIODELC CURSO.  
 
+***
 ### 18/6/2021 Viernes.  
 descargar XAMPP  
 phpMyAdmin: popular para bases de datos.  
