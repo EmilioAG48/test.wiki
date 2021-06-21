@@ -15,12 +15,12 @@ Buena página pero luego son muy pesados con la publicidad
 https://www.iebschool.com/  
 
 ***
-Cursos Inglés gratuitos.  
+Cursos **Inglés** gratuitos.  
 https://www.capman.es/promo/4skillsstudy-ULE  
 
 ***
 
-scrum  
+**scrum**  
 https://certiprof.com/pages/scrum-foundations-professional-certificate-sfpc-spanish  
 
 ***
