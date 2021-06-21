@@ -60,6 +60,7 @@ Me parece más práctico que el xampp, más intuitivo.
 **XAMPP**, permite instalar muchas aplicaciones. (descargar e instalar).  
 
 xampp-control; ejecutar desde su directorio. Buscar desde windows.  
+arrancamos: apache y mysql, luego admin, la mysql.  
 
 ***
 
