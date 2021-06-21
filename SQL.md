@@ -5,9 +5,8 @@
 https://app.diagrams.net/  
 
 ***
-***
 * **SQL**: https://www.w3schools.com/sql/default.asp  
-
+***
 * **Gestión de Bases de Datos**. (Bueno).  
 https://gestionbasesdatos.readthedocs.io/es/latest/index.html    
 
