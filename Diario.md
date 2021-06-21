@@ -2,6 +2,8 @@
 
 ***
 ### 21/6/2021 Lunes.  
+lint: revisores de código, a medida que vamos escribiendo.  
+BroadcastChannel: uno difundiendo a varios. (la tv, difunde a muchos, en redes: mandamos un mensaje a todos.)  
 
 
 ***
