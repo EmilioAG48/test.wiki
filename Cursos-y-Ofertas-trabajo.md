@@ -24,7 +24,7 @@ https://www.capman.es/promo/4skillsstudy-ULE
 https://certiprof.com/pages/scrum-foundations-professional-certificate-sfpc-spanish  
 
 ***
-Hay recursos en YouTube  
+Hay recursos en **YouTube**  
 
 udemy..: https://www.udemy.com/  
 chollometro..: https://www.chollometro.com/search?q=cursos  
