@@ -9,6 +9,8 @@ Practicar sql con heidi y phpmyadm.
 
 Rellenar test de calidad: RG-055-CONTROL DE CALIDAD INTERMEDIODELC CURSO.  
 
+https://www.w3resource.com/mysql-exercises/basic-simple-exercises/index.php#PracticeOnline  
+
 ***
 ### 18/6/2021 Viernes.  
 descargar XAMPP  
