@@ -40,8 +40,6 @@ Facebook
 InfoJobs  
 
 ***  
-WordPress,  
-UX/UI,  
 
 ***
 
