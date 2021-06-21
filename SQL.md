@@ -58,7 +58,7 @@ Me parece más práctico que el xampp, más intuitivo.
 
 ***
 
-descargar **XAMPP**, permite instalar muchas aplicaciones.  
+**XAMPP**, permite instalar muchas aplicaciones. (descargar e instalar).  
 
 xampp-control; ejecutar desde su directorio. Buscar desde windows.  
 
