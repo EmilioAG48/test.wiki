@@ -50,12 +50,16 @@ Trabajar con bases datos:
 
 http://downloads.alphasoftware.com/a5v12Download/northwindmysql.zip  
 
-Bajar Heidi (portable).  
+**Heidi (portable)**.  
 https://www.heidisql.com/download.php?download=portable-64  
+
+***
 
 descargar **XAMPP**, permite instalar muchas aplicaciones.  
 
 xampp-control; ejecutar desde su directorio.  
+
+***
 
 prestashop  
 
