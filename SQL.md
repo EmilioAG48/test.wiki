@@ -57,7 +57,7 @@ https://www.heidisql.com/download.php?download=portable-64
 
 descargar **XAMPP**, permite instalar muchas aplicaciones.  
 
-xampp-control; ejecutar desde su directorio.  
+xampp-control; ejecutar desde su directorio. Buscar desde windows.  
 
 ***
 
