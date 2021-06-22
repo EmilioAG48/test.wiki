@@ -64,6 +64,8 @@ Me parece más práctico que el xampp, más intuitivo.
 **xampp-control**; ejecutar desde su directorio. Buscar desde windows.  
 arrancamos: **apache** y **mysql**, luego **admin, la mysql**.  
 
+Usamos MariaBD porque es  gratuito, Mysql hay que pagar.  
+
 ***
 
 prestashop  
