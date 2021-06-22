@@ -1,6 +1,9 @@
 
 
 ***
+22/6/2021 Martes.  
+
+***
 ### 21/6/2021 Lunes.  
 lint: revisores de código, a medida que vamos escribiendo.  
 BroadcastChannel: uno difundiendo a varios. (la tv, difunde a muchos, en redes: mandamos un mensaje a todos.)  
@@ -728,7 +731,6 @@ Estamos con Tablas y seguimos con Formularios
 Ya empieza a haber mucho con lo que trabajar.  
 
 ***
-
 ###  12/4/2021 Lunes  
 Hemos dado un montón de etiquetas nuevas.  
 hemos intentado hacer una página web, 
