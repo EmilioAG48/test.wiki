@@ -17,3 +17,6 @@ descomprimir wordpress en : C:\xampp\htdocs\dashboard
 ***
 
 slug: parte de la url del producto.  
+
+***
+
