@@ -3,6 +3,7 @@
 ***
 
 descomprimir wordpress en : C:\xampp\htdocs\dashboard  
+ aquí está la base de datos: C:\xampp\htdocs\dashboard\wordpress(wp-config.php)  
 
 consultar la página de wordpress: http://localhost/dashboard/wordpress/tienda/  
 
