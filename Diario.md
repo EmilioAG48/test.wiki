@@ -9,6 +9,7 @@ Instalar en visual studio code: SQLTools MySQL/MariaDB Driver
 
 Instalar: wordpress, prestashop. 
 descargar instalar wordpress  
+cpanel: crear subdominio: 
 
 
 ***
