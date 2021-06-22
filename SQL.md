@@ -1,5 +1,5 @@
 
-127.0.0.1: Puerto que se llama a si mismo.  
+127.0.0.1: Puerto que se llama a si mismo. (localhost).  
 3306: 
 
 ***
