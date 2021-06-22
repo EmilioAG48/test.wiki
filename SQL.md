@@ -1,4 +1,6 @@
 
+127.0.0.1: Puerto que se llama a si mismo.  
+3306: 
 
 ***
 **draw io**: Programa gratuito, bueno para diseño conceptual de bases de datos.  
