@@ -3,7 +3,8 @@
 ***
 ### 22/6/2021 Martes.  
 https://www.w3resource.com/mysql-exercises/basic-simple-exercises/index.php#PracticeOnline  
-Ejemplo Base de Datos HR  
+Ejemplo Base de Datos HR: https://paiza.io/projects/0TBtM7gnk2k-6DbWG9Yoiw  
+  
 
 ***
 ### 21/6/2021 Lunes.  
