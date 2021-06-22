@@ -14,6 +14,7 @@ plugins: hacer galerías, crear botoneras, etc.
 Joast Seo: para posicionar la página, nos dice cosas que hacemos bien...  
 Jetpack: control de estadísticas.  
 
+descomprimir wordpress en : C:\xampp\htdocs\dashboard  
 
 ***
 ### 21/6/2021 Lunes.  
