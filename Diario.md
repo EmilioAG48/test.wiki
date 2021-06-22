@@ -9,7 +9,10 @@ Instalar en visual studio code: SQLTools MySQL/MariaDB Driver
 
 Instalar: wordpress, prestashop. 
 descargar instalar wordpress  
-cpanel: crear subdominio: 
+cpanel: crear subdominio:  
+plugins: hacer galerías, crear botoneras, etc.  
+Joast Seo: para posicionar la página, nos dice cosas que hacemos bien...  
+Jetpack: control de estadísticas.  
 
 
 ***
