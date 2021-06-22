@@ -4,6 +4,8 @@
 
 descomprimir wordpress en : C:\xampp\htdocs\dashboard  
 
+consultar la página de wordpress: http://localhost/dashboard/wordpress/tienda/  
+
 ***
 imágenes que ocupen poco espacio: 25k, para que la página cargue rápido.  
 
