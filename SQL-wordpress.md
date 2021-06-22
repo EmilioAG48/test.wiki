@@ -3,9 +3,9 @@
 ***
 
 descomprimir wordpress en : C:\xampp\htdocs\dashboard  
-aquí está la base de datos: C:\xampp\htdocs\dashboard\wordpress(wp-config.php)  
 
-consultar la página de wordpress: http://localhost/dashboard/wordpress/tienda/  
+consultar la página de wordpress que hemos creado: http://localhost/dashboard/wordpress/tienda/  
+aquí está la base de datos: C:\xampp\htdocs\dashboard\wordpress(wp-config.php)  
 
 ***
 imágenes que ocupen poco espacio: 25k, para que la página cargue rápido.  
