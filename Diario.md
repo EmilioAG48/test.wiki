@@ -10,6 +10,8 @@ wordpress
 **Jetpack**: nos avisa si estamos recibiendo un ataque, se ha caído la página.., pero no nos defiende.  
 phpMyAdmin.  
 
+**Prestashop**: instalar.  
+
 ***
 ### 22/6/2021 Martes.  
 https://www.w3resource.com/mysql-exercises/basic-simple-exercises/index.php#PracticeOnline  
