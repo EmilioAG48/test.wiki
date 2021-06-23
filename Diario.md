@@ -5,7 +5,6 @@
 https://www.w3resource.com/mysql-exercises/basic-simple-exercises/index.php#PracticeOnline  
 
 
-
 ***
 ### 22/6/2021 Martes.  
 https://www.w3resource.com/mysql-exercises/basic-simple-exercises/index.php#PracticeOnline  
