@@ -1,12 +1,18 @@
 
 
 ***
+
+### 23/6/2021 Miércoles.  
+
+
+***
 ### 22/6/2021 Martes.  
 https://www.w3resource.com/mysql-exercises/basic-simple-exercises/index.php#PracticeOnline  
 Ejemplo Base de Datos HR(recursos humanos): https://paiza.io/projects/0TBtM7gnk2k-6DbWG9Yoiw  
 
 Instalar en visual studio code: SQLTools MySQL/MariaDB Driver  
 
+Matías nos dio clase de instalar y manejar wordpress.  
 Instalar: wordpress, prestashop. 
 descargar instalar wordpress  
 cpanel: crear subdominio:  
