@@ -3,6 +3,7 @@
 ***
 
 ### 23/6/2021 Miércoles.  
+https://www.w3resource.com/mysql-exercises/basic-simple-exercises/index.php#PracticeOnline  
 
 
 ***
