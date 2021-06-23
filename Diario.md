@@ -7,7 +7,7 @@ https://www.w3resource.com/mysql-exercises/basic-simple-exercises/index.php#Prac
 
 ***
 wordpress  
-**Jetpack**: nos avisa si estamos recibiendo un ataque, pero no nos defiende.  
+**Jetpack**: nos avisa si estamos recibiendo un ataque, se ha caído la página.., pero no nos defiende.  
 
 ***
 ### 22/6/2021 Martes.  
