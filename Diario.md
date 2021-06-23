@@ -2,6 +2,7 @@
 
 ***
 ### 23/6/2021 Miércoles.  
+Practicar ejercicios con Heidi y phpMyadm.  
 https://www.w3resource.com/mysql-exercises/basic-simple-exercises/index.php#PracticeOnline  
 
 
