@@ -10,11 +10,14 @@ wordpress
 **Jetpack**: nos avisa si estamos recibiendo un ataque, se ha caído la página.., pero no nos defiende.  
 phpMyAdmin.  
 
+***
+
 **Prestashop**: instalar.  
 hemos tenido que hacer modificaciones y cargar una versión más antigua.  
 
 https://sourceforge.net/projects/xampp/files/XAMPP%20Windows/7.1.32/xampp-portable-windows-x64-7.1.32-2-VC14.zip/download  
 de el portable de esta página hemos copiado directorios (php, apache) al xampp que teníamos. los otros los hemos renombrado.  
+editar php.ini y activar linea.  
 
 ***
 ### 22/6/2021 Martes.  
