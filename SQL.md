@@ -3,7 +3,7 @@
 3306: 
 
 ***
-npm install mysql : desde el terminal de visual studio  
+**npm install mysql** : desde el terminal de visual studio  
 
 ***
 **draw io**: Programa gratuito, bueno para diseño conceptual de bases de datos.  
