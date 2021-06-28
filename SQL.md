@@ -71,4 +71,9 @@ arrancamos: **apache** y **mysql**, luego **admin, la mysql**.
 prestashop  
 
 ***
+Ejemplo Base de Datos HR  
+https://w3resource.com/mysql-exercises/  
+https://www.w3resource.com/mysql-exercises/create-table-exercises/  
+
+***
 
