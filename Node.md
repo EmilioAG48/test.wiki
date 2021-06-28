@@ -2,6 +2,7 @@
 Posible dirección para comprobar: http://localhost:3000/  
 
 **Node**: https://www.w3schools.com/nodejs/  
+https://www.w3schools.com/nodejs/nodejs_mysql.asp  
 
 _**Realizando curso de Microsoft**_: https://docs.microsoft.com/es-es/learn/modules/intro-to-nodejs/  
 
