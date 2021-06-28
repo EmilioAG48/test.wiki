@@ -8,6 +8,10 @@ https://www.w3resource.com/mysql-exercises/subquery-exercises/index.php
 https://www.w3schools.com/nodejs/nodejs_mysql.asp  
 
 ***
+
+npm install mysql  : instalado desde el terminal de visual studio.  
+
+***
 ### 23/6/2021 Miércoles.  
 Practicar ejercicios con Heidi y phpMyadm.  
 https://www.w3resource.com/mysql-exercises/basic-simple-exercises/index.php#PracticeOnline  
