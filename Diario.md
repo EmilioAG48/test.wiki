@@ -5,6 +5,7 @@
 ### 28/6/2021 Lunes.  
 https://www.w3resource.com/mysql-exercises/subquery-exercises/index.php  
 
+Empezar a usar node y sql desde visual studio.  
 https://www.w3schools.com/nodejs/nodejs_mysql.asp  
 
 ***
