@@ -5,6 +5,7 @@
 ### 28/6/2021 Lunes.  
 https://www.w3resource.com/mysql-exercises/subquery-exercises/index.php  
 
+https://www.w3schools.com/nodejs/nodejs_mysql.asp  
 
 ***
 ### 23/6/2021 Miércoles.  
