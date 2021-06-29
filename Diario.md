@@ -36,7 +36,8 @@ trastornos del sueño.
 > imagen estable,  
 
 * Mesa  
-* silla  
+* 
+* Silla  
 * Iluminación  
 
 
