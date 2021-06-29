@@ -8,7 +8,7 @@ focyl ---- focyl
 focyl2 ---- focyl  
 
 ***
-RIESGOS LABORALES.  
+RIESGOS LABORALES. (Ismael).  
 
 "pantalla de visualización"  
 un usuario es aquel que supera 4 horas diarias trabajando.  
@@ -54,6 +54,24 @@ pausas periódicas,
 ejercicio físico, descanso y alimentación adecuados.  
 
 ***
+(Jaime) Embudo de ventas.  
+
+Mal servicio los clientes se van.  
+Optimizar la página.  
+Carga lenta.  
+Dudas en la seguridad.  
+
+Objetivos de Marketing:  
+cuota de mercado  
+clientes que os recomiendan.  
+captación de clientes.  
+fidelidad y recuperación de clientes.  
+vinculación con clientes,  
+rentabilidad y valor: áreas geográficas, clientes canales productos, canales intermediarios, productos diversificados.  
+Ventas por: áreas geográficas  
+Interactividad, vinculación emocional retroalimentación.  
+
+
 
 ***
 ### 28/6/2021 Lunes.  
