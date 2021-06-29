@@ -37,6 +37,7 @@ trastornos del sueño.
 
 * Mesa  
 * silla  
+* Iluminación  
 
 
 ***
