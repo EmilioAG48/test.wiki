@@ -13,9 +13,25 @@ RIESGOS LABORALES.
 un usuario es aquel que supera 4 horas diarias trabajando.  
 trabajo efectivo no supera 2 horas diarias, 10 horas semanales.  
 
-Fatiga física  
+**Fatiga física**  
 Cuello: tensión cervical, torticolis. Hombro. Codo. Antebrazo, muñeca, columna dorsal,  
-Piernas,
+Piernas,  
+
+**Molestias oculares**,  
+trastornos extra oculares(cefaleas, mareos).  
+
+**fatiga mental**.  
+Provoca trastornos neurovegetativos...
+perturbaciones psíquicas,  
+trastornos del sueño.  
+
+**Medidas preventivas**.  
+* Equipo de trabajo: 
+* Pantalla: 
+> distancia entre 40 y 90c,  
+> Enfrente, máximo en 120º,  
+> Regulable en altura e inclinación,  
+> Ajustar brillo y contraste  
 
 ***
 ### 28/6/2021 Lunes.  
