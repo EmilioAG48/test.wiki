@@ -9,6 +9,7 @@ focyl2 ---- focyl
 
 ***
 RIESGOS LABORALES.  
+
 "pantalla de visualización"  
 un usuario es aquel que supera 4 horas diarias trabajando.  
 trabajo efectivo no supera 2 horas diarias, 10 horas semanales.  
@@ -51,6 +52,8 @@ distancia pantalla,
 postura adecuada en la silla.  
 pausas periódicas,  
 ejercicio físico, descanso y alimentación adecuados.  
+
+***
 
 ***
 ### 28/6/2021 Lunes.  
