@@ -8,7 +8,14 @@ focyl ---- focyl
 focyl2 ---- focyl  
 
 ***
+RIESGOS LABORALES.  
+"pantalla de visualización"  
+un usuario es aquel que supera 4 horas diarias trabajando.  
+trabajo efectivo no supera 2 horas diarias, 10 horas semanales.  
 
+Fatiga física  
+Cuello: tensión cervical, torticolis. Hombro. Codo. Antebrazo, muñeca, columna dorsal,  
+Piernas,
 
 ***
 ### 28/6/2021 Lunes.  
