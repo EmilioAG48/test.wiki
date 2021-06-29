@@ -7,6 +7,8 @@ https://www.w3schools.com/nodejs/nodejs_mysql.asp
 focyl ---- focyl  
 focyl2 ---- focyl  
 
+***
+
 
 ***
 ### 28/6/2021 Lunes.  
@@ -797,5 +799,3 @@ Nos hemos dado de alta en GitHub.
 Comenzamos con etiquetas HTML, en w3shools.com  
 
 ***
-
-
