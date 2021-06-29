@@ -28,10 +28,12 @@ trastornos del sueño.
 **Medidas preventivas**.  
 * Equipo de trabajo: 
 * Pantalla: 
-> distancia entre 40 y 90c,  
+> distancia entre 40 y 90cm,  
 > Enfrente, máximo en 120º,  
 > Regulable en altura e inclinación,  
 > Ajustar brillo y contraste  
+> carracteres en pantalla que se lean con facilidad, al menos 3mm  
+> imagen estable,  
 
 ***
 ### 28/6/2021 Lunes.  
