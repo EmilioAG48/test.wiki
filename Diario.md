@@ -36,10 +36,21 @@ trastornos del sueño.
 > imagen estable,  
 
 * Mesa  
-* 
 * Silla  
 * Iluminación  
 
+* Pausas:  
+hacer pausas antes de sentir la fatiga.  
+hacer las pausas fuera de la pantalla.  
+
+**Puntos básicos**:  
+configurar el espacio de trabajo, ordenado, límpio  
+orienta tu ordenador adecuadamente.  
+contraste y brillo, color suave.  
+distancia pantalla,  
+postura adecuada en la silla.  
+pausas periódicas,  
+ejercicio físico, descanso y alimentación adecuados.  
 
 ***
 ### 28/6/2021 Lunes.  
