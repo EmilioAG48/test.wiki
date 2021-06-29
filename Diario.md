@@ -43,7 +43,7 @@ trastornos del sueño.
 hacer pausas antes de sentir la fatiga.  
 hacer las pausas fuera de la pantalla.  
 
-**Puntos básicos**:  
+* **Puntos básicos**:  
 configurar el espacio de trabajo, ordenado, límpio  
 orienta tu ordenador adecuadamente.  
 contraste y brillo, color suave.  
