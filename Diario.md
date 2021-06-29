@@ -2,6 +2,10 @@
 
 ***
 
+### 29/6/2021 Martes.
+
+
+***
 ### 28/6/2021 Lunes.  
 https://www.w3resource.com/mysql-exercises/subquery-exercises/index.php  
 
