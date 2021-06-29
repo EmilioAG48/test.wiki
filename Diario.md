@@ -71,6 +71,29 @@ rentabilidad y valor: áreas geográficas, clientes canales productos, canales i
 Ventas por: áreas geográficas  
 Interactividad, vinculación emocional retroalimentación.  
 
+Marketing: transmitir emociones,  
+
+**Embudo de ventas**.
+Actúa como un colador, muchos clientes se pierden por el camino.  
+Conoce a tu cliente, podemos provocar su comportamiento.  
+conocimiento, reflexión, decisión, acción.  
+
+Venta cruzada: los clientes nos piden algo y nosotros les ofrecemos más productos.  
+
+En el embudo debemos evitar perder clientes por el camino.  
+Hay que traer tráfico a la red.  
+
+Visitantes: página atractiva, segura y de confianza, tiempo de carga rápida,  
+
+buscar que compren,  
+Fiabilidad: testimonios de otros clientes,  
+facilidad en la respuesta,  
+detonante, seguridad, servicio de contacto.  
+
+Sencillez: precios claros y transparentes, almacenamiento de tarjetas, páginas responsive,
+no obligatorio registrarse, conocer horas de visitas, importe de compras, tipo de devoluciones, motivos.  
+
+Conclusiones: saber qué les motiva, evitar que se vayan antes de comprar.  
 
 
 ***
