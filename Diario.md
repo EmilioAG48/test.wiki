@@ -35,6 +35,10 @@ trastornos del sueño.
 > carracteres en pantalla que se lean con facilidad, al menos 3mm  
 > imagen estable,  
 
+* Mesa  
+* silla  
+
+
 ***
 ### 28/6/2021 Lunes.  
 https://www.w3resource.com/mysql-exercises/subquery-exercises/index.php  
