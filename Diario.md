@@ -4,6 +4,9 @@
 ### 29/6/2021 Martes.
 Seguir usando node y sql desde visual studio.  
 https://www.w3schools.com/nodejs/nodejs_mysql.asp  
+focyl ---- focyl  
+focyl2 ---- focyl  
+
 
 ***
 ### 28/6/2021 Lunes.  
