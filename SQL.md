@@ -79,8 +79,8 @@ https://w3resource.com/mysql-exercises/
 https://www.w3resource.com/mysql-exercises/create-table-exercises/  
 
 ***
-**22/6/2021:  del diario de Borja.**  
-Aqui hay ejercicios para practicar  
-
+Aqui hay ejercicios para practicar **22/6/2021:  del diario de Borja.**  
+ 
+Multitud de consultas en las soluciones https://sites.google.com/view/fbddocs/sesiones  
 ***
 
