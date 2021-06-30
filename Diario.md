@@ -1,6 +1,12 @@
 
 
 ***
+
+### 30/6/2021 Miércoles.  
+
+
+
+***
 ### 29/6/2021 Martes.
 Seguir usando node y sql desde visual studio.  
 https://www.w3schools.com/nodejs/nodejs_mysql.asp  
