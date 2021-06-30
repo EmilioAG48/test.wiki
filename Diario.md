@@ -3,7 +3,7 @@
 ***
 
 ### 30/6/2021 Miércoles.  
-
+Practicar node y mysql,  
 
 
 ***
