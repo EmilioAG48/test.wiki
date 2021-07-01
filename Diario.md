@@ -1,8 +1,15 @@
 
 
 ***
+### 2/7/2021 Viernes.  
 
+***
+### 1/7/2021 Jueves.  
+Falté a clase por los efectos secundarios de la vacua.(fiebre, dolores musculares..).  
+
+***
 ### 30/6/2021 Miércoles.  
+Segunda dosis de la vacuna moderna.  
 Practicar node y mysql,  
 
 
