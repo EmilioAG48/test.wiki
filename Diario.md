@@ -3,7 +3,9 @@
 ***
 ### 2/7/2021 Viernes.  
 practicar visual studio code, base de datos y node.  
-http://localhost:3000/articulos/A0003  
+hacer distintas pruebas y versiones sacando fuera funciones.  
+
+Para consultar una referencia en la base de datos: http://localhost:3000/articulos/A0003  
 
 ***
 ### 1/7/2021 Jueves.  
