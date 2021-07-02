@@ -2,6 +2,8 @@
 
 ***
 ### 2/7/2021 Viernes.  
+practicar visual studio code, base de datos y node.  
+http://localhost:3000/articulos/A0003  
 
 ***
 ### 1/7/2021 Jueves.  
