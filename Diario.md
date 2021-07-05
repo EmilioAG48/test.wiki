@@ -4,6 +4,8 @@
 ### 5/7/2021 Lunes.  
 Instalar : **AdvancedREST client**. Para hacer CRUD.  
 En aplicaciones de google Chrome sale esta aplicación después de instalarla.  
+Con esta instruccion borrarmos el A0050:  http://localhost:3000/articulos/A0050  
+
 
 ***
 ### 2/7/2021 Viernes.  
