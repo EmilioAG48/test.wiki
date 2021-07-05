@@ -2,7 +2,7 @@
 
 ***
 ### 5/7/2021 Lunes.  
-Instalar : AdvancedREST client.  
+Instalar : AdvancedREST client. Para hacer CRUD.  
 
 
 ***
