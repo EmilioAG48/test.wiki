@@ -1,6 +1,11 @@
 
 
 ***
+### 5/7/2021 Lunes.  
+
+
+
+***
 ### 2/7/2021 Viernes.  
 practicar visual studio code, base de datos y node.  
 hacer distintas pruebas y versiones sacando fuera funciones.  
