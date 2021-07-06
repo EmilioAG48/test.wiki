@@ -5,7 +5,8 @@
 **Módulo Nuevo**.  
 
 Tema 9 Arquitecturas distribuidas orientadas a servicios.  
-Libro página 222.  
+Libro página 222. 232.9.3.2  
+
 
 ***
 require: importar librerías.  
@@ -13,13 +14,19 @@ modelo entidad/relación es abstracto.
 página 148  y sucesivas son importantes.  
 usar heidi para crear base de datos y tablas.  
 Ejemplos: https://bbdd.dlsi.ua.es/FBDweb/SQLf/dar.php?sesion=T02&ver=Ver  
+sql es un standar.  
+claves. candidatas, foraneas, primaria....  
+pagina 223 características, soap.  
+ACID.  
+
+
 
 ***
 ### 5/7/2021 Lunes.  
 Instalar : **AdvancedREST client**. Para hacer CRUD.  
 En aplicaciones de google Chrome sale esta aplicación después de instalarla.  
 
-Con esta instrucción borrarnos el A0050:  http://localhost:3000/articulos/A0050  
+Con esta instrucción borramos el A0050:  http://localhost:3000/articulos/A0050  
 
 
 ***
