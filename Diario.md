@@ -2,6 +2,10 @@
 
 ***
 ### 6/7/2021 Miércoles.  
+**Módulo Nuevo**.  
+
+Tema 9 Arquitecturas distribuidas orientadas a servicios.  
+Libro página 222.  
 
 
 ***
