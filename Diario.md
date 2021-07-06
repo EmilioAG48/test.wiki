@@ -10,6 +10,8 @@ Libro página 222.
 ***
 require: importar librerías.  
 modelo entidad/relación es abstracto.  
+página 148  y sucesivas son importantes.  
+usar heidi para crear base de datos y tablas.  
 
 
 ***
