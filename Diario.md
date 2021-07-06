@@ -12,7 +12,7 @@ require: importar librerías.
 modelo entidad/relación es abstracto.  
 página 148  y sucesivas son importantes.  
 usar heidi para crear base de datos y tablas.  
-
+Ejemplos: https://bbdd.dlsi.ua.es/FBDweb/SQLf/dar.php?sesion=T02&ver=Ver  
 
 ***
 ### 5/7/2021 Lunes.  
