@@ -19,6 +19,7 @@ claves. candidatas, foraneas, primaria....
 pagina 223 características, soap.  
 ACID.  
 soap usa xml, aunque puede usar json.  
+swagger : forma de documentar las apis.  
 
 
 ***
