@@ -7,6 +7,10 @@
 Tema 9 Arquitecturas distribuidas orientadas a servicios.  
 Libro página 222.  
 
+***
+require: importar librerías.  
+modelo entidad/relación es abstracto.  
+
 
 ***
 ### 5/7/2021 Lunes.  
