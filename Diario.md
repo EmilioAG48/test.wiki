@@ -14,6 +14,8 @@ https://desktop.github.com/
 Git: es el servicio,  
 el servicio más popular es GitHub, lo compró Microsoft.  
 
+Realizamos:  
+commit y después push para subir los cambios al GitHub.  
 
 
 ***
