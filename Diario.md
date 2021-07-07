@@ -4,6 +4,13 @@
 ### 7/7/2021 Miércoles.  
 **Instalar**:  
 Git. GitHub.  
+Descargar e Instalar Git  
+https://git-scm.com/download/win  
+
+Descargar e Instalar Github Desktop  
+https://desktop.github.com/  
+
+***
 
 Git: es el servicio,  
 el servicio más popular es GitHub, lo compró Microsoft.  
