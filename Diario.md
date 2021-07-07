@@ -17,6 +17,19 @@ el servicio más popular es GitHub, lo compró Microsoft.
 Realizamos:  
 commit y después push para subir los cambios al GitHub.  
 
+Recomienda trabajar con el repositorio principal, las ramas con nombres significativos.  
+si estamos haciendo una tarta:  
+emilio/cobertura chocolate.  
+antonio/base tarta.  
+Así sabemos quién y en qué está trabajando cada uno.  
+
+El pullrequest hacerlo desde una rama.(PRs).  
+Tipos de pull:  
+Squash: ramas muy grandes los junto en uno. Cuando eres el único autor y has hecho muchos cambios, solo mandas el final.  
+Merge commit: reescribe toda la historia de la rama (evitarlo en la medida de lo posible.),  
+resolviendo conflictos: normalmente si cada uno toca su rama no hay conflictos,  
+pull requests: no hacerlo muy grande, para evitar modificación de muchos ficheros a la vez.  
+tagging y releasing: etiquetar y entregar. Esencial en desarrollo ágil: entrega frecuente.  
 
 ***
 ### 6/7/2021 Martes.  
