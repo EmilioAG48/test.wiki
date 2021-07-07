@@ -2,9 +2,12 @@
 
 ***
 ### 7/7/2021 Miércoles.  
-Instalar:  
-Git.  
-GitHub.  
+**Instalar**:  
+Git. GitHub.  
+
+Git: es el servicio,  
+el servicio más popular es GitHub, lo compró Microsoft.  
+
 
 
 ***
