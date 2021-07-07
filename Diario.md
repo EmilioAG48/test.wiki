@@ -2,6 +2,9 @@
 
 ***
 ### 7/7/2021 Miércoles.  
+Instalar:  
+Git.  
+GitHub.  
 
 
 ***
