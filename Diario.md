@@ -1,7 +1,12 @@
 
 
 ***
-### 6/7/2021 Miércoles.  
+
+### Miércoles.  
+
+
+***
+### 6/7/2021 Martes.  
 **Módulo Nuevo**.  
 
 Tema 9 Arquitecturas distribuidas orientadas a servicios.  
