@@ -4,6 +4,7 @@
 ### 8/7/2021 Jueves.  
 MVC.: Modelo Vista Controlador.  
 ORM: Modelo de relación objeto.  
+SWagger: Testeo.  
 
 https://github.com/bjlanza/NodeJS_MySQL_API_Rest : Descargamos esta api en el ordenador y nos instala el siguiente directorio:  
 NodeJS_MySQL_API_Rest: trabajaremos en este directorio, creado en web.   
