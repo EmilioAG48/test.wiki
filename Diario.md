@@ -1,6 +1,7 @@
 
 ### 8/7/2021 Jueves.  
-MVC:  
+NodeJS_MySQL_API_Rest: trabajaremos en este directorio, creado en web.   
+ 
 
 
 ***
