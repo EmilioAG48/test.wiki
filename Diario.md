@@ -1,13 +1,18 @@
 
 
 ***
-
 ### 8/7/2021 Jueves.  
 MVC.: Modelo Vista Controlador.  
 
 https://github.com/bjlanza/NodeJS_MySQL_API_Rest : Descargamos esta api en el ordenador y nos instala el siguiente directorio:  
 NodeJS_MySQL_API_Rest: trabajaremos en este directorio, creado en web.   
 hacemos npm install.  
+
+En config están las configuraciones. Todo muy bien estructurado.  
+**server.js**: bodyparser sale difuminado porque esta anticuado.  
+linea 10: parámetros generales.  
+linea 16: empieza el enrutado.  
+linea 22: importa las rutas.  
 
 
 ***
