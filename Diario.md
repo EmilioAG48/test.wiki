@@ -16,6 +16,7 @@ handlebars: motores de vista, nosotros usamos ejs.
 curso de node.js 10 conexion mongodb  
 https://www.youtube.com/watch?v=IpQSsb-1N1g&list=PLPl81lqbj-4IEnmCXEJeEXPepr8gWtsl6&index=14  
 https://bluuweb.github.io/node/05-db/#cluster  
+Nos damos de alta en mongodb.  
 
 
 ***
