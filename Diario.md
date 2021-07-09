@@ -1,6 +1,11 @@
 
 
 ***
+
+### 9/9/2021 Viernes.  
+
+
+***
 ### 8/7/2021 Jueves.  
 MVC.: Modelo Vista Controlador.  
 ORM: Modelo de relación objeto.  
