@@ -7,7 +7,7 @@
 ***
 ### 8/7/2021 Jueves.  
 MVC.: Modelo Vista Controlador.  
-ORM: Modelo de relación objeto.  
+ORM: Modelo de Relación Objeto.  
 SWagger: Testeo.  
 
 https://github.com/bjlanza/NodeJS_MySQL_API_Rest : Descargamos esta api en el ordenador y nos instala el siguiente directorio:  
