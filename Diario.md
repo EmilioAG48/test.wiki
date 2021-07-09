@@ -5,10 +5,12 @@
 ORM: Modelo Vista Controlador.  
 Objetos, Modelizar, 
 convertir una tabla en un objeto.  
-crear instancias, 
+crear instancias,  
 **koa** es un framework for node.js, no lo veremos. estamos con express.  
 algo asíncrono es importante para la web, poder seguir haciendo algo mientras se ejecuta, recibo las tareas a medida que se cumplen.  
 **Babel** es un traductor de diferentes versiones para js.  
+handlebars: motores de vista, nosotros usamos ejs.  
+flooter de google se está poniendo de moda???  
 
 
 ***
