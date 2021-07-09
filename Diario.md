@@ -10,7 +10,10 @@ crear instancias,
 algo asíncrono es importante para la web, poder seguir haciendo algo mientras se ejecuta, recibo las tareas a medida que se cumplen.  
 **Babel** es un traductor de diferentes versiones para js.  
 handlebars: motores de vista, nosotros usamos ejs.  
-**flooter** de google se está poniendo de moda???  
+**flutter** de google se está poniendo de moda???  
+
+curso de node.js 10 conexion mongodb  
+
 
 
 ***
