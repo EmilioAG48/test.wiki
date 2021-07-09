@@ -12,8 +12,10 @@ algo asíncrono es importante para la web, poder seguir haciendo algo mientras s
 handlebars: motores de vista, nosotros usamos ejs.  
 **flutter** de google se está poniendo de moda???  
 
+***
 curso de node.js 10 conexion mongodb  
-
+https://www.youtube.com/watch?v=IpQSsb-1N1g&list=PLPl81lqbj-4IEnmCXEJeEXPepr8gWtsl6&index=14  
+https://bluuweb.github.io/node/05-db/#cluster  
 
 
 ***
