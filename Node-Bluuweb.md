@@ -126,6 +126,14 @@ cuando vemos app.**use**, estamos usando middleware
 
 ***
 **video 10: conexión a mongoDb**  
+Hasta ahora estábamos trabajando de forma estática con nuestra base de datos.   
+Vamos a trabajar con mongoDB, que nos permite hacerlo en la nube. Nos registramos en mongoDB  
+trabajaremos con una base de datos no relacional, aunque también las hay relacionales.  
+creamos un cluster.
+instalamos mongoose. nos permite trabajar de forma cómoda en la base de datos.
+**npm install mongoose**.  
+realizamos la conexión a base de datos.  
+
 
 
 ***
