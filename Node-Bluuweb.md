@@ -147,9 +147,14 @@ La uri la obtenemos en los clusters.
 Rellenamos los datos  
 ***
 **video 11: variables de entorno**  
-
-
-
+sirven para ocultar información delicadas (claves, port ...)  
+configurar las variables: en heroku.  
+**dotenv**: librería de terceros, una vez instalado lo configuramos.  
+creamos directorio (.env),  
+allí llevamos las variables: user, password, dbname..  
+para ingnorar este archivo al subirlo a github lo ponermos en (**.gitignore**).  
+en heroku rellenamos las variables que queremos proteger (credenciales).  
+en deploy de heroku vemos las variables.   
 ***
 ***
 
