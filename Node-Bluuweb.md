@@ -145,6 +145,10 @@ insertamos los primeros documentos: nombre, descripción. (campos).
 En database Access creamos el usuario. y esos datos los guardamos en app.js, en las constantes que habíamos creado.  
 La uri la obtenemos en los clusters.  
 Rellenamos los datos  
+***
+**video 11: variables de entorno**  
+
+
 
 ***
 ***
