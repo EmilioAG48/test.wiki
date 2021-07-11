@@ -134,7 +134,17 @@ instalamos mongoose. nos permite trabajar de forma cómoda en la base de datos.
 **npm install mongoose**.  
 realizamos la conexión a base de datos.  
 
+Siempre que nos conectemos a una base de datos necesitaremos:
+un usuario  
+una password  
+una uri.  
+y una conexión con mongoose.  
 
+Creamos la base de datos desde mongodb, y la colección (tabla).  
+insertamos los primeros documentos: nombre, descripción. (campos).  
+En database Access creamos el usuario. y esos datos los guardamos en app.js, en las constantes que habíamos creado.  
+La uri la obtenemos en los clusters.  
+Rellenamos los datos  
 
 ***
 ***
