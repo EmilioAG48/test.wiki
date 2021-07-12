@@ -5,6 +5,8 @@
 https://www.youtube.com/watch?v=jywsdGzwcyg&list=PLPl81lqbj-4IEnmCXEJeEXPepr8gWtsl6&index=14    
 https://github.com/bluuweb/curso-node-youtube/tree/03-mongodb  
 
+para ejecutar: **npm run dev**.  
+
 continuar con videos 11 Variables de entorno y 12 CRUD.  
 
 ***
