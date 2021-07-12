@@ -1,8 +1,8 @@
 
 ***
 ### 12/7/2021 Lunes.  
-12 CRUD - Crear documentos en MongoDB  
-https://www.youtube.com/watch?v=arvX_TitsCY&list=PLPl81lqbj-4IEnmCXEJeEXPepr8gWtsl6&index=15  
+11 Variables de Entorno - dotenv    
+https://www.youtube.com/watch?v=jywsdGzwcyg&list=PLPl81lqbj-4IEnmCXEJeEXPepr8gWtsl6&index=14    
 
 ***
 shard: esquirla, una base de datos grande se divide en pedazos más pequeños.  
