@@ -1,7 +1,8 @@
 
+### 12/7/2021 Lunes.  
 
 ***
-### 9/9/2021 Viernes.  
+### 9/7/2021 Viernes.  
 ORM: Modelo Vista Controlador.  
 Objetos, Modelizar, 
 convertir una tabla en un objeto.  
@@ -20,7 +21,6 @@ https://github.com/bluuweb/curso-node-youtube/tree/03-mongodb
 
 Nos damos de alta en mongoDB.  
 
-
 ***
 ### 8/7/2021 Jueves.  
 MVC.: Modelo Vista Controlador.  
@@ -36,7 +36,6 @@ En config están las configuraciones. Todo muy bien estructurado.
 linea 10: parámetros generales.  
 linea 16: empieza el enrutado.  
 linea 22: importa las rutas.  
-
 
 ***
 ### 7/7/2021 Miércoles.  
