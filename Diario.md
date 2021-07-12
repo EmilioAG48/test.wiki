@@ -5,6 +5,11 @@
 https://www.youtube.com/watch?v=arvX_TitsCY&list=PLPl81lqbj-4IEnmCXEJeEXPepr8gWtsl6&index=15  
 
 ***
+shard: esquirla, una base de datos grande se divide en pedazos más pequeños.  
+se duplica, si tengo a,b,c puedo almacenar ab, ac, bc,  
+
+
+***
 ### 9/7/2021 Viernes.  
 ORM: Modelo Vista Controlador.  
 Objetos, Modelizar, 
