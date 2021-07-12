@@ -8,6 +8,9 @@ https://www.youtube.com/watch?v=arvX_TitsCY&list=PLPl81lqbj-4IEnmCXEJeEXPepr8gWt
 shard: esquirla, una base de datos grande se divide en pedazos más pequeños.  
 se duplica, si tengo a,b,c puedo almacenar ab, ac, bc,  
 
+Bases nosql:  
+Documentos: no tienen una estructura fija. (mongo)  
+grafos: las redes sociales.  
 
 ***
 ### 9/7/2021 Viernes.  
