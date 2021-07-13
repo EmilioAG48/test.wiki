@@ -15,6 +15,25 @@ npm: si ponemos - solo ponemos una letra, -- para poner nombre entero, npm i -v,
 
 **sql**.  
 sentencias: select, delete, update,  
+toma de requisitos.  
+modelo conceptual,(E/R). 
+pasamos al modelo relacional.  
+diseño físico.  
+
+reglas formales: son 6. para eliminar dependencias, inconsistencias (proceso normalizar.  
+cuando no hay valor hay null(vacío)  
+clave primaria son valores únicos.  
+
+sistema relacional tiene tablas:  
+filas y columnas: intensivo(exquema), extensivo(datos).  
+filas: tuplas, registros  
+columnas: campos o atributos.  
+dominio: tipos de valores que puede coger.  
+
+**mongo**.  
+base de documentos  
+vistas: representaciones temporales de los datos,  
+join: left, right, inner, fullouter.  
 
 
 ***
