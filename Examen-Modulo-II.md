@@ -30,7 +30,7 @@ select where, order by, join,
 ***
 api rest.  
 usar rutas  
-
+adaptar plantilla.  
 
 ***
 
@@ -38,8 +38,5 @@ soap.
 
 ***
 
-versiones.  
-
-***
 
 ***
