@@ -1,6 +1,5 @@
 
 ***
-
 **Node js.** servidor  
 
 servidor web normal:  nodejshttpmodule en node w3schools  
@@ -13,15 +12,25 @@ configurar express. (Motor plantillas y estático).
 Enviar json con nuestros datos.  
 crear página 404. (¿en bluuweb? debe estar)  
 
-
-
 ***
-
 base de datos sql.  
+tiene dos partes: creación y consulta  
+
+**creación**:  
+usuario  
+crear base datos  
+tablas.  
+añadir registros.  
+
+**consulta**:  
+select todo de una tabla,  
+select campos de una tabla. será con la tienda online.  
+select where, order by, join,  
 
 ***
-
 api rest.  
+usar rutas  
+
 
 ***
 
