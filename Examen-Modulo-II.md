@@ -35,6 +35,17 @@ base de documentos
 vistas: representaciones temporales de los datos,  
 join: left, right, inner, fullouter.  
 
+**web distribuidas**.  
+req: se pide  
+res: se envía una respuesta.  
+codigos.  
+200: todo bien.  
+400: mal.  
+
+SOAP: aplicaciones orientadas a servicios.  
+
+metodos http:  
+get, post, put, delete,  
 
 ***
 ### practico.  
