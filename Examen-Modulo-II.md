@@ -1,8 +1,11 @@
-### teoría.  
+### teórico.  
+**node**: motor de v8 de google chrome. código abierto, asíncrono,(enviamos y podemos seguir haciendo otras cosas mientras tanto.)  
+no es estático. está basado en javascript y del lado del servidor.  
+se puede programar en distintos dispositivos no hace falta hacerlo en consola.  
 
 
 ***
-### practica.  
+### practico.  
 ***
 **Node js.** servidor  
 
