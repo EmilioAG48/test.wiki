@@ -1,5 +1,9 @@
 
 ***
+### 13/7/2021 Martes.  
+
+
+***
 ### 12/7/2021 Lunes.  
 11 Variables de Entorno - dotenv    
 https://www.youtube.com/watch?v=jywsdGzwcyg&list=PLPl81lqbj-4IEnmCXEJeEXPepr8gWtsl6&index=14    
