@@ -85,6 +85,9 @@ adaptar plantilla.
 ***
 
 soap.  
+se usa para compañías, es más empresarial.  
+
+rest: servicios web ben estos ficheros.  
 
 ***
 
