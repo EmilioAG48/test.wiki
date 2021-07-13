@@ -10,6 +10,10 @@ https://www.w3schools.com/nodejs/nodejs_http.asp
 crear servidor web con express.  
 configurar express. (Motor plantillas y estático).  
 
+Enviar json con nuestros datos.  
+crear página 404. (¿en bluewee? debe estar)  
+
+
 
 ***
 
