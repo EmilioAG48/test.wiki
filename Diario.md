@@ -6,6 +6,8 @@ https://bluuweb.github.io/node/06-crud-mongo/#bodyparser
 https://www.youtube.com/watch?v=arvX_TitsCY&list=PLPl81lqbj-4IEnmCXEJeEXPepr8gWtsl6&index=15  
 npm run dev : desde el terminal.  
 
+mañana examen teórico.  
+
 ***
 ### 12/7/2021 Lunes.  
 11 Variables de Entorno - dotenv    
