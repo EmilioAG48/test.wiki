@@ -2,6 +2,19 @@
 **node**: motor de v8 de google chrome. código abierto, asíncrono,(enviamos y podemos seguir haciendo otras cosas mientras tanto.)  
 no es estático. está basado en javascript y del lado del servidor.  
 se puede programar en distintos dispositivos no hace falta hacerlo en consola.  
+multiplataforma.  
+
+con node va npm que sirve para instalar paquetes, coge del package.json.  
+para crear un servido sin express uso módulo http.  
+
+plantillas usadas en node: ejs (pug, mustache, jade,jambree....)  
+express: crear rutas, plantillas,  
+bases de datos : sql(relacional), mongo(no relacional).  
+
+npm: si ponemos - solo ponemos una letra, -- para poner nombre entero, npm i -v, npm i --version.  
+
+**sql**.  
+sentencias: select, delete, update,  
 
 
 ***
