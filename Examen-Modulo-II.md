@@ -44,6 +44,11 @@ codigos.
 
 SOAP: aplicaciones orientadas a servicios.  
 
+soap.  
+se usa para compañías, es más empresarial.  
+
+rest: servicios web ben estos ficheros.  
+
 metodos http:  
 get, post, put, delete,  
 
@@ -83,11 +88,6 @@ usar rutas
 adaptar plantilla.  
 
 ***
-
-soap.  
-se usa para compañías, es más empresarial.  
-
-rest: servicios web ben estos ficheros.  
 
 ***
 
