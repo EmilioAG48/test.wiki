@@ -6,6 +6,8 @@ Examen teórico y repaso.
 
 Herramienta recortes: de windows.  
 
+para practicar las sql:  
+https://rua.ua.es/dspace/bitstream/10045/28358/2/fbdSQLejersolu.pdf  
 
 ***
 ### 13/7/2021 Martes.  
