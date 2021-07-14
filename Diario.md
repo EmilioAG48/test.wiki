@@ -2,6 +2,7 @@
 
 ***
 ### 14/7/2021 Miércoles.  
+Examen teórico y repaso.  
 
 ***
 ### 13/7/2021 Martes.  
