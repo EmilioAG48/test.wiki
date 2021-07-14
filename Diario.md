@@ -4,6 +4,9 @@
 ### 14/7/2021 Miércoles.  
 Examen teórico y repaso.  
 
+Herramienta recortes: de windows.  
+
+
 ***
 ### 13/7/2021 Martes.  
 12 CRUD - Crear documentos en MongoDB]  
