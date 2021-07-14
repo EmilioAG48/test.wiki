@@ -4,7 +4,7 @@
 ### 14/7/2021 Miércoles.  
 Examen teórico y repaso.  
 
-Herramienta recortes: de windows.  
+**Herramienta recortes** de windows.  para recortar y guardar las capturas en directorio **public**.  
 
 para practicar las sql:  
 https://rua.ua.es/dspace/bitstream/10045/28358/2/fbdSQLejersolu.pdf  
