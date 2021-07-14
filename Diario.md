@@ -1,6 +1,16 @@
 
 
 ***
+### 15/7/2021 Jueves.  
+Repasar para el examen:  
+select * from..  
+select dd, dd, gg **as** from where  
+
+Repasar:  
+DISTINCT, COUNT, AS, MAX, MIN, AVERAGE, JOIN.  
+
+
+***
 ### 14/7/2021 Miércoles.  
 Examen teórico y repaso.  
 
