@@ -9,11 +9,11 @@ select dd, dd, gg **as** from where
 Repasar:  
 DISTINCT, COUNT, AS, MAX, MIN, AVERAGE, JOIN.  
 
-**Examen práctico**.  
+**Examen práctico módulo II**.  
 
 ***
 ### 14/7/2021 Miércoles.  
-**Examen teórico** y repaso.  
+**Examen teórico módulo II** y repaso.  
 
 **Herramienta recortes** de windows.  para recortar y guardar las capturas en directorio **public**.  
 
