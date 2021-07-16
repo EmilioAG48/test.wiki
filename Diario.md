@@ -1,6 +1,9 @@
 
 
 ***
+### 16/7/2021 Viernes.  
+
+***
 ### 15/7/2021 Jueves.  
 Repasar para el examen:  
 select * from..  
@@ -11,6 +14,7 @@ DISTINCT, COUNT, AS, MAX, MIN, AVERAGE, JOIN.
 
 **Examen práctico módulo II**.  
 
+Entrevista en Randstad para técnico de mantenimiento-  
 ***
 ### 14/7/2021 Miércoles.  
 **Examen teórico módulo II** y repaso.  
