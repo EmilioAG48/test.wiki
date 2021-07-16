@@ -3,6 +3,8 @@
 ***
 ### 16/7/2021 Viernes.  
 Retrospectiva del examen.  
+Tecnologías ágiles:  
+dispuesto al cambio, el error es una forma de mejorar.  
 
 ***
 ### 15/7/2021 Jueves.  
