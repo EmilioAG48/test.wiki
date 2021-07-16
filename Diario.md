@@ -14,7 +14,7 @@ DISTINCT, COUNT, AS, MAX, MIN, AVERAGE, JOIN.
 
 **Examen práctico módulo II**.  
 
-Entrevista en Randstad para técnico de mantenimiento-  
+Entrevista en Randstad para técnico de mantenimiento.  
 ***
 ### 14/7/2021 Miércoles.  
 **Examen teórico módulo II** y repaso.  
