@@ -2,7 +2,7 @@
 ### 19/7/2021 Lunes.  
 **Empezamos módulo III**.  
 
-Instalar Virtual Box.  
+Instalar VirtualBox.  
 
 ***
 ### 16/7/2021 Viernes.  
