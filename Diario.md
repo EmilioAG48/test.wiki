@@ -3,6 +3,7 @@
 **Empezamos módulo III**.  
 
 Instalar VirtualBox.  
+Virtual Box 6.1.22 - Windows  
 
 ***
 ### 16/7/2021 Viernes.  
