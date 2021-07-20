@@ -4,6 +4,7 @@
 ### 20/7/2021 Martes.  
 Entrevista trabajo green projects,  
 seguir con virtualBox.  
+https://www.digitalocean.com/community/tutorials/como-instalar-y-usar-docker-en-ubuntu-18-04-1-es  
 
 ***
 ### 19/7/2021 Lunes.  
