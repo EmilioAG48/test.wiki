@@ -6,6 +6,7 @@ Entrevista trabajo green projects,
 seguir con virtualBox.  
 https://www.digitalocean.com/community/tutorials/como-instalar-y-usar-docker-en-ubuntu-18-04-1-es  
 instalar docker.  
+para poder copiar/pegar usamos el navegador que trae el virtualbox, sino a mi no me funcionaba.  
 
 ***
 ### 19/7/2021 Lunes.  
