@@ -1,6 +1,11 @@
 
 
 ***
+### 20/7/2021 Martes.  
+Entrevista trabajo green projects,  
+seguir con virtualBox.  
+
+***
 ### 19/7/2021 Lunes.  
 **Empezamos módulo III**.  
 
