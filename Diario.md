@@ -5,6 +5,7 @@
 Entrevista trabajo green projects,  
 seguir con virtualBox.  
 https://www.digitalocean.com/community/tutorials/como-instalar-y-usar-docker-en-ubuntu-18-04-1-es  
+instalar docker.  
 
 ***
 ### 19/7/2021 Lunes.  
