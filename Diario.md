@@ -7,6 +7,8 @@
 **XAMPP** (X = Cualquier OS, Apache, MariaDB/MySQL, PHP y Perl)  
 
 ***
+
+***
 ### 20/7/2021 Martes.  
 Entrevista trabajo green projects,  
 seguir con virtualBox.  
