@@ -10,7 +10,7 @@
 David Gómez. CTO.  
 muchas horas programando, autodidacta, aprender de todo.  
 coger el perfil que más te guste en programación, no se trata de aprender un lenguaje, sino **metodologías, los conceptos**.  
-trucos: **codeacademy**: para aprender. imitar otros programas, proyectos,  
+trucos: **codecademy**: para aprender. imitar otros programas, proyectos,  
 trabajar las softskills, predisposición para aprender.  
 no tener miedo a preguntar las dudas. así se aprende,  
 
