@@ -5,8 +5,14 @@
 **LAMP** (Linux, Apache, MySQL y PHP)  
 **WAMP** (Windows, Apache, MySQL y PHP)  
 **XAMPP** (X = Cualquier OS, Apache, MariaDB/MySQL, PHP y Perl)  
-
 ***
+**uniqoders**.  
+David. CTO.  
+muchas horas programando, autodidacta, aprender de todo.  
+coger el perfil que más te guste en programación, no se trata de aprender un lenguaje, sino metodologías.  
+trucos: **codeacademy**: para aprender. imitar otros programas, proyectos,  
+trabajar las softskills, predisposición para aprender.  
+no tener miedo a preguntar las dudas. así se aprende,  
 
 ***
 ### 20/7/2021 Martes.  
