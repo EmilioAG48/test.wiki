@@ -2,6 +2,9 @@
 
 ***
 ### 21/7/2021 Miércoles.  
+**LAMP** (Linux, Apache, MySQL y PHP)  
+**WAMP** (Windows, Apache, MySQL y PHP)  
+**XAMPP** (X = Cualquier OS, Apache, MariaDB/MySQL, PHP y Perl)  
 
 ***
 ### 20/7/2021 Martes.  
