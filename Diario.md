@@ -20,7 +20,14 @@ apuesta mucho por javascript, de todas formas investigar y probar.
 vue más soportado por la comunidad.  
 
 no está muy claro que está con más futuro, tal vez el backend.  
-casi todo es apirest, hay mucho GRAPHQL.  
+casi todo es apirest, hay mucho GRAPHQL, POSTMAN, HUGO ID.  
+
+SHOPIFY,  
+
+Metodologías ágiles, los OKR,  
+
+contenedores: docker... : le gusta, aunque cuando da problemas, tela.  
+gestionar los git. usan Gitrow,  
 
 
 ***
