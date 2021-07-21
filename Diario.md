@@ -7,12 +7,18 @@
 **XAMPP** (X = Cualquier OS, Apache, MariaDB/MySQL, PHP y Perl)  
 ***
 **uniqoders**.  
-David. CTO.  
+David Gómez. CTO.  
 muchas horas programando, autodidacta, aprender de todo.  
 coger el perfil que más te guste en programación, no se trata de aprender un lenguaje, sino metodologías.  
 trucos: **codeacademy**: para aprender. imitar otros programas, proyectos,  
 trabajar las softskills, predisposición para aprender.  
 no tener miedo a preguntar las dudas. así se aprende,  
+
+hacer un piedra, papel, tijera en consola.  
+
+apuesta mucho por javascript, de todas formas investigar y probar.  
+vue más soportado por la comunidad.  
+
 
 ***
 ### 20/7/2021 Martes.  
