@@ -9,7 +9,7 @@
 **uniqoders**.  
 David Gómez. CTO.  
 muchas horas programando, autodidacta, aprender de todo.  
-coger el perfil que más te guste en programación, no se trata de aprender un lenguaje, sino metodologías.  
+coger el perfil que más te guste en programación, no se trata de aprender un lenguaje, sino **metodologías, los conceptos**.  
 trucos: **codeacademy**: para aprender. imitar otros programas, proyectos,  
 trabajar las softskills, predisposición para aprender.  
 no tener miedo a preguntar las dudas. así se aprende,  
@@ -18,6 +18,9 @@ hacer un piedra, papel, tijera en consola.
 
 apuesta mucho por javascript, de todas formas investigar y probar.  
 vue más soportado por la comunidad.  
+
+no está muy claro que está con más futuro, tal vez el backend.  
+casi todo es apirest, hay mucho GRAPHQL.  
 
 
 ***
