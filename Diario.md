@@ -1,6 +1,9 @@
 
 
 ***
+### 21/7/2021 Miércoles.  
+
+***
 ### 20/7/2021 Martes.  
 Entrevista trabajo green projects,  
 seguir con virtualBox.  
