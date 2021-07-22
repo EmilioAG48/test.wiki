@@ -11,3 +11,10 @@ Instalar Visual Studio Code en Ubuntu
 **sudo apt upgrade** : actualizar.  
 
 ***
+***
+
+en el terminal de linux.:  
+wget -h : ayuda.  
+ls : es como un dir.  
+
+***
