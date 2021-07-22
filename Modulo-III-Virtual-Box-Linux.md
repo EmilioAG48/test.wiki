@@ -18,7 +18,7 @@ https://hackernoon.com/como-instalar-vs-code-en-ubuntu-18041-lts-k21h321l
 ### Instrucciones en el terminal de linux.:  
 **wget -h** : ayuda.  
 
-sudo : nos permite superusuario, lo ponemos delante de la instruccion en según que casos.  
+**sudo** : nos permite superusuario, lo ponemos delante de la instruccion en según que casos.  
 
 **cd** : cambiar de directorio.  
 **ls** : es como un dir.  
