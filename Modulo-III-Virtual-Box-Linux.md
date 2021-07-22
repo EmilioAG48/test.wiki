@@ -17,6 +17,8 @@ https://hackernoon.com/como-instalar-vs-code-en-ubuntu-18041-lts-k21h321l
 
 ### Instrucciones en el terminal de linux.:  
 **wget -h** : ayuda.  
+
+**cd** : cambiar de directorio.  
 **ls** : es como un dir.  
 **ls -la** : un listado con más información.  
 
