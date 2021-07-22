@@ -4,7 +4,7 @@
 https://issuu.com/unioneditorialformacion.es/docs/mf0493-issuu  
 
 ***
-**Seguimos las instrucciones de esta página web**:  
+**Seguimos las instrucciones de esta página web para instalar visual studio code**:  
 https://hackernoon.com/como-instalar-vs-code-en-ubuntu-18041-lts-k21h321l  
 
 **sudo apt update** : ver actualizaciones ptes.  
