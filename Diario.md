@@ -1,6 +1,9 @@
 
 
 ***
+### 23/7/2021 Viernes.  
+
+***
 ### 22/7/2021 Jueves.  
 Instalar visul studio code en ubuntu.  
 
