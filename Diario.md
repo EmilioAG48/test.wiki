@@ -15,6 +15,9 @@ https://docs.microsoft.com/es-es/visualstudio/docker/tutorials/docker-tutorial
 Instalar visul studio code en ubuntu.  
 
 ***
+Explicaciones del curso, como vendernos, como obtener el certificado y las ayudas al transporte.  
+
+***
 ### 21/7/2021 Miércoles.  
 **LAMP** (Linux, Apache, MySQL y PHP)  
 **WAMP** (Windows, Apache, MySQL y PHP)  
