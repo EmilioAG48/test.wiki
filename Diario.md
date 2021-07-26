@@ -2,7 +2,7 @@
 
 ***
 ### 26/7/2021 Lunes.  
-Instalar imagen ova:  
+Instalar imagen ova: kali-linux-2021 virtual box.  
 https://images.kali.org/virtual-images/kali-linux-2021.2-virtualbox-amd64.ova  
 
 ***
