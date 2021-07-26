@@ -8,6 +8,10 @@ Instalar imagen ova: kali-linux-2021 virtual box.
 https://images.kali.org/virtual-images/kali-linux-2021.2-virtualbox-amd64.ova  
 
 ***
+localhost:3000  
+localhost:80  
+
+***
 ### 23/7/2021 Viernes.  
 Ejercicio de Microsoft, instalar y trabajar con Docker en Oracle Virtual Box.  
 https://docs.microsoft.com/es-es/visualstudio/docker/tutorials/docker-tutorial  
