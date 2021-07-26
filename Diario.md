@@ -5,6 +5,7 @@
 
 ***
 ### 23/7/2021 Viernes.  
+Ejercicio de Microsoft, instalar y trabajar con Docker en Oracle Virtual Box.  
 
 ***
 ### 22/7/2021 Jueves.  
