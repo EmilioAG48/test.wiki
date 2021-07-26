@@ -6,6 +6,7 @@
 ***
 ### 23/7/2021 Viernes.  
 Ejercicio de Microsoft, instalar y trabajar con Docker en Oracle Virtual Box.  
+https://docs.microsoft.com/es-es/visualstudio/docker/tutorials/docker-tutorial  
 
 ***
 ### 22/7/2021 Jueves.  
