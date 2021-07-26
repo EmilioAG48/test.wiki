@@ -27,3 +27,7 @@ https://hackernoon.com/como-instalar-vs-code-en-ubuntu-18041-lts-k21h321l
 **ls -la** : un listado con más información.  
 
 ***
+-e: lo siguiente es una variable de entorno.  
+-d: detached.  
+
+***
