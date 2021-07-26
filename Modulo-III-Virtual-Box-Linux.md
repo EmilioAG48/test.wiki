@@ -29,5 +29,6 @@ https://hackernoon.com/como-instalar-vs-code-en-ubuntu-18041-lts-k21h321l
 ***
 -e: lo siguiente es una variable de entorno.  
 -d: detached.  
+-it: terminal interactiva.  
 
 ***
