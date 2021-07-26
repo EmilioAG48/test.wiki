@@ -7,7 +7,7 @@ localhost:3000
 localhost:80  
 
 ***
-Descargar imagen ova: kali-linux-2021 virtual box.  
+Descargar/Instalar imagen ova: kali-linux-2021 virtual box.  
 https://images.kali.org/virtual-images/kali-linux-2021.2-virtualbox-amd64.ova  
 
 traen todo preparado,
