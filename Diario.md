@@ -5,6 +5,9 @@
 **Este tutorial puede caer en el examen**:  
 https://docs.microsoft.com/es-es/visualstudio/docker/tutorials/docker-tutorial  
 
+docker compouse:
+
+
 ***
 ### 26/7/2021 Lunes.  
 seguir con el ejercicio de Microsoft.  
