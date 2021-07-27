@@ -22,7 +22,7 @@ https://es.wikipedia.org/wiki/Open_Web_Application_Security_Project
 
 Robar claves, como dejar las llaves de casa a todo el mundo. No se puede meter en una base de datos algo sin testear, al producirse el error nos pueden provocar un volcado de la base de datos y mientras robarlos.  
 
-Exposición de datos sensibles:
+Exposición de datos sensibles: 
 
 ***
 
