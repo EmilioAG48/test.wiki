@@ -6,6 +6,9 @@
 https://docs.microsoft.com/es-es/visualstudio/docker/tutorials/docker-tutorial  
 
 docker compouse:
+para entrar en Kali:  
+kali  
+kali  
 
 
 ***
