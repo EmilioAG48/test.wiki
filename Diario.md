@@ -6,9 +6,19 @@
 https://docs.microsoft.com/es-es/visualstudio/docker/tutorials/docker-tutorial  
 docker compouse:
 
-para entrar en Kali:  
+para entrar en **Kali**:  
 kali  
 kali  
+
+**Portainer**.io:  
+admin  
+contraseña  
+contraseña  
+contraseña  
+
+**webGoat**:  
+focyl1   
+focyl1
 
 instalar docker en kali.  
 https://www.kali.org/docs/containers/installing-docker-on-kali/  
