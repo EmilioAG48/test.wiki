@@ -11,7 +11,12 @@ kali
 kali  
 
 ***
+ERP (Enterprise Resource Planning)  
+Sistema de planificación de recursos empresariales.  
+sectores de un ERP:  
+Automoción, Forja, laminación, estampaión, ingeniería, alimentación, química, construcción, servicios, acerías y fundición, energía.  
 
+Tipos de ERP:  
 
 ***
 ### 26/7/2021 Lunes.  
