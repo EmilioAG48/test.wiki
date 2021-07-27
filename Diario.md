@@ -2,7 +2,7 @@
 
 ***
 ### 27/7/2021 Martes.  
-Este tutoria puede caer en el examen:  
+**Este tutorial puede caer en el examen**:  
 https://docs.microsoft.com/es-es/visualstudio/docker/tutorials/docker-tutorial  
 
 ***
