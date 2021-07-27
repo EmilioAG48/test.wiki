@@ -16,7 +16,7 @@ solo:Installing Docker on Kali Linux, el siguiente párrafo con (docker-ce) no.
 
 En la página: https://github.com/WebGoat/WebGoat Copiar e instalar: **docker run -p 127.0.0.1:8080:8080 -p 127.0.0.1:9090:9090 -e TZ=Europe/Madrid webgoat/goatandwolf**  
 más abajo tiene para abrir los puertos.  
-
+ojo: hacerlo dentro del docker, **no** en el navegador de windows.  
 ***
 ERP (Enterprise Resource Planning)  
 Sistema de planificación de recursos empresariales.  
