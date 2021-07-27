@@ -12,6 +12,7 @@ kali
 
 instalar docker en kali.  
 https://www.kali.org/docs/containers/installing-docker-on-kali/  
+solo:Installing Docker on Kali Linux, el siguiente párrafo con (ce) no.  
 
 ***
 ERP (Enterprise Resource Planning)  
