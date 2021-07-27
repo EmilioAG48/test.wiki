@@ -15,6 +15,8 @@ https://hackernoon.com/como-instalar-vs-code-en-ubuntu-18041-lts-k21h321l
 **sudo apt upgrade** : actualizar.  
 
 ***
+https://wiki.owasp.org/images/5/5e/OWASP-Top-10-2017-es.pdf  
+
 **webgoat**  
 **OWASP**  
 Open Web Application Security Project  
