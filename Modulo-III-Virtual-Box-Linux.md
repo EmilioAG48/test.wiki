@@ -20,6 +20,10 @@ https://hackernoon.com/como-instalar-vs-code-en-ubuntu-18041-lts-k21h321l
 Open Web Application Security Project  
 https://es.wikipedia.org/wiki/Open_Web_Application_Security_Project  
 
+Robar claves, como dejar las llaves de casa a todo el mundo. No se puede meter en una base de datos algo sin testear, al producirse el error nos pueden provocar un volcado de la base de datos y mientras robarlos.  
+
+Exposición de datos sensibles:
+
 ***
 
 ### Instrucciones en el terminal de linux.:  
