@@ -1,8 +1,12 @@
 
 
 ***
+### 27/7/2021 Martes.  
+
+
+***
 ### 26/7/2021 Lunes.  
-seguir con el ejercicio de microsoft.  
+seguir con el ejercicio de Microsoft.  
 localhost:3000  
 localhost:80  
 
