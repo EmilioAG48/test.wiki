@@ -10,6 +10,8 @@ para entrar en Kali:
 kali  
 kali  
 
+instalar docker en kali.  
+
 ***
 ERP (Enterprise Resource Planning)  
 Sistema de planificación de recursos empresariales.  
