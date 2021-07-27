@@ -26,13 +26,13 @@ Exposición de datos sensibles:
 
 ***
 
-### Instrucciones en el terminal de linux.:  
+### Instrucciones en el terminal de Linux.:  
 **wget -h** : ayuda.  
 
 **sudo** : nos permite superusuario, lo ponemos delante de la instrucción en según que casos.  
 
 **cd** : cambiar de directorio.  
-**ls** : es como un dir.  
+**ls** : es como un Dir.  
 **ls -la** : un listado con más información.  
 
 ***
