@@ -15,6 +15,8 @@ https://hackernoon.com/como-instalar-vs-code-en-ubuntu-18041-lts-k21h321l
 **sudo apt upgrade** : actualizar.  
 
 ***
+### Docker.  
+
 ***
 
 ### Instrucciones en el terminal de linux.:  
