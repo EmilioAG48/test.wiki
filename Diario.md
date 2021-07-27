@@ -13,6 +13,7 @@ kali
 instalar docker en kali.  
 https://www.kali.org/docs/containers/installing-docker-on-kali/  
 solo:Installing Docker on Kali Linux, el siguiente párrafo con (docker-ce) no.  
+https://github.com/WebGoat/WebGoat instalar:docker run -p 127.0.0.1:8080:8080 -p 127.0.0.1:9090:9090 -e TZ=Europe/Madrid webgoat/goatandwolf
 
 ***
 ERP (Enterprise Resource Planning)  
