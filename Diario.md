@@ -7,7 +7,7 @@ entramos en kali linux.
 en el navegador abriremos portainer.io (puertos 9000)
 en containers activamos lo que queremos para buscar en el navegador (puerto 8080 con extensión).  
 
-tutorial:  
+luego tutorial:  
 https://www.arbexam.blog/webgoat-sql-injection-intro/  
 
 ***
