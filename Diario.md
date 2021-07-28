@@ -11,6 +11,9 @@ luego tutorial:
 https://www.arbexam.blog/webgoat-sql-injection-intro/  
 
 ***
+prestashop  
+
+***
 https://wiki.owasp.org/images/5/5e/OWASP-Top-10-2017-es.pdf  
 los 10 ataques más habituales en la red.
 Es como en las casas dejar la puerta abierta. Lo ventanales.  
