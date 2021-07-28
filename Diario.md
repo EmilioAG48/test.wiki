@@ -11,6 +11,12 @@ luego tutorial:
 https://www.arbexam.blog/webgoat-sql-injection-intro/  
 
 ***
+https://wiki.owasp.org/images/5/5e/OWASP-Top-10-2017-es.pdf  
+los 10 ataques más habituales en la red.
+Es como en las casas dejar la puerta abierta. Lo ventanales.  
+Poner muros, rejas en las ventanas. Esto es la comparación con una vivienda.  
+
+***
 ### 27/7/2021 Martes.  
 **Este tutorial puede caer en el examen**:  
 https://docs.microsoft.com/es-es/visualstudio/docker/tutorials/docker-tutorial  
