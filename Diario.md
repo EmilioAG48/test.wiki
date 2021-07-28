@@ -16,6 +16,14 @@ los 10 ataques más habituales en la red.
 Es como en las casas dejar la puerta abierta. Lo ventanales.  
 Poner muros, rejas en las ventanas. Esto es la comparación con una vivienda.  
 
+Inyección: un select all en una base de datos.  
+inyección sql. el más fácil. importante sanitizar, validar los datos, que sean correctos.  
+filtrar datos, quitar espacios,  
+
+pérdida de autenticación.  
+ataques de bebedero, ataques donde todo el mundo coge recursos. Una página donde las empresas cogen recursos.  
+
+
 ***
 ### 27/7/2021 Martes.  
 **Este tutorial puede caer en el examen**:  
