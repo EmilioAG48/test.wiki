@@ -11,7 +11,7 @@ luego tutorial:
 https://www.arbexam.blog/webgoat-sql-injection-intro/  
 
 ***
-prestashop  
+instalar prestashop en docker.  
 
 ***
 https://wiki.owasp.org/images/5/5e/OWASP-Top-10-2017-es.pdf  
