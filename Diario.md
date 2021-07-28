@@ -2,6 +2,10 @@
 
 ***
 ### 28/7/2021 Miércoles.  
+entramos en virtualbox  
+entramos en kali linux.  
+en el navegador abriremos portainer.io (puertos 9000)
+en containers activamos lo que queremos para buscar en el navegador (puerto 8080 con extensión).  
 
 ***
 ### 27/7/2021 Martes.  
