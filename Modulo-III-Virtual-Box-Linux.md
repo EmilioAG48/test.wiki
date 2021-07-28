@@ -28,7 +28,7 @@ Robar claves, como dejar las llaves de casa a todo el mundo. No se puede meter e
 Exposición de datos sensibles: 
 
 ***
-CIA: confidencialidad, integridad, seguridad. 
+CIA: confidencialidad, integridad, seguridad.  
 integrity, abailability, confidentiality.  
 
 ***
