@@ -4,6 +4,8 @@
 ### 29/7/2021 Jueves.  
 angular, react, veu, Python, sql, ¿hacer cursos?  
 
+**LTS**: Long time support. en microsoft son los que van a seguir teniendo soporte en los siguientes años.  
+
 ***
 ### 28/7/2021 Miércoles.  
 entramos en virtualbox  
