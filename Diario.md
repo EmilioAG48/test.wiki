@@ -8,6 +8,7 @@ angular, react, veu, Python, sql, ¿hacer cursos?
 
 ***
 prestashop.  
+wordpress.  
 
 ***
 ### 28/7/2021 Miércoles.  
