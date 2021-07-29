@@ -1,6 +1,9 @@
 
 
 ***
+### 29/7/2021 Jueves.  
+
+***
 ### 28/7/2021 Miércoles.  
 entramos en virtualbox  
 entramos en kali linux.  
