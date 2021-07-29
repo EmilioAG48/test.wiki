@@ -2,7 +2,7 @@
 
 ***
 ### 29/7/2021 Jueves.  
-angular, react, veu, Python, ¿hacer cursos?  
+angular, react, veu, Python, sql, ¿hacer cursos?  
 
 ***
 ### 28/7/2021 Miércoles.  
