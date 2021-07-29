@@ -39,6 +39,7 @@ integrity, abailability, confidentiality.
 
 **sudo** : nos permite superusuario, lo ponemos delante de la instrucción en según que casos.  
 
+**mkdir** : crear un directorio.  
 **cd** : cambiar de directorio.  
 **ls** : es como un Dir.  
 **ls -la** : un listado con más información.  
