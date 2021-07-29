@@ -7,6 +7,9 @@ angular, react, veu, Python, sql, ¿hacer cursos?
 **LTS**: **L**ong **T**ime **S**upport. en microsoft son los que van a seguir teniendo soporte en los siguientes años.  
 
 ***
+prestashop.  
+
+***
 ### 28/7/2021 Miércoles.  
 entramos en virtualbox  
 entramos en kali linux.  
