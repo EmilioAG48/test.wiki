@@ -5,7 +5,7 @@
 Entramos en virtual box, accedemos a kali, abrimos navegador y ponemos la siguiente dirección para entrar en portainer.io  
 http://localhost:9000/#!/auth  
 
-para entrar en wordpress.  
+para entrar en WordPress.  
 localhost:8001/wp-login.php   
 
 ***
