@@ -2,6 +2,8 @@
 
 ***
 ### 30/7/2021 Viernes.  
+Entramos en virtual box, accedemos a kali, abrimos navegador y ponemos la siguiente dirección para entrar en portainer.io  
+http://localhost:9000/#!/auth  
 
 ***
 ### 29/7/2021 Jueves.  
