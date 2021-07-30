@@ -9,6 +9,10 @@ para entrar en wordpress.
 localhost:8001/wp-login.php   
 
 ***
+tutorial de wordpress:  
+https://www.ciudadano2cero.com/crear-tienda-online-woocommerce/  
+
+***
 ### 29/7/2021 Jueves.  
 angular, react, veu, Python, sql, ¿hacer cursos?  
 
