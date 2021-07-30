@@ -3,6 +3,7 @@
 ***
 ### 30/7/2021 Viernes.  
 Entramos en virtual box, accedemos a kali, abrimos navegador y ponemos la siguiente dirección para entrar en portainer.io  
+http://localhost:9000/#!/auth  
 
 para entrar en wordpress.  
 localhost:8001/wp-login.php   
