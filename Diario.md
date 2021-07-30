@@ -9,7 +9,7 @@ para entrar en wordpress.
 localhost:8001/wp-login.php   
 
 ***
-tutorial de wordpress:  
+tutorial de wordpress con vídeos:  
 https://www.ciudadano2cero.com/crear-tienda-online-woocommerce/  
 
 ***
