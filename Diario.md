@@ -8,6 +8,8 @@ http://localhost:9000/#!/auth
 para entrar en WordPress abrimos otra pestaña y ponemos:  
 localhost:8001/wp-login.php   
 
+para ver la página como esta quedando: http://localhost:8001/  
+
 ***
 tutorial de wordpress con vídeos:  
 https://www.ciudadano2cero.com/crear-tienda-online-woocommerce/  
