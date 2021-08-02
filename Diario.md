@@ -158,10 +158,13 @@ pull request solicitar la integración de tus cambios.
 merge: fusión de todo el proyecto.  
 pull: obtener los cambios que hay en el github hacia nosotros.  
 
-_Publicar en github_:  
+_Publicar en GitHub_:  
 repositorio GitHub: Crea carpetas, un README y archivos.  
-Wiki Github.  
+Wiki GitHub.  
 GitHub Pages. aloja el repositorio en una web.  
+
+CREA UN REPOSITORIO: 
+Lo hace con Linux y comandos.  
 
 ***
 ### 30/7/2021 Viernes.  
