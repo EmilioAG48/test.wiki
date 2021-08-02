@@ -130,6 +130,7 @@ Lenguaje de Marcas: Markdown,
 Alojar proyectos:  GitHub.  
 
 Lenguaje adecuado: -Dónde se va a publicar el contenido: web. -Necesidad de dar formato al texto. -Codificar ese formato para dar consistencia.  
+El más usado: HTML, XML en decadencia, para texto web, Markdown: no usa etiquetas, es una herramienta que convierte en html.  
 
 
 ***
