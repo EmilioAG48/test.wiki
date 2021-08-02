@@ -28,7 +28,7 @@ https://en.wikipedia.org/wiki/Common_Vulnerability_Scoring_System
 ***
 javascript, node,  
 hay mejoras.  
-**npm**: gestor de paquetes de node. hay más: **yarn**,  
+**npm**: gestor de paquetes de node. hay más: **yarn**  
 
 
 ***
