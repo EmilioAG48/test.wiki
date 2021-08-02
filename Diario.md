@@ -16,6 +16,10 @@ los formularios hay que securizarlos, a la hora de introducir datos.
 un mail no puede estar sin (@).  
 si solo podemos introducir números, creamos input numérico.  
 playholder: los ? que ponemos en ciertas instrucciones.  
+verificar que los datos que introducimos están dentro de los límites que pedimos: no llevar 10 caracteres si el máximo es 9...  
+
+ORM: convierte a un modelo de objetos.  
+https://es.wikipedia.org/wiki/Asignaci%C3%B3n_objeto-relacional  
 
 ***
 ### 30/7/2021 Viernes.  
