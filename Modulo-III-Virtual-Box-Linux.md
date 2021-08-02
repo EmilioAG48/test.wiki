@@ -31,9 +31,9 @@ Exposición de datos sensibles:
 CIA: confidencialidad, integridad, seguridad.  
 integrity, abailability, confidentiality.  
 
+https://es.wikipedia.org/wiki/Asignaci%C3%B3n_objeto-relacional  
+
 ***
-
-
 ### Instrucciones en el terminal de Linux.:  
 **wget -h** : ayuda.  
 
