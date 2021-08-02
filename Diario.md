@@ -132,6 +132,33 @@ Alojar proyectos:  GitHub.
 Lenguaje adecuado: -Dónde se va a publicar el contenido: web. -Necesidad de dar formato al texto. -Codificar ese formato para dar consistencia.  
 El más usado: HTML, XML en decadencia, para texto web, Markdown: no usa etiquetas, es una herramienta que convierte en html.  
 
+markdown y GitHub utilizan el mismo lenguaje.  
+evitamos cerrar etiquetas.  
+
+GIT Y GITHUB.  
+Para trabajar en el mismo contenido muchas personas al mismo tiempo.  
+pull request: Muy bueno github, contribuciones a tu proyecto, feedback de usuarios, conversaciones sobre tu proyecto.  
+
+conceptos básicos.  
+**repositorio**: es como una carpeta en la que se encuentran archivados los ficheros de tu proyecto: código, documentación o ejemplos.  
+Pueden ser Público o Privado (solo nosotros o a quienes se les permita).  
+
+Archivo README:  
+Nombre del proyecto, descripción/créditos, tabla de contenidos, uso del proyecto, contribución, licencia. 
+
+RAMA:  
+Son como las copias del proyecto.
+la rama master contiene el original.  
+rama remota: copia del proyecto original en la que trabajamos paralelamente.   (git clone).  
+el clone es una copia instantánea.
+fork: copia del proyecto original creada en tu perfil de Githuc.  
+commit: vamos guardando los cambios, hacerlo antes de cerrar.  
+push: enpujar los cambios hacia la rama master.  
+pull request solicitar la integración de tus cambios.  
+merge: fusión de todo el proyecto.  
+pull: obtener los cambios que hay en el github hacia nosotros.  
+
+
 
 ***
 ### 30/7/2021 Viernes.  
