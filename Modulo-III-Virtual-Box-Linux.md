@@ -35,6 +35,8 @@ ORM:
 https://es.wikipedia.org/wiki/Asignaci%C3%B3n_objeto-relacional  
 CVE:  
 https://es.wikipedia.org/wiki/Common_Vulnerabilities_and_Exposures  
+CVSS:  
+https://en.wikipedia.org/wiki/Common_Vulnerability_Scoring_System  
 
 ***
 ### Instrucciones en el terminal de Linux.:  
