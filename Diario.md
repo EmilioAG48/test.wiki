@@ -1,12 +1,20 @@
 
 
 ### 2/8/2021 Lunes.  
+continuar con tutorial GitHub.  
 https://www.ciudadano2cero.com/crear-tienda-online-woocommerce/  
-Como optimizar imágenes con wordpress, ciudadano 2.0: buscar en google para saber más.  
+Como optimizar imágenes con WordPress, ciudadano 2.0: buscar en google para saber más.  
+
+***
+git  
+seguridad con la cabra y el lobo.  
+practicamos la vulnerabilidades: inyección, el OWASP(la avispa) es un listado con las vulnerabilidades más comunes.  
+desarrollo seguro, devops, dar los menos permisos necesarios, que la aplicación haga lo estrictamente necesario, para evitar ataques.  
+programar es solucionar problemas.  
 
 ***
 ### 30/7/2021 Viernes.  
-Entramos en virtual box, accedemos a kali, abrimos navegador y ponemos la siguiente dirección para entrar en portainer.io  
+Entramos en virtual box, accedemos a Kali, abrimos navegador y ponemos la siguiente dirección para entrar en portainer.io  
 http://localhost:9000/#!/auth  
 
 para entrar en WordPress abrimos otra pestaña y ponemos:  
