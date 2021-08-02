@@ -1,6 +1,8 @@
 
 
 ### 2/8/2021 Lunes.  
+https://www.ciudadano2cero.com/crear-tienda-online-woocommerce/  
+Como optimizar imágenes con wordpress, ciudadano 2.0: buscar en google para saber más.  
 
 ***
 ### 30/7/2021 Viernes.  
