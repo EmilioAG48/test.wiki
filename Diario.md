@@ -26,6 +26,7 @@ javascript, node,
 hay mejoras.  
 npm: gestor de paquetes de node. hay más: yarn,  
 
+
 ***
 ### 30/7/2021 Viernes.  
 Entramos en virtual box, accedemos a Kali, abrimos navegador y ponemos la siguiente dirección para entrar en portainer.io  
