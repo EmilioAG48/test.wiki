@@ -44,6 +44,7 @@ Un producto bien documentado se vende mejor.
 
 ¿Qué hace un escritor técnico?  
 pensar como traducir de un modo sencillo las instrucciones.  
+
 2. Tipo de documentación: por qué vamos a crear este contenido. Cuáles son los problemas a solucionar. qué necesitamos para satisfacer a la audiencia.  
 no es lo mismo para alguien que usa el producto usa por primera vez.  
 nivel de cocimiento requerido para usar esa documentación.  
