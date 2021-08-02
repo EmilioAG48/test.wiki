@@ -31,6 +31,7 @@ Exposición de datos sensibles:
 CIA: confidencialidad, integridad, seguridad.  
 integrity, abailability, confidentiality.  
 
+ORM:  
 https://es.wikipedia.org/wiki/Asignaci%C3%B3n_objeto-relacional  
 
 ***
