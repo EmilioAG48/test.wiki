@@ -31,7 +31,7 @@ hay mejoras.
 **npm**: gestor de paquetes de node. hay más: **yarn**  
 
 ***
-BUENAS PRACTICAS EN LA PROGRAMACIÓN. (Raquel Campuzano)  
+BUENAS PRACTICAS EN LA PROGRAMACIÓN. (Raquel Campuzano Godoy)  
 
 La documentación técnica:(manuales de uso).  
 
@@ -118,6 +118,11 @@ Revisa los casos de soporte.
 Crea nueva doc, mejora la existente, borra la desactualizada.  
 Test A/B  
 Mide resultados.  
+
+***
+Raquel Campuzano Godoy.  
+herramientas populares en crear documentación.  
+
 
 ***
 ### 30/7/2021 Viernes.  
