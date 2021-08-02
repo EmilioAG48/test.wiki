@@ -61,6 +61,11 @@ si lo hacemos en web:
 debe ser usable, accesible, consistente.  
 **Miguitas de pan:** el recorrido que hemos ido haciendo: Principal/hombre/moda/…  
 
+la web:  
+cabecera con menú del sitio web de la compañía y buscador.  
+categorías navegables.  
+tipos de documentación por categorías.  
+footer con enlaces.  
 
 ***
 ### 30/7/2021 Viernes.  
