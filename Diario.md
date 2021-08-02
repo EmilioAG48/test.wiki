@@ -30,6 +30,36 @@ javascript, node,
 hay mejoras.  
 **npm**: gestor de paquetes de node. hay más: **yarn**  
 
+***
+BUENAS PRACTICAS EN LA PROGRAMACIÓN. (Raquel Campuzano)  
+
+La documentación técnica:(manuales de uso).  
+
+se explica lo que hay que hacer para usar el programa, no cómo funciona.  
+la documentación no vende el producto, explica cómo usarlo, debemos usar las palabras clave. 
+lo que va a conseguir,  
+se debe documentar mientras se desarrolla. lo deben hacer todos los miembros del proyecto.  
+La documentación técnica no es solo para el usuario, también para el equipo, los que se puedan unir en mitad del proyecto.  
+Un producto bien documentado se vende mejor.  
+
+¿Qué hace un escritor técnico?  
+pensar como traducir de un modo sencillo las instrucciones.  
+2.Tipo de documentación: por qué vamos a crear este contenido. Cuáles son los problemas a solucionar. qué necesitamos para satisfacer a la audiencia.  
+no es lo mismo para alguien que usa el producto usa por primera vez.  
+nivel de cocimiento requerido para usar esa documentación.  
+se puede complementar con otros recursos: vídeos, 
+guía de inicio rápido, luego manuales más avanzados, para solucionar problemas comunes.  
+FAQ: Preguntas frecuentes.  
+video tutoriales como ayuda a la documentación.  
+si usamos software libre estar al corriente de fallos y actualizaciones.  
+
+3. Experiencia de usuario. UX.  
+la peor documentación es la que no existe o no podemos encontrar.  
+se puede publicar en GitHub, es muy usado por desarrolladores.  
+si lo hacemos en web:  
+debe ser usable, accesible, consistente.  
+**Miguitas de pan:** el recorrido que hemos ido haciendo: Principal/hombre/moda/…  
+
 
 ***
 ### 30/7/2021 Viernes.  
