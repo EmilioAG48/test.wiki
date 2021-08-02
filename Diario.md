@@ -108,6 +108,17 @@ Calidad de la documentación.
 
 KPI: indicadores clave de rendimiento.  
 
+MÉTRICAS EN GOOGLE ANALYTICS(PARA FAQs)  
+Tiempo en página: bueno si es de menor de 2minutos.  
+Tasa de rebote: bueno si menor del 40%.  
+Salidas: ha resuelto el problema. bueno si mayor del 50%.  
+
+MEJORAR LA UX DE TU DOCUMENTACIÓN.  
+Revisa los casos de soporte.  
+Crea nueva doc, mejora la existente, borra la desactualizada.  
+Test A/B  
+Mide resultados.  
+
 ***
 ### 30/7/2021 Viernes.  
 Entramos en virtual box, accedemos a Kali, abrimos navegador y ponemos la siguiente dirección para entrar en portainer.io  
