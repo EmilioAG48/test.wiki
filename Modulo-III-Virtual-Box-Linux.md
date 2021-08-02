@@ -37,6 +37,8 @@ https://es.wikipedia.org/wiki/Asignaci%C3%B3n_objeto-relacional
 https://es.wikipedia.org/wiki/Common_Vulnerabilities_and_Exposures  
 **CVSS**:  
 https://en.wikipedia.org/wiki/Common_Vulnerability_Scoring_System  
+**KPI**:  
+https://es.wikipedia.org/wiki/Indicador_clave_de_rendimiento  
 
 ***
 ### Instrucciones en el terminal de Linux.:  
