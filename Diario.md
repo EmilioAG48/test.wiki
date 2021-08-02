@@ -75,6 +75,20 @@ instrucciones no están separadas por pasos.
 títulos largos y poco descriptivos.  
 desactualizada. mejor borrarla si ya no está al corriente.  
 
+Documentación como código:  
+sistema de control de versiones. (Git, GitHub).  
+evitar pasos manuales,  
+
+recomendaciones a la hora de escribir.  
+las 7 C:  
+Clara, Concreta, Concisa, Cohesiva, Consistente, Completa, Coherente.  
+
+Facilitar contexto a las  instrucciones, 
+Escribir instrucciones cortas, 
+Separar ideas en bloques o párrafos, 
+Introducir las acciones en pasos (máximo 8 pasos por bloque), 
+**Usar infinitivo y voz activa**, 
+Usar la actitud del "tu". Apelar al lector.  
 
 ***
 ### 30/7/2021 Viernes.  
