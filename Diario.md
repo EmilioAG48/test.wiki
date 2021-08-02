@@ -163,8 +163,6 @@ repositorio GitHub: Crea carpetas, un README y archivos.
 Wiki Github.  
 GitHub Pages. aloja el repositorio en una web.  
 
-
-
 ***
 ### 30/7/2021 Viernes.  
 Entramos en virtual box, accedemos a Kali, abrimos navegador y ponemos la siguiente dirección para entrar en portainer.io  
