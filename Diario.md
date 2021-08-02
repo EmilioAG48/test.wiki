@@ -12,6 +12,11 @@ practicamos la vulnerabilidades: inyección, el OWASP(la avispa) es un listado c
 desarrollo seguro, devops, dar los menos permisos necesarios, que la aplicación haga lo estrictamente necesario, para evitar ataques.  
 programar es solucionar problemas.  
 
+los formularios hay que securizarlos, a la hora de introducir datos.  
+un mail no puede estar sin (@).  
+si solo podemos introducir números, creamos input numérico.  
+playholder: los ? que ponemos en ciertas instrucciones.  
+
 ***
 ### 30/7/2021 Viernes.  
 Entramos en virtual box, accedemos a Kali, abrimos navegador y ponemos la siguiente dirección para entrar en portainer.io  
