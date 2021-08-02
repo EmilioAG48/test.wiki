@@ -123,6 +123,14 @@ Mide resultados.
 Raquel Campuzano Godoy.  
 herramientas populares en crear documentación.  
 
+Sistema de control de versiones,  Cadena de revisiones,  Publicación automática.  
+
+Sistema de control de versiones: Git,  
+Lenguaje de Marcas: Markdown,  
+Alojar proyectos:  GitHub.  
+
+Lenguaje adecuado: -Dónde se va a publicar el contenido: web. -Necesidad de dar formato al texto. -Codificar ese formato para dar consistencia.  
+
 
 ***
 ### 30/7/2021 Viernes.  
