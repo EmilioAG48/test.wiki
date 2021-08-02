@@ -137,7 +137,7 @@ evitamos cerrar etiquetas.
 
 GIT Y GITHUB.  
 Para trabajar en el mismo contenido muchas personas al mismo tiempo.  
-pull request: Muy bueno github, contribuciones a tu proyecto, feedback de usuarios, conversaciones sobre tu proyecto.  
+pull request: Muy bueno GitHub, contribuciones a tu proyecto, feedback de usuarios, conversaciones sobre tu proyecto.  
 
 conceptos básicos.  
 **repositorio**: es como una carpeta en la que se encuentran archivados los ficheros de tu proyecto: código, documentación o ejemplos.  
@@ -151,12 +151,12 @@ Son como las copias del proyecto.
 la rama master contiene el original.  
 rama remota: copia del proyecto original en la que trabajamos paralelamente.   (git clone).  
 el clone es una copia instantánea.
-fork: copia del proyecto original creada en tu perfil de Githuc.  
+fork: copia del proyecto original creada en tu perfil de GitHub.  
 commit: vamos guardando los cambios, hacerlo antes de cerrar.  
 push: enpujar los cambios hacia la rama master.  
 pull request solicitar la integración de tus cambios.  
 merge: fusión de todo el proyecto.  
-pull: obtener los cambios que hay en el github hacia nosotros.  
+pull: obtener los cambios que hay en el GitHub hacia nosotros.  
 
 _Publicar en GitHub_:  
 repositorio GitHub: Crea carpetas, un README y archivos.  
