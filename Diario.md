@@ -90,6 +90,24 @@ Introducir las acciones en pasos (máximo 8 pasos por bloque),
 **Usar infinitivo y voz activa**,  
 Usar la actitud del "tu". Apelar al lector.   
 
+Usar la estructura en paralelo.  Usar la misma sintaxis.
+Escribir títulos cortos que describan una acción.  
+introducir listados y/o tablas.  
+usar vídeos, capturas de pantalla, ejemplos de código.  
+Usar links a otros procesos que sirvan de ayuda.  
+Usar negritas, espacios en blanco y notas.  
+
+Saber si nos está siendo útil lo que hacemos:  
+suele ser caro, tenemos algunas herramientas: Google Analytics, hotjar(de pago),  
+ver: tasa de rebote, tiempo en página, encuestas, NPS, CTR, Soporte, Atención al cliente.  
+
+para establecer la eficiencia:
+Satisfacción de los usuarios,  
+Usabilidad y ayuda,  
+Calidad de la documentación.  
+
+KPI: indicadores clave de rendimiento.  
+
 ***
 ### 30/7/2021 Viernes.  
 Entramos en virtual box, accedemos a Kali, abrimos navegador y ponemos la siguiente dirección para entrar en portainer.io  
