@@ -80,7 +80,7 @@ sistema de control de versiones. (Git, GitHub).
 evitar pasos manuales,  
 
 recomendaciones a la hora de escribir.  
-las 7 C:  
+**las 7 C**:  
 Clara, Concreta, Concisa, Cohesiva, Consistente, Completa, Coherente.  
 
 Facilitar contexto a las  instrucciones, 
