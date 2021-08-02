@@ -67,6 +67,15 @@ categorías navegables.
 tipos de documentación por categorías.  
 footer con enlaces.  
 
+la escritura:  
+difícil de encontrar o está en un lugar incorrecto.  
+sin capturas de pantalla, o demasiadas.  
+demasiada narrativa o solo vídeos.  
+instrucciones no están separadas por pasos.  
+títulos largos y poco descriptivos.  
+desactualizada. mejor borrarla si ya no está al corriente.  
+
+
 ***
 ### 30/7/2021 Viernes.  
 Entramos en virtual box, accedemos a Kali, abrimos navegador y ponemos la siguiente dirección para entrar en portainer.io  
