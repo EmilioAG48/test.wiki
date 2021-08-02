@@ -28,14 +28,14 @@ Robar claves, como dejar las llaves de casa a todo el mundo. No se puede meter e
 Exposición de datos sensibles: 
 
 ***
-CIA: confidencialidad, integridad, seguridad. (CID en español).  
+**CIA**: confidencialidad, integridad, seguridad. (CID en español).  
 integrity, abailability, confidentiality.  
 
-ORM:  
+**ORM**:  
 https://es.wikipedia.org/wiki/Asignaci%C3%B3n_objeto-relacional  
-CVE:  
+**CVE**:  
 https://es.wikipedia.org/wiki/Common_Vulnerabilities_and_Exposures  
-CVSS:  
+**CVSS**:  
 https://en.wikipedia.org/wiki/Common_Vulnerability_Scoring_System  
 
 ***
