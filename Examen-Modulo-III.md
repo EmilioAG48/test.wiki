@@ -1,4 +1,5 @@
 
+subir a repositorio.  
 
 ***
 **docker**.  
@@ -7,6 +8,7 @@
 **documentación**.  
 La documentación cuanto más sencilla mejor.  
 pantallazos.  
+documentar,  
 
 ***
 **git**.  
