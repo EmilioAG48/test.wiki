@@ -2,6 +2,7 @@
 
 ***
 ### 3/8/2021 Martes.  
+WordPress, tutoriales git.  
 
 ### 2/8/2021 Lunes.  
 continuar con tutorial GitHub.  
