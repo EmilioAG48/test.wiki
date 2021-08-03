@@ -5,6 +5,7 @@
 WordPress https://www.ciudadano2cero.com/crear-tienda-online-woocommerce/  
 
 tutoriales git.  
+En el libro hay temario.  
 
 ### 2/8/2021 Lunes.  
 continuar con tutorial GitHub.  
