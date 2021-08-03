@@ -34,6 +34,7 @@ Exposición de datos sensibles:
 ***
 **CIA**: confidencialidad, integridad, seguridad. (CID en español).  
 integrity, abailability, confidentiality.  
+**CI-CD**: Integración continua, Desarrollo continuo.  
 
 **ORM**:  
 https://es.wikipedia.org/wiki/Asignaci%C3%B3n_objeto-relacional  
@@ -43,7 +44,6 @@ https://es.wikipedia.org/wiki/Common_Vulnerabilities_and_Exposures
 https://en.wikipedia.org/wiki/Common_Vulnerability_Scoring_System  
 **KPI**:  
 https://es.wikipedia.org/wiki/Indicador_clave_de_rendimiento  
-**CI-CD**: Integración continua, Desarrollo continuo.  
 
 ***
 ### Instrucciones en el terminal de Linux.:  
