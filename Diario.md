@@ -12,6 +12,9 @@ En el libro hay temario.
 Raquel Campuzano Godoy.  
 herramientas populares en crear documentación.  
 
+trabajando en una rama. hago pull/request.  
+en cada rama es interesante poner nombres muy explícitos.  
+
 
 ***
 
