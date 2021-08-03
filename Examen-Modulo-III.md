@@ -15,9 +15,3 @@ documentar,
 commit  
 
 ***
-
->ggd  
-fgfg  g g  
-fgf  
-f  
-
