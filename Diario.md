@@ -14,10 +14,10 @@ herramientas populares en crear documentación.
 
 trabajando en una rama. hago pull/request.  
 en cada rama es interesante poner nombres muy explícitos.  
+en caso de conflictos nos pide editar y elegir cual queremos. Es mejor que cada uno edite archivos distintos.  
 
 
 ***
-
 ### 2/8/2021 Lunes.  
 continuar con tutorial GitHub.  
 https://www.ciudadano2cero.com/crear-tienda-online-woocommerce/  
