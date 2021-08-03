@@ -6,7 +6,7 @@
 ### 2/8/2021 Lunes.  
 continuar con tutorial GitHub.  
 https://www.ciudadano2cero.com/crear-tienda-online-woocommerce/  
-Como optimizar imágenes con WordPress, ciudadano 2.0: buscar en google para saber más.  
+Como optimizar imágenes con WordPress, ciudadano 2.0: buscar en Google para saber más.  
 
 ***
 git  
