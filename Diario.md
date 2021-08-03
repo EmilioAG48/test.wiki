@@ -8,7 +8,7 @@ tutoriales git.
 En el libro hay temario.  
 
 ***
-**Continuación de ayer**:  
+**Continuación con el vídeo de ayer**:  
 Raquel Campuzano Godoy.  
 herramientas populares en crear documentación.  
 
