@@ -7,6 +7,14 @@ WordPress https://www.ciudadano2cero.com/crear-tienda-online-woocommerce/
 tutoriales git.  
 En el libro hay temario.  
 
+***
+**Continuación de ayer**:  
+Raquel Campuzano Godoy.  
+herramientas populares en crear documentación.  
+
+
+***
+
 ### 2/8/2021 Lunes.  
 continuar con tutorial GitHub.  
 https://www.ciudadano2cero.com/crear-tienda-online-woocommerce/  
