@@ -1,7 +1,7 @@
 
 
 ***
-**Git**.  
+**Git** The Markdown elements outlined in John Gruber's design document.  
 https://www.markdownguide.org/basic-syntax/  
 ***
 
