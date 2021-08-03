@@ -21,6 +21,8 @@ recapitulación:
 crear repositorio, clonar el original en el equipo (git clone), creamos rama, crear archivos para trabajar, un push,  
 creamos un "pull request" para provocar un error, lo hemos corregido desde GitHub.  
 
+**lo importante es hacerlo muchas veces, equivocarse, y aprender**.  
+
 ***
 ### 2/8/2021 Lunes.  
 continuar con tutorial GitHub.  
