@@ -34,6 +34,7 @@ Exposición de datos sensibles:
 ***
 **CIA**: confidencialidad, integridad, seguridad. (CID en español).  
 integrity, abailability, confidentiality.  
+
 **CI-CD**: Integración continua, Desarrollo continuo.  
 
 **ORM**:  
