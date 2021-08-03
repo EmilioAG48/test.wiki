@@ -1,5 +1,7 @@
 
-![Captura de pantalla 2021-08-03 141355](https://user-images.githubusercontent.com/82203957/128013560-f2125ef3-cfec-4d2f-b0d4-12ff4b639154.png)
+![Captura de pantalla 2021-08-03 141355](https://user-images.githubusercontent.com/82203957/128013560-f2125ef3-cfec-4d2f-b0d4-12ff4b639154.png)  
+
+![](![Captura de pantalla 2021-08-03 141355](https://user-images.githubusercontent.com/82203957/128013560-f2125ef3-cfec-4d2f-b0d4-12ff4b639154.png))
 ***
 ### 3/8/2021 Martes.  
 WordPress https://www.ciudadano2cero.com/crear-tienda-online-woocommerce/  
