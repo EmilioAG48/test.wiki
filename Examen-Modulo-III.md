@@ -12,6 +12,7 @@ documentar,
 
 ***
 **git**.  
+commit  
 
 ***
 
