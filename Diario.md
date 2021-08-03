@@ -12,10 +12,14 @@ En el libro hay temario.
 Raquel Campuzano Godoy.  
 herramientas populares en crear documentación.  
 
-trabajando en una rama. hago pull/request.  
+trabajando en una rama. hago "pull request".  
 en cada rama es interesante poner nombres muy explícitos.  
 en caso de conflictos nos pide editar y elegir cual queremos. Es mejor que cada uno edite archivos distintos.  
+esto puede ocurrir al hacer los merge.  
 
+recapitulación:  
+crear repositorio, clonar el original en el equipo (git clone), creamos rama, crear archivos para trabajar, un push,  
+creamos un "pull request" para provocar un error, lo hemos corregido desde GitHub.  
 
 ***
 ### 2/8/2021 Lunes.  
