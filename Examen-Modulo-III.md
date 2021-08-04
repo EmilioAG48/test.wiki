@@ -13,6 +13,7 @@ documentar,
 ***
 **git**.  
 commit  
+es un sistema descentralizado.  
 
 ***
 libro.  
