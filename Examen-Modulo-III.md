@@ -15,6 +15,11 @@ documentar,
 commit  
 
 ***
+libro.  
+modelo osi tiene 7 capas.  
+pág.: 23.  
+
+
 
 ***
 
