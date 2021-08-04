@@ -3,6 +3,8 @@ subir a repositorio.
 
 ***
 **docker**.  
+esta será la guía principal del examen.  
+https://docs.microsoft.com/es-es/visualstudio/docker/tutorials/docker-tutorial  
 
 ***
 **documentación**.  
