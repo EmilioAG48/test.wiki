@@ -1,4 +1,8 @@
 
+
+***
+### 4/8/2021 Miércoles.  
+
 ***
 ### 3/8/2021 Martes.  
 WordPress https://www.ciudadano2cero.com/crear-tienda-online-woocommerce/  
