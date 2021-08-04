@@ -18,6 +18,7 @@ commit
 libro.  
 modelo osi tiene 7 capas.  
 pág.: 23.  
+https://es.wikipedia.org/wiki/Modelo_OSI  
 
 
 
