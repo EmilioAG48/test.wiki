@@ -3,6 +3,8 @@
 ***
 ### 4/8/2021 Miércoles.  
 Repaso para examen.  
+Docker, máquinas virtuales, internet, dns, seguridad,  
+
 
 ***
 ### 3/8/2021 Martes.  
