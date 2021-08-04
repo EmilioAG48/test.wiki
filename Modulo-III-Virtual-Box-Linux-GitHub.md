@@ -45,6 +45,8 @@ https://es.wikipedia.org/wiki/Common_Vulnerabilities_and_Exposures
 https://en.wikipedia.org/wiki/Common_Vulnerability_Scoring_System  
 **KPI**:  
 https://es.wikipedia.org/wiki/Indicador_clave_de_rendimiento  
+**OSI**:  
+https://es.wikipedia.org/wiki/Modelo_OSI  
 
 ***
 ### Instrucciones en el terminal de Linux.:  
