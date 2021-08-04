@@ -1,6 +1,10 @@
  
 
 ***
+### 5/8/2021 Jueves.  
+Examen modulo III.  
+
+***
 ### 4/8/2021 Miércoles.  
 Repaso para examen.  
 Docker, máquinas virtuales, internet, dns, seguridad,  
