@@ -1,5 +1,11 @@
 
 subir a repositorio.  
+hacer commit.  
+
+OWASP  
+https://wiki.owasp.org/images/5/5e/OWASP-Top-10-2017-es.pdf  
+saber los top 10. página 5.  
+
 
 ***
 **docker**.  
