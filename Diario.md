@@ -1,4 +1,7 @@
  
+***
+### 6/8/2021 Viernes.  
+Ultimo día de clase teórica.  
 
 ***
 ### 5/8/2021 Jueves.  
